@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "title": "KAZAN Menswear — Laga Sameeyay Türkiye | Dhoofinta Suudhadhka Raggu ee Bartamaha iyo Bariga Afrika",
+    "description": "Suudhadh ragga oo la tumay (2-gabal iyo 3-gabal) oo Istanbul ka timaada, loogu talagalay iibsadayaasha jumlada ah ee Bartamaha iyo Bariga Afrika. EU 46–60, MOQ 50–100, wakhtiga soo saarista 3–4 toddobaad, dhoofin summad leh ama summadda macmiilka. FOB Istanbul/Mersin, CIF Mombasa, Djibouti, Dar es Salaam."
+  },
+  "common": {
+    "close": "Xir",
+    "language": "Luqad",
+    "madeIn": "Laga sameeyay Türkiye",
+    "gsm": "gsm",
+    "suits": "suudhadh",
+    "cartons": "sanduuqyo",
+    "weeks": "toddobaad",
+    "hsCode": "HS",
+    "skipToContent": "U gudub nuxurka"
+  },
+  "nav": {
+    "collections": "Ururinnada",
+    "climate": "Cimilada iyo Booska Suuqa",
+    "specs": "Shuruudaha B2B iyo HS",
+    "logistics": "Gaadiid & Dhoofin",
+    "quote": "Qiimeeyaha RFQ",
+    "cta": "Codso Qiimo",
+    "openMenu": "Fur liiska",
+    "closeMenu": "Xir liiska",
+    "home": "KAZAN Menswear — bogga hore"
+  },
+  "hero": {
+    "eyebrow": "Suudhadh ragga oo la tumay · Guriga dhoofinta ee Istanbul",
+    "titleA": "Laga tolay Türkiye.",
+    "titleB": "Loogu talagalay shirarka sare ee Afrika.",
+    "subtitle": "KAZAN Menswear waxay iibsadayaasha jumlada ah ee Bartamaha iyo Bariga Afrika u hayaan suudhadh 2-gabal iyo 3-gabal ah oo loogu talagalay shaqada, xafladaha rasmiga ah iyo arooska — cabbirro joogto ah, dharka oo ku habboon cimilada, iyo waraaqaha dhoofinta oo si sax ah loo diyaariyey.",
+    "ctaPrimary": "Sahami ururinnada",
+    "ctaSecondary": "Hel qiyaas qiimo",
+    "regionLabel": "Gobolka bartilmaameedka",
+    "regionValue": "Bartamaha iyo Bariga Afrika",
+    "scopeTitle": "Baaxadda alaabta",
+    "scope": "Suudhadh ragga oo la tumay, 2-gabal iyo 3-gabal, loogu talagalay shaqada, xafladaha rasmiga ah iyo arooska.",
+    "excludesTitle": "Lama bixiyo",
+    "excludes": "Dharka la xidhxidhay (knitted), gabalo kali ah oo gooni ah, iyo dharka la isticmaalay (mitumba).",
+    "imageAlt": "Dharka suudhka la tumay ee KAZAN Menswear",
+    "metricsLabel": "Tilmaamayaasha ugu muhiimsan ee ganacsiga",
+    "metrics": [
+      { "value": "EU 46–60", "label": "Cabbirro buuxa oo Caadi ah & Slim" },
+      { "value": "50–100", "label": "MOQ — suudhadh qaab / midab kasta" },
+      { "value": "3–4 toddobaad", "label": "Wakhtiga soo saarista" },
+      { "value": "FOB · CIF", "label": "Istanbul / Mersin ilaa Afrika" }
+    ]
+  },
+  "catalog": {
+    "eyebrow": "Ururinnada dhoofinta",
+    "title": "Saddex taxane. Hal heer tumis.",
+    "subtitle": "Taxane kastaa wuxuu hoos yimaadaa qaybtiisa HS 2022, si waraaqaha kastamka ay u nadiif ahaadaan tan iyo konteenarkii ugu horreeyay.",
+    "filterLabel": "Ku shaandhee koodhka HS",
+    "filterAll": "Dhammaan taxanayaasha",
+    "fabric": "Dharka",
+    "fit": "Qaabka",
+    "use": "Isticmaalka",
+    "colour": "Midabka",
+    "selected": "La doortay",
+    "gsmBadge": "gsm",
+    "addToQuote": "Ku dar Qiimaha B2B",
+    "addedToQuote": "Waa lagu daray qiimaha",
+    "specSheet": "Xaashida Faahfaahinta Farsamo",
+    "badgeHighVolume": "Tiro Badan — Doorashada Cimilada Kulul",
+    "quoteListTitle": "Liiskaaga qiimaha",
+    "quoteListEmpty": "Dooro midab oo ku dar qaab si aad u bilowdo qiimahaaga B2B.",
+    "quoteListOpen": "Fur qiimeeyaha RFQ",
+    "removeItem": "Ka saar",
+    "colours": {
+      "deepNavy": "Buluug Badeed Qoto Dheer",
+      "charcoal": "Dhuxul Madow",
+      "midnightBlack": "Madow Habeen-bar",
+      "sandBeige": "Beyj Cammuud",
+      "lightGrey": "Boor Khafiif",
+      "royalBlue": "Buluug Boqornimo",
+      "black": "Madow",
+      "emerald": "Cagaar Zumurud",
+      "deepIndigo": "Indigo Qoto Dheer",
+      "burgundy": "Gaduud Burgandi"
+    }
+  },
+  "products": {
+    "classic": {
+      "name": "Taxanaha Suufka Caadiga ah",
+      "hsOfficial": "Suudhadh ragga ama wiilasha oo la tumay, laga sameeyay suuf ama timo xoolo oo qaali ah",
+      "fabric": "70% Suuf / 30% Boliyestar",
+      "fit": "Qaab Caadi ah & Slim, Dahaadh Buuxa",
+      "lining": "Dahaadh buuxa",
+      "use": "Maamulka Shirkadaha & Xafladaha Rasmiga ah"
+    },
+    "tropical": {
+      "name": "Taxanaha Ganacsiga Kulaylaha",
+      "hsOfficial": "Suudhadh ragga ama wiilasha oo la tumay, laga sameeyay fiiberro synthetic ah",
+      "fabric": "Synthetic Neefsada / Fiskoos",
+      "fit": "Fudud, Dahaadh Badh, Raaxo Kulayle",
+      "lining": "Dahaadh badh (fudud, dhabarka oo neefsanaya)",
+      "use": "Shaqada Maalinlaha ah & Tafaariiqda Gobolka (Tiro Badan)"
+    },
+    "ceremony": {
+      "name": "Taxanaha Xafladaha & Isku-darka",
+      "hsOfficial": "Suudhadh ragga ama wiilasha oo la tumay, laga sameeyay walxo dhar oo kale (isku-dar cudbi / fiskoos / elastaan)",
+      "fabric": "Isku-dar Cudbi / Fiskoos / Elastaan",
+      "fit": "Slim Casri ah, Xulashooyin 2-Gabal & 3-Gabal",
+      "lining": "Jaakad dahaadh buuxa leh; waskad xulashada 3-gabal",
+      "use": "Arooso, Xaflado Waaweyn & Tafaariiq Rasmi ah oo Heer Sare ah"
+    }
+  },
+  "modal": {
+    "title": "Xaashida Faahfaahinta Farsamo",
+    "classification": "Kala-saaridda HS 2022",
+    "fabric": "Dharka",
+    "gsm": "Culeyska dharka",
+    "lining": "Dahaadhka",
+    "fit": "Qaabka",
+    "colours": "Midabyada",
+    "sizeChart": "Jadwalka cabbirrada EU (46–60)",
+    "sizeNote": "Cabbirro jidhka ah oo tilmaam ah oo cm ah. Qaabka Caadiga ah iyo Slim waxaa lagu bixiyaa cabbirrada oo dhan.",
+    "size": "Cabbirka EU",
+    "chest": "Xabadka",
+    "waist": "Dhexda",
+    "jacketLength": "Dhererka jaakadda",
+    "moq": "Dalabka ugu yar",
+    "moqValue": "50–100 suudhadh qaab / midab kasta",
+    "leadTime": "Wakhtiga soo saarista",
+    "leadTimeValue": "3–4 toddobaad",
+    "models": "Habka iibka",
+    "modelsValue": "Dhoofin summad leh ama summadda macmiilka oo buuxda / OEM",
+    "selectedColour": "Midabka la doortay"
+  },
+  "climate": {
+    "eyebrow": "Dhar ku habboon cimilada",
+    "title": "Suudhadh ku habboon cimilada.",
+    "subtitle": "Suufka jiilaalka Yurub wuxuu gaadhaa 340+ gsm. Taxanaha dhoofinta ee KAZAN wuxuu u dhexeeyaa 190 ilaa 260 gsm — loogu talagalay dhulka hoose ee kulul, magaalooyinka xeebaha iyo fiidnimooyinka buuraleyda.",
+    "gaugeTitle": "Cabbiraha culeyska dharka",
+    "gaugeHint": "Dooro taxane si aad u aragto halka uu ka taagan yahay cabbiraha.",
+    "scaleLabel": "Culeyska dharka (gsm)",
+    "winterLabel": "Suufka jiilaalka",
+    "winterNote": "340+ gsm — loogu talagalay jiilaalka woqooyiga dunida; aad buu u kulul yahay xidhashada maalinlaha ah inta badan Bartamaha iyo Bariga Afrika.",
+    "rangeLabel": "Xadka KAZAN",
+    "fit": {
+      "classic": "Qaab adag oo dareen qaali ah leh, loogu talagalay qolalka shirarka ee qaboojiyaha leh, wasaaradaha iyo xafladaha rasmiga ah. Waxay ku habboon tahay magaalooyinka buuraleyda iyo fiidnimooyinka qabow.",
+      "tropical": "Dhismaha ugu fudud ee magaalooyinka xeebaha iyo dhulka hoose ee kulul. Wuu neefsadaa, dahaadh badh buu leeyahay, waana ay fududahay in maalinta oo dhan lagu dhaqaaqo — doorashadeenna tirada badan ee cimilada kulul.",
+      "ceremony": "Culeys dhexdhexaad ah oo yar oo ballaarma leh oo ku habboon maalmaha dhaadheer ee arooska iyo xafladaha. Midabyo qaali ah oo qotodheer oo aan libdhin."
+    },
+    "positioningTitle": "Booska dhexe ilaa sare",
+    "positioningSubtitle": "Tayo iyo joogteyn ka sarraysa alaabta jaban ee la soo dhoofiyo iyo mitumba — qiimo gaadhsiin ka dhaqaalaysan inta ay yihiin alaabta qaaliga ah ee Yurub.",
+    "criteria": "Shuruudaha",
+    "columns": ["KAZAN Menswear", "Soo-dejinta jaban ee Shiinaha", "Mitumba (la isticmaalay)", "Summadaha qaaliga ah ee Yurub"],
+    "rows": [
+      {
+        "label": "Dharka & dhismaha",
+        "cells": [
+          "Isku-darka suufka iyo synthetic farsamaysan, dahaadh leh, si sax ah loo tumay",
+          "Tayada dharka way kala duwan tahay, dhismo aasaasi ah",
+          "Dhar la xidhay oo taariikhdiisa aan la aqoon",
+          "Heer sare, ku dhawaad la tumay si gaar ah"
+        ]
+      },
+      {
+        "label": "Joogteynta dufcad ilaa dufcad",
+        "cells": [
+          "Qaab, cabbirro iyo hadh isku mid ah dalabyada soo noqnoqda",
+          "Inta badan way isbeddeshaa shixnad ilaa shixnad",
+          "Ma jiro — rar isku-dhaf ah oo aan la kala saarin",
+          "Aad u sarreeya"
+        ]
+      },
+      {
+        "label": "Kharashka gaadhsiinta Afrika",
+        "cells": [
+          "Qiimo dhexe-ilaa-sare oo la awoodi karo",
+          "Qiimaha ugu hooseeya",
+          "Hooseeya, laakiin qiimo summad ma leh tafaariiqda",
+          "Kan ugu sarreeya — cashuur iyo rar culus"
+        ]
+      },
+      {
+        "label": "Ku habboonaanta cimilada",
+        "cells": [
+          "190–260 gsm oo loogu habeeyey suuqyada kulul iyo buuraleyda",
+          "Culeysyo guud ah",
+          "Inta badan suudhadh culus oo cimilada dhexdhexaadka ah",
+          "Inta badan culeysyo jiilaal oo 300+ gsm ah"
+        ]
+      },
+      {
+        "label": "Summad & summadda macmiilka",
+        "cells": [
+          "Dhoofin summad leh ama OEM / summadda macmiilka oo buuxda",
+          "OEM waa suurtagal, tayadu way kala duwan tahay",
+          "Summad aan wax lagu dhisi karin ma jirto",
+          "Summadda ayaa gacanta ku haysa, OEM ma jiro"
+        ]
+      }
+    ],
+    "legend": "Dhibco badan oo buuxa = ku habboonaan xooggan barnaamij tafaariiq dhexe-ilaa-sare."
+  },
+  "specs": {
+    "eyebrow": "Heerarka ganacsiga",
+    "title": "Shuruudo cad oo loogu talagalay iibsadayaasha dhabta ah.",
+    "subtitle": "Wax kasta oo soo-dejiyuhu u baahan yahay si uu u qorsheeyo dalabkiisii ugu horreeyay — cabbirro, tirooyin, wakhtiga soo saarista iyo habka summadda.",
+    "cards": [
+      {
+        "title": "Cabbirrada",
+        "value": "EU 46–60",
+        "text": "Caadi ah & Slim, cabbirro buuxa oo qaab kasta ah."
+      },
+      {
+        "title": "Dalabka ugu yar (MOQ)",
+        "value": "50–100 suudhadh",
+        "text": "Qaab kasta iyo midab kasta, lagu xaqiijiyo proforma-da."
+      },
+      {
+        "title": "Wakhtiga soo saarista",
+        "value": "3–4 toddobaad",
+        "text": "Laga bilaabo dalab la xaqiijiyey iyo muunado la ansixiyey ilaa diyaarsanaanta warshadda."
+      },
+      {
+        "title": "Habab iibka",
+        "value": "Summad leh · OEM",
+        "text": "Dhoofin summad leh (KAZAN Menswear) ama taageero buuxda oo Summadda Macmiilka / OEM ah."
+      }
+    ],
+    "hsTitle": "Kala-saaridda HS 2022",
+    "hsSubtitle": "La xaqiijiyey iyadoo la barbar dhigay ITC Trade Map (HS 2022) iyo qaabdhismeedka tarifka GTİP ee Wasaaradda Ganacsiga ee T.C.",
+    "verified": "La xaqiijiyey",
+    "colCode": "HS 2022",
+    "colDescription": "Sharaxaadda rasmiga ah",
+    "colSeries": "Taxanaha KAZAN",
+    "colFabric": "Dharka",
+    "source": "Ilaha: ITC Trade Map (HS 2022) · Wasaaradda Ganacsiga ee T.C. (GTİP). Koodhadhka GTİP ee Turkiga waxay koodhka HS ee 6-lambar ah ku kordhiyaan lambarro qaran.",
+    "excludedTitle": "Ka baxsan baaxaddeenna",
+    "excluded": ["Dharka la xidhxidhay (cutubka HS 61)", "Gabalo kali ah oo gooni ah (jaakado ama surwaallo oo keli ah)", "Dharka la isticmaalay (mitumba)"]
+  },
+  "logistics": {
+    "eyebrow": "Gaadiidka dhoofinta",
+    "title": "Laga bilaabo Bosphorus ilaa bakhaarkaaga.",
+    "subtitle": "Laba dekedood oo Turkiga ah oo rarka laga rarro, saddex albaab oo waaweyn oo Afrika ah iyo marinnada gobolka ee xamuulka dhex u gudbiya.",
+    "originTitle": "Dekedaha Türkiye",
+    "origins": {
+      "istanbul": { "name": "Istanbul", "note": "Dekedda ugu muhiimsan ee rarka ee wax-soo-saarka gobolka Marmara" },
+      "mersin": { "name": "Mersin", "note": "Albaabka Mediterranean-ka ee ururinta konteenarrada" }
+    },
+    "gatewayTitle": "Albaabbada Afrika",
+    "gatewayHint": "Dooro albaab si aad u aragto marinka iyo suuqyada uu u adeego.",
+    "corridorLabel": "Marinka gudbinta",
+    "servesLabel": "Wuxuu u adeegaa",
+    "gateways": {
+      "mombasa": {
+        "name": "Mombasa",
+        "country": "Kenya",
+        "corridor": "Marinka Woqooyi",
+        "serves": ["Kenya", "Uganda", "Rwanda", "Burundi", "Bariga DRC"]
+      },
+      "djibouti": {
+        "name": "Jabuuti",
+        "country": "Jabuuti",
+        "corridor": "Marinka Jabuuti–Addis Ababa",
+        "serves": ["Itoobiya", "Jabuuti", "Soomaaliya / Somaliland", "Geeska Afrika"]
+      },
+      "daressalaam": {
+        "name": "Dar es Salaam",
+        "country": "Tanzania",
+        "corridor": "Marinka Dhexe",
+        "serves": ["Tanzania", "Rwanda", "Burundi", "Bariga DRC"]
+      }
+    },
+    "transitNote": "Marinnada gudbinta ee Bartamaha Afrika waxay albaabbadan ku xidhaan DR Congo iyo suuqyada deriska ah. Wadada waxaa lagu xaqiijiyaa rar kasta.",
+    "incotermsTitle": "Incoterms",
+    "fob": {
+      "title": "FOB",
+      "place": "Istanbul / Mersin",
+      "text": "Adigu waxaad magacaabaysaa shirkadda qaadda; annagu waxaan alaabta saaraynaa markabka dekedda Turkiga, iyada oo dhoofinta la ogolaaday.",
+      "points": ["KAZAN ayaa maamusha ogolaanshaha dhoofinta", "Ugu fiican iibsadayaasha leh wakiil rar oo la aamini karo", "Rarka iyo caymiska waxay saaran yihiin iibsadaha"]
+    },
+    "cif": {
+      "title": "CIF",
+      "place": "Mombasa · Jabuuti · Dar es Salaam · marinnada gudbinta",
+      "text": "Annagu waxaan dalbanaa rarka iyo caymiska ilaa dekedda ujeeddada; adigu waxaad maamushaa ogolaanshaha soo-dejinta iyo gaadhsiinta gudaha.",
+      "points": ["Rarka iyo caymiska badda waa lagu jiraa", "Hal qiimeyn oo kharashka gaadhsiinta ah", "Ku habboon dalabyada konteenarka ee ugu horreeya iyo kuwa soo noqnoqda"]
+    },
+    "paymentTitle": "Habka lacag-bixinta",
+    "lc": {
+      "title": "Warqadda Amaahda (L/C)",
+      "text": "Lacag-bixin bangi dammaanad qaaday oo loogu talagalay barnaamijyada waaweyn — waxay ilaalisaa dhoofiyaha iyo soo-dejiyaha ilaa waraaqaha ay buuxiyaan shuruudaha.",
+      "points": ["L/C aan laga noqon karin oo isla markiiba la bixiyo", "Waraaqaha waxaa hubiya bangigaaga", "Ku habboon iskaashiyada markii ugu horreysay"]
+    },
+    "tt": {
+      "title": "Wareejinta Bangiga T/T",
+      "text": "Wareejin telegaraaf ah oo loogu talagalay xisaabtan degdeg ah oo fudud iyo lammaanayaasha la aasaasay.",
+      "points": ["Jadwalka dhigaalka iyo hadhaaga waxaa lagu qeexaa proforma-da", "Kharash bangi oo ka hooseeya L/C", "Waa la door bidaa dalabyada soo noqnoqda"]
+    }
+  },
+  "rfq": {
+    "eyebrow": "Qiimeeyaha qiimaha & dalabka",
+    "title": "Qiyaas dalabkaaga konteenarka ee ugu horreeya.",
+    "subtitle": "Dhis dalabkaaga xariiq xariiq. Isla markiiba waxaan xisaabinnaa sanduuqyada iyo wakhtiga soo saarista, ka dibna miiska dhoofinta ee Istanbul wuxuu kugu soo celinayaa proforma rasmi ah.",
+    "linesTitle": "Xariiqyada dalabka",
+    "emptyLines": "Weli qaab lama dhigin. Hoos ku dar xariiq, ama ku dar qaabab liiska alaabta.",
+    "collection": "Ururinta",
+    "colour": "Midabka",
+    "quantity": "Suudhadh",
+    "quantityHint": "Ugu yaraan 50 suudh qaab / midab kasta (50–100 iyadoo ku xidhan qaabka).",
+    "addLine": "Ku dar xariiq kale",
+    "removeLine": "Ka saar xariiqda",
+    "termsTitle": "Shuruudaha ganacsiga",
+    "incoterm": "Incoterm",
+    "incotermFob": "FOB — Istanbul / Mersin",
+    "incotermCif": "CIF — dekedda ujeeddada",
+    "loadingPort": "Dekedda rarka",
+    "ports": { "istanbul": "Istanbul", "mersin": "Mersin" },
+    "destination": "Ujeeddada",
+    "destinations": {
+      "mombasa": "Mombasa (Kenya)",
+      "djibouti": "Jabuuti",
+      "daressalaam": "Dar es Salaam (Tanzania)",
+      "transit": "Marinka gudbinta ee Bartamaha Afrika"
+    },
+    "payment": "Lacag-bixinta",
+    "paymentOptions": { "lc": "Warqadda Amaahda (L/C)", "tt": "Wareejinta Bangiga T/T" },
+    "salesModel": "Habka iibka",
+    "salesModels": { "branded": "Dhoofin summad leh (KAZAN Menswear)", "privateLabel": "Summadda macmiilka / OEM" },
+    "contactTitle": "Shirkaddaada",
+    "company": "Magaca shirkadda",
+    "contactName": "Qofka la xiriirayo",
+    "email": "Iimaylka shaqada",
+    "phone": "Taleefan / WhatsApp",
+    "country": "Dalka",
+    "notes": "Xusuusin (kala qaybinta cabbirrada, summadaha, wakhtiyada kama dambeysta ah)",
+    "summaryTitle": "Qiyaas",
+    "totalSuits": "Wadarta suudhadhka",
+    "cartons": "Sanduuqyada la qiyaasay",
+    "perCarton": "Iyadoo lagu salaynayo 10 suudh sanduuq kasta",
+    "production": "Wakhtiga soo saarista",
+    "productionValue": "3–4 toddobaad",
+    "readyWindow": "Diyaar u ah rarid",
+    "readyWindowNote": "Laga tirinayo xaqiijinta dalabka iyo ansixinta muunadda.",
+    "submit": "U dir RFQ miiska dhoofinta",
+    "submitting": "Waa la dirayaa…",
+    "successTitle": "RFQ waa la helay",
+    "successText": "Mahadsanid. Codsigaaga waxaa hadda haysa miiska dhoofinta ee Istanbul — dhowaan sug fatuuradda proforma ee rasmiga ah.",
+    "referenceLabel": "Tixraac",
+    "cartonsLabel": "Sanduuqyada la qiyaasay",
+    "scheduleLabel": "Jadwalka soo saarista",
+    "readyBetween": "Diyaar u ah inta u dhexeysa {from} iyo {to}",
+    "newRequest": "Bilow qiyaas cusub",
+    "errors": {
+      "required": "Goobtan waa loo baahan yahay.",
+      "email": "Geli ciwaan iimayl oo sax ah.",
+      "minQty": "Ugu yaraan 50 suudh xariiq kasta.",
+      "noLines": "Ku dar ugu yaraan hal xariiq oo dalab ah.",
+      "server": "Server-ku ma awoodin inuu habeeyo codsigaaga. Fadlan hubi foomka oo mar kale isku day.",
+      "network": "Khalad shabakad. Fadlan mar kale isku day ama nagala soo xiriir WhatsApp."
+    }
+  },
+  "footer": {
+    "tagline": "Dharka ragga ee qaali-aamusan, laga tolay Türkiye ee Bartamaha iyo Bariga Afrika.",
+    "scopeNote": "Suudhadh ragga oo la tumay oo keliya — ma jiraan dhar la xidhxidhay, gabalo gooni ah ama dhar la isticmaalay.",
+    "navTitle": "Sahami",
+    "deskTitle": "Miiska dhoofinta ee Istanbul",
+    "address": "Istanbul, Türkiye",
+    "hours": "Isn–Jim · 09:00–18:00 (GMT+3)",
+    "whatsappCta": "WhatsApp miiska B2B",
+    "complianceTitle": "U hoggaansanaanta ganacsiga",
+    "complianceBadge": "Xogta la xaqiijiyey: ITC Trade Map (HS 2022) · Wasaaradda Ganacsiga ee T.C. (GTİP)",
+    "languageTitle": "Luqad",
+    "rights": "© KAZAN Menswear. Xuquuqda oo dhan way dhowran tahay. Su'aalaha jumlada iyo dhoofinta oo keliya."
+  }
+}

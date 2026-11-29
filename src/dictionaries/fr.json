@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "title": "KAZAN Menswear — Made in Türkiye | Export de costumes pour hommes vers l'Afrique centrale et orientale",
+    "description": "Costumes tissés pour hommes (2 pièces et 3 pièces) d'Istanbul, destinés aux acheteurs grossistes d'Afrique centrale et orientale. EU 46–60, MOQ 50–100, délai de fabrication de 3–4 semaines, export sous marque ou marque de distributeur. FOB Istanbul/Mersin, CIF Mombasa, Djibouti, Dar es Salaam."
+  },
+  "common": {
+    "close": "Fermer",
+    "language": "Langue",
+    "madeIn": "Made in Türkiye",
+    "gsm": "gsm",
+    "suits": "costumes",
+    "cartons": "cartons",
+    "weeks": "semaines",
+    "hsCode": "HS",
+    "skipToContent": "Aller au contenu"
+  },
+  "nav": {
+    "collections": "Collections",
+    "climate": "Climat et positionnement",
+    "specs": "Fiches B2B et HS",
+    "logistics": "Logistique",
+    "quote": "Estimateur de devis",
+    "cta": "Demander un devis",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "home": "KAZAN Menswear — accueil"
+  },
+  "hero": {
+    "eyebrow": "Costumes tissés pour hommes · Maison d'export d'Istanbul",
+    "titleA": "Taillé en Türkiye.",
+    "titleB": "Conçu pour les salles de conseil africaines.",
+    "subtitle": "KAZAN Menswear approvisionne les acheteurs grossistes d'Afrique centrale et orientale en costumes tissés 2 pièces et 3 pièces pour le monde des affaires, le protocole officiel et les mariages — tailles constantes, tissus adaptés au climat et documents d'exportation établis dans les règles.",
+    "ctaPrimary": "Découvrir les collections",
+    "ctaSecondary": "Obtenir une estimation",
+    "regionLabel": "Région cible",
+    "regionValue": "Afrique centrale et orientale",
+    "scopeTitle": "Périmètre produit",
+    "scope": "Costumes tissés pour hommes, 2 pièces et 3 pièces, pour les affaires, le protocole officiel et les mariages.",
+    "excludesTitle": "Hors gamme",
+    "excludes": "Vêtements en maille, pièces dépareillées et vêtements d'occasion (mitumba).",
+    "imageAlt": "Tissu de costume sur mesure KAZAN Menswear",
+    "metricsLabel": "Indicateurs commerciaux clés",
+    "metrics": [
+      { "value": "EU 46–60", "label": "Séries complètes Regular et Slim" },
+      { "value": "50–100", "label": "MOQ — costumes par modèle / coloris" },
+      { "value": "3–4 sem.", "label": "Délai de fabrication" },
+      { "value": "FOB · CIF", "label": "Istanbul / Mersin vers l'Afrique" }
+    ]
+  },
+  "catalog": {
+    "eyebrow": "Collections export",
+    "title": "Trois séries. Un seul standard de tailleur.",
+    "subtitle": "Chaque série relève de sa propre sous-position du SH 2022 (HS 2022), afin que vos formalités douanières restent irréprochables dès le premier conteneur.",
+    "filterLabel": "Filtrer par code HS",
+    "filterAll": "Toutes les séries",
+    "fabric": "Tissu",
+    "fit": "Coupe",
+    "use": "Usage",
+    "colour": "Coloris",
+    "selected": "Sélectionné",
+    "gsmBadge": "gsm",
+    "addToQuote": "Ajouter au devis B2B",
+    "addedToQuote": "Ajouté au devis",
+    "specSheet": "Fiche technique",
+    "badgeHighVolume": "Grand volume — le choix des climats chauds",
+    "quoteListTitle": "Votre liste de devis",
+    "quoteListEmpty": "Choisissez un coloris et ajoutez un modèle pour démarrer votre devis B2B.",
+    "quoteListOpen": "Ouvrir l'estimateur",
+    "removeItem": "Retirer",
+    "colours": {
+      "deepNavy": "Bleu marine profond",
+      "charcoal": "Anthracite",
+      "midnightBlack": "Noir minuit",
+      "sandBeige": "Beige sable",
+      "lightGrey": "Gris clair",
+      "royalBlue": "Bleu roi",
+      "black": "Noir",
+      "emerald": "Émeraude",
+      "deepIndigo": "Indigo profond",
+      "burgundy": "Bordeaux"
+    }
+  },
+  "products": {
+    "classic": {
+      "name": "Série Laine Classique",
+      "hsOfficial": "Costumes tissés pour hommes ou garçonnets, en laine ou en poils fins d'animaux",
+      "fabric": "70 % laine / 30 % polyester",
+      "fit": "Coupe Regular et Slim Fit, entièrement doublé",
+      "lining": "Entièrement doublé",
+      "use": "Direction d'entreprise et cérémonies officielles"
+    },
+    "tropical": {
+      "name": "Série Business Tropical",
+      "hsOfficial": "Costumes tissés pour hommes ou garçonnets, en fibres synthétiques",
+      "fabric": "Synthétique respirant / viscose",
+      "fit": "Léger, demi-doublé, confort tropical",
+      "lining": "Demi-doublé (dos léger et respirant)",
+      "use": "Affaires au quotidien et distribution régionale (grand volume)"
+    },
+    "ceremony": {
+      "name": "Série Cérémonie et Mélanges",
+      "hsOfficial": "Costumes tissés pour hommes ou garçonnets, en autres matières textiles (mélanges coton / viscose / élasthanne)",
+      "fabric": "Mélange coton / viscose / élasthanne",
+      "fit": "Slim Fit moderne, options 2 pièces et 3 pièces",
+      "lining": "Veste entièrement doublée ; gilet dans l'option 3 pièces",
+      "use": "Mariages, galas et distribution formelle haut de gamme"
+    }
+  },
+  "modal": {
+    "title": "Fiche technique",
+    "classification": "Classification HS 2022",
+    "fabric": "Tissu",
+    "gsm": "Poids du tissu",
+    "lining": "Doublure",
+    "fit": "Coupe",
+    "colours": "Coloris disponibles",
+    "sizeChart": "Guide des tailles EU (46–60)",
+    "sizeNote": "Mensurations corporelles indicatives, en cm. Les coupes Regular et Slim Fit sont proposées sur toute la série de tailles.",
+    "size": "Taille EU",
+    "chest": "Tour de poitrine",
+    "waist": "Tour de taille",
+    "jacketLength": "Longueur de veste",
+    "moq": "Commande minimale",
+    "moqValue": "50–100 costumes par modèle / coloris",
+    "leadTime": "Délai de fabrication",
+    "leadTimeValue": "3–4 semaines",
+    "models": "Modèle de vente",
+    "modelsValue": "Export sous marque ou marque de distributeur / OEM",
+    "selectedColour": "Coloris sélectionné"
+  },
+  "climate": {
+    "eyebrow": "Tissus adaptés au climat",
+    "title": "Des costumes en phase avec le climat.",
+    "subtitle": "La laine d'hiver européenne dépasse 340 gsm. La gamme export de KAZAN se situe entre 190 et 260 gsm — conçue pour les basses terres chaudes, les villes côtières comme pour les soirées des hauts plateaux.",
+    "gaugeTitle": "Échelle de poids du tissu",
+    "gaugeHint": "Sélectionnez une série pour voir sa position sur l'échelle.",
+    "scaleLabel": "Poids du tissu (gsm)",
+    "winterLabel": "Laine d'hiver",
+    "winterNote": "340+ gsm — conçue pour les hivers de l'hémisphère nord ; trop chaude pour un usage quotidien dans la majeure partie de l'Afrique centrale et orientale.",
+    "rangeLabel": "Gamme KAZAN",
+    "fit": {
+      "classic": "Structure soignée et toucher premium pour les salles de conseil climatisées, les ministères et les cérémonies officielles. Adapté aux villes d'altitude et aux soirées plus fraîches.",
+      "tropical": "La construction la plus légère pour les villes côtières et de plaine où il fait chaud. Respirant, demi-doublé et confortable toute la journée — notre choix grand volume pour les climats chauds.",
+      "ceremony": "Poids moyen avec une légère élasticité pour les longues journées de mariage et de gala. Des teintes joyaux riches, qui conservent toute leur profondeur."
+    },
+    "positioningTitle": "Positionnement milieu-haut de gamme",
+    "positioningSubtitle": "Qualité et régularité supérieures aux importations à bas prix et à la mitumba — un coût rendu plus accessible que le luxe européen.",
+    "criteria": "Critères",
+    "columns": ["KAZAN Menswear", "Importations chinoises à bas prix", "Mitumba (occasion)", "Marques de luxe européennes"],
+    "rows": [
+      {
+        "label": "Tissu et construction",
+        "cells": [
+          "Mélanges de laine et synthétiques techniques, doublés, tailleur dans les règles de l'art",
+          "Qualité de tissu variable, construction basique",
+          "Vêtements portés, historique inconnu",
+          "Exceptionnelles, quasi sur mesure"
+        ]
+      },
+      {
+        "label": "Régularité d'un lot à l'autre",
+        "cells": [
+          "Même fiche technique, mêmes séries de tailles et mêmes teintes à chaque réassort",
+          "Souvent variable d'une expédition à l'autre",
+          "Aucune — lots mixtes et non triés",
+          "Très élevée"
+        ]
+      },
+      {
+        "label": "Coût rendu en Afrique",
+        "cells": [
+          "Prix accessible, milieu-haut de gamme",
+          "Prix le plus bas",
+          "Faible, mais sans valeur de marque pour la distribution",
+          "Le plus élevé — droits de douane et fret élevés"
+        ]
+      },
+      {
+        "label": "Adaptation au climat",
+        "cells": [
+          "190–260 gsm, calibrés pour les marchés chauds et d'altitude",
+          "Poids génériques",
+          "Surtout des costumes lourds pour climat tempéré",
+          "Souvent des poids d'hiver de 300+ gsm"
+        ]
+      },
+      {
+        "label": "Marque et marque de distributeur",
+        "cells": [
+          "Export sous marque ou OEM / marque de distributeur complète",
+          "OEM possible, qualité variable",
+          "Aucune marque sur laquelle s'appuyer",
+          "Marque contrôlée, pas d'OEM"
+        ]
+      }
+    ],
+    "legend": "Plus il y a de points pleins, mieux l'offre convient à un programme de distribution milieu-haut de gamme."
+  },
+  "specs": {
+    "eyebrow": "Standards commerciaux",
+    "title": "Des conditions claires pour les acheteurs exigeants.",
+    "subtitle": "Tout ce dont un importateur a besoin pour planifier une première commande — tailles, quantités, délai et modèle de marque.",
+    "cards": [
+      {
+        "title": "Tailles",
+        "value": "EU 46–60",
+        "text": "Coupes Regular et Slim Fit, séries de tailles complètes pour chaque modèle."
+      },
+      {
+        "title": "Commande minimale (MOQ)",
+        "value": "50–100 costumes",
+        "text": "Par modèle et par coloris, confirmée dans la proforma."
+      },
+      {
+        "title": "Délai de fabrication",
+        "value": "3–4 semaines",
+        "text": "De la commande confirmée et des échantillons validés jusqu'à la disponibilité départ usine."
+      },
+      {
+        "title": "Modèles de vente",
+        "value": "Marque · OEM",
+        "text": "Export sous marque (KAZAN Menswear) ou accompagnement complet en marque de distributeur / OEM."
+      }
+    ],
+    "hsTitle": "Classification HS 2022",
+    "hsSubtitle": "Vérifiée auprès d'ITC Trade Map (HS 2022) et de la structure tarifaire GTİP du ministère turc du Commerce (T.C.).",
+    "verified": "Vérifié",
+    "colCode": "HS 2022",
+    "colDescription": "Désignation officielle",
+    "colSeries": "Série KAZAN",
+    "colFabric": "Tissu",
+    "source": "Sources : ITC Trade Map (HS 2022) · ministère turc du Commerce, T.C. (GTİP). Les codes GTİP turcs prolongent le code HS à 6 chiffres par des chiffres nationaux.",
+    "excludedTitle": "Hors de notre périmètre",
+    "excluded": ["Vêtements en maille (chapitre 61 du HS)", "Pièces dépareillées (vestes ou pantalons seuls)", "Vêtements d'occasion (mitumba)"]
+  },
+  "logistics": {
+    "eyebrow": "Logistique export",
+    "title": "Du Bosphore jusqu'à votre entrepôt.",
+    "subtitle": "Deux ports de chargement turcs, trois grandes portes d'entrée africaines et les corridors régionaux qui acheminent la marchandise vers l'intérieur des terres.",
+    "originTitle": "Ports de Türkiye",
+    "origins": {
+      "istanbul": { "name": "Istanbul", "note": "Principal port de chargement pour la production de la région de Marmara" },
+      "mersin": { "name": "Mersin", "note": "Porte méditerranéenne pour la consolidation des conteneurs" }
+    },
+    "gatewayTitle": "Portes d'entrée africaines",
+    "gatewayHint": "Sélectionnez un port pour voir le corridor et les marchés qu'il dessert.",
+    "corridorLabel": "Corridor de transit",
+    "servesLabel": "Dessert",
+    "gateways": {
+      "mombasa": {
+        "name": "Mombasa",
+        "country": "Kenya",
+        "corridor": "Corridor Nord",
+        "serves": ["Kenya", "Ouganda", "Rwanda", "Burundi", "Est de la RDC"]
+      },
+      "djibouti": {
+        "name": "Djibouti",
+        "country": "Djibouti",
+        "corridor": "Corridor Djibouti–Addis-Abeba",
+        "serves": ["Éthiopie", "Djibouti", "Somalie / Somaliland", "Corne de l'Afrique"]
+      },
+      "daressalaam": {
+        "name": "Dar es Salaam",
+        "country": "Tanzanie",
+        "corridor": "Corridor Central",
+        "serves": ["Tanzanie", "Rwanda", "Burundi", "Est de la RDC"]
+      }
+    },
+    "transitNote": "Les corridors de transit d'Afrique centrale relient ces ports à la RD Congo et aux marchés voisins. L'itinéraire est confirmé pour chaque expédition.",
+    "incotermsTitle": "Incoterms",
+    "fob": {
+      "title": "FOB",
+      "place": "Istanbul / Mersin",
+      "text": "Vous désignez le transporteur ; nous livrons la marchandise à bord, au port turc, dédouanée à l'export.",
+      "points": ["Formalités d'exportation prises en charge par KAZAN", "Idéal pour les acheteurs disposant d'un transitaire de confiance", "Fret et assurance à la charge de l'acheteur"]
+    },
+    "cif": {
+      "title": "CIF",
+      "place": "Mombasa · Djibouti · Dar es Salaam · corridors de transit",
+      "text": "Nous réservons le fret et l'assurance jusqu'au port de destination ; vous gérez le dédouanement à l'import et la livraison à l'intérieur du pays.",
+      "points": ["Fret et assurance maritime inclus", "Une seule cotation en coût rendu", "Idéal pour les premières commandes et les réassorts en conteneur"]
+    },
+    "paymentTitle": "Modes de paiement",
+    "lc": {
+      "title": "Crédit documentaire (L/C)",
+      "text": "Paiement sécurisé par la banque pour les programmes importants — protège l'exportateur comme l'importateur jusqu'à la conformité des documents.",
+      "points": ["L/C irrévocable à vue", "Documents contrôlés par votre banque", "Adapté aux premiers partenariats"]
+    },
+    "tt": {
+      "title": "Virement bancaire T/T",
+      "text": "Virement télégraphique pour un règlement plus rapide et plus simple avec des partenaires établis.",
+      "points": ["Échéancier d'acompte et de solde fixé dans la proforma", "Frais bancaires inférieurs à ceux d'un L/C", "Privilégié pour les commandes récurrentes"]
+    }
+  },
+  "rfq": {
+    "eyebrow": "Estimateur de devis et de commande",
+    "title": "Estimez votre première commande en conteneur.",
+    "subtitle": "Composez votre commande ligne par ligne. Nous calculons instantanément les cartons et les délais de fabrication, puis notre service export d'Istanbul vous répond avec une facture proforma officielle.",
+    "linesTitle": "Lignes de commande",
+    "emptyLines": "Aucun modèle pour l'instant. Ajoutez une ligne ci-dessous ou des modèles depuis le catalogue.",
+    "collection": "Collection",
+    "colour": "Coloris",
+    "quantity": "Costumes",
+    "quantityHint": "Minimum 50 costumes par modèle / coloris (50–100 selon le modèle).",
+    "addLine": "Ajouter une ligne",
+    "removeLine": "Supprimer la ligne",
+    "termsTitle": "Conditions commerciales",
+    "incoterm": "Incoterm",
+    "incotermFob": "FOB — Istanbul / Mersin",
+    "incotermCif": "CIF — port de destination",
+    "loadingPort": "Port de chargement",
+    "ports": { "istanbul": "Istanbul", "mersin": "Mersin" },
+    "destination": "Destination",
+    "destinations": {
+      "mombasa": "Mombasa (Kenya)",
+      "djibouti": "Djibouti",
+      "daressalaam": "Dar es Salaam (Tanzanie)",
+      "transit": "Corridor de transit d'Afrique centrale"
+    },
+    "payment": "Paiement",
+    "paymentOptions": { "lc": "Crédit documentaire (L/C)", "tt": "Virement bancaire T/T" },
+    "salesModel": "Modèle de vente",
+    "salesModels": { "branded": "Export sous marque (KAZAN Menswear)", "privateLabel": "Marque de distributeur / OEM" },
+    "contactTitle": "Votre entreprise",
+    "company": "Raison sociale",
+    "contactName": "Interlocuteur",
+    "email": "E-mail professionnel",
+    "phone": "Téléphone / WhatsApp",
+    "country": "Pays",
+    "notes": "Remarques (répartition des tailles, étiquettes, échéances)",
+    "summaryTitle": "Estimation",
+    "totalSuits": "Total de costumes",
+    "cartons": "Cartons estimés",
+    "perCarton": "Sur la base de 10 costumes par carton",
+    "production": "Délai de fabrication",
+    "productionValue": "3–4 semaines",
+    "readyWindow": "Prêt à l'expédition",
+    "readyWindowNote": "Décompté à partir de la confirmation de commande et de la validation des échantillons.",
+    "submit": "Envoyer la demande au service export",
+    "submitting": "Envoi en cours…",
+    "successTitle": "Demande reçue",
+    "successText": "Nous vous remercions. Votre demande est entre les mains de notre service export d'Istanbul — vous recevrez prochainement une facture proforma officielle.",
+    "referenceLabel": "Référence",
+    "cartonsLabel": "Cartons estimés",
+    "scheduleLabel": "Calendrier de fabrication",
+    "readyBetween": "Prêt entre le {from} et le {to}",
+    "newRequest": "Démarrer une nouvelle estimation",
+    "errors": {
+      "required": "Ce champ est obligatoire.",
+      "email": "Veuillez saisir une adresse e-mail valide.",
+      "minQty": "Minimum de 50 costumes par ligne.",
+      "noLines": "Veuillez ajouter au moins une ligne de commande.",
+      "server": "Le serveur n'a pas pu traiter votre demande. Veuillez vérifier le formulaire et réessayer.",
+      "network": "Erreur réseau. Veuillez réessayer ou nous contacter sur WhatsApp."
+    }
+  },
+  "footer": {
+    "tagline": "Prêt-à-porter masculin d'un luxe discret, taillé en Türkiye pour l'Afrique centrale et orientale.",
+    "scopeNote": "Uniquement des costumes tissés pour hommes — ni maille, ni pièces dépareillées, ni vêtements d'occasion.",
+    "navTitle": "Explorer",
+    "deskTitle": "Service export d'Istanbul",
+    "address": "Istanbul, Türkiye",
+    "hours": "Lun–Ven · 09:00–18:00 (GMT+3)",
+    "whatsappCta": "Service B2B sur WhatsApp",
+    "complianceTitle": "Conformité commerciale",
+    "complianceBadge": "Données vérifiées : ITC Trade Map (HS 2022) · ministère turc du Commerce, T.C. (GTİP)",
+    "languageTitle": "Langue",
+    "rights": "© KAZAN Menswear. Tous droits réservés. Demandes de gros et d'export uniquement."
+  }
+}

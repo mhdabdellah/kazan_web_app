@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "title": "KAZAN Menswear — Esalemi na Türkiye | Kobimisa bakositimi ya mibali na Afrika ya Katikati mpe ya Ɛsti",
+    "description": "Bakositimi ya mibali ya lɔkɔlɔ (ya biteni 2 mpe 3) euti na Istanbul mpo na bato ya kosomba na bwanya na Afrika ya Katikati mpe ya Ɛsti. EU 46–60, MOQ 50–100, ntango ya kosala mpósó 3–4, kobimisa na marque to private label. FOB Istanbul/Mersin, CIF Mombasa, Djibouti, Dar es Salaam."
+  },
+  "common": {
+    "close": "Kokanga",
+    "language": "Lokóta",
+    "madeIn": "Esalemi na Türkiye",
+    "gsm": "gsm",
+    "suits": "bakositimi",
+    "cartons": "bakartɔ",
+    "weeks": "mpósó",
+    "hsCode": "HS",
+    "skipToContent": "Daba na makambo ya kati"
+  },
+  "nav": {
+    "collections": "Bakolekisyɔ",
+    "climate": "Klima mpe Esika",
+    "specs": "Makambo ya B2B mpe HS",
+    "logistics": "Logistique",
+    "quote": "Kotánga RFQ",
+    "cta": "Senga Devis",
+    "openMenu": "Kobongola menu",
+    "closeMenu": "Kokanga menu",
+    "home": "KAZAN Menswear — ndako"
+  },
+  "hero": {
+    "eyebrow": "Bakositimi ya mibali ya lɔkɔlɔ · Ndako ya kobimisa ya Istanbul",
+    "titleA": "Esalemi malamu na Türkiye.",
+    "titleB": "Mpo na bandako ya mayangani ya Afrika.",
+    "subtitle": "KAZAN Menswear epesaka bato ya kosomba na bwanya na Afrika ya Katikati mpe ya Ɛsti bakositimi ya lɔkɔlɔ ya biteni 2 mpe 3 mpo na mosala, mayangani ya lokumu mpe bampota — bokokani ya bonene, litambala oyo ebongi na klima mpe mikanda ya kobimisa oyo esalemi malamu.",
+    "ctaPrimary": "Tala bakolekisyɔ",
+    "ctaSecondary": "Zwa kotánga ya devis",
+    "regionLabel": "Etando oyo tolingi",
+    "regionValue": "Afrika ya Katikati mpe ya Ɛsti",
+    "scopeTitle": "Biloko tozali kopesa",
+    "scope": "Bakositimi ya mibali ya lɔkɔlɔ, ya biteni 2 mpe 3, mpo na mosala, mayangani ya lokumu mpe bampota.",
+    "excludesTitle": "Tozali kopesa te",
+    "excludes": "Bilamba ya tricot, biteni ya kaka moko moko mpe bilamba ya kobwaka (mitumba).",
+    "imageAlt": "Litambala ya kositimi ya KAZAN Menswear esalemi malamu",
+    "metricsLabel": "Mitángo ya ntina ya kosomba",
+    "metrics": [
+      { "value": "EU 46–60", "label": "Bonene nyonso, Regular mpe Slim" },
+      { "value": "50–100", "label": "MOQ — bakositimi na modèle / langi" },
+      { "value": "3–4 mps", "label": "Ntango ya kosala" },
+      { "value": "FOB · CIF", "label": "Istanbul / Mersin tii Afrika" }
+    ]
+  },
+  "catalog": {
+    "eyebrow": "Bakolekisyɔ ya kobimisa",
+    "title": "Basérie misato. Mizali moko ya kosala.",
+    "subtitle": "Sérié moko na moko etondisami na sous-position na yango ya HS 2022, na boye mikanda na yo ya douane ezali peto longwa na container ya liboso.",
+    "filterLabel": "Pona na kode ya HS",
+    "filterAll": "Basérie nyonso",
+    "fabric": "Litambala",
+    "fit": "Lolenge ya kokata",
+    "use": "Mosala",
+    "colour": "Langi",
+    "selected": "Eponami",
+    "gsmBadge": "gsm",
+    "addToQuote": "Bakisa na devis ya B2B",
+    "addedToQuote": "Ebakisami na devis",
+    "specSheet": "Fichier ya makambo ya technique",
+    "badgeHighVolume": "Bonene mingi — Ponámi ya klima ya moto",
+    "quoteListTitle": "Lisiti ya devis na yo",
+    "quoteListEmpty": "Pona langi mpe bakisa modèle mpo na kobanda devis na yo ya B2B.",
+    "quoteListOpen": "Kobongola RFQ",
+    "removeItem": "Kolongola",
+    "colours": {
+      "deepNavy": "Bule ya molili",
+      "charcoal": "Mwindo ya makala",
+      "midnightBlack": "Moto ya butu",
+      "sandBeige": "Beige ya zelo",
+      "lightGrey": "Gris ya pɛtɛɛ",
+      "royalBlue": "Bule ya mokonzi",
+      "black": "Moindo",
+      "emerald": "Vɛrɛ ya emɛrɔdɛ",
+      "deepIndigo": "Indigo ya molili",
+      "burgundy": "Bordeaux"
+    }
+  },
+  "products": {
+    "classic": {
+      "name": "Série Classic ya Lana",
+      "hsOfficial": "Bakositimi ya mibali to ya bana mibali ya lɔkɔlɔ, ya lana to ya fulu ya nyama ya pɛtɛɛ",
+      "fabric": "70% Lana / 30% Polyester",
+      "fit": "Regular mpe Slim Fit, Na doublure mobimba",
+      "lining": "Na doublure mobimba",
+      "use": "Bakonzi ya kompanyi mpe mayangani ya lokumu"
+    },
+    "tropical": {
+      "name": "Série Tropical ya Mosala",
+      "hsOfficial": "Bakositimi ya mibali to ya bana mibali ya lɔkɔlɔ, ya fibre ya synthétique",
+      "fabric": "Synthétique oyo mopepe ekoki kopita / Viscose",
+      "fit": "Pɛtɛɛ, Na doublure ya katikati, Kimia ya klima ya tropike",
+      "lining": "Na doublure ya katikati (pɛtɛɛ, mokɔngɔ oyo mopepe ekoki kopita)",
+      "use": "Mosala ya mokolo na mokolo mpe commerce ya etando (Bonene mingi)"
+    },
+    "ceremony": {
+      "name": "Série Ceremony mpe Mélange",
+      "hsOfficial": "Bakositimi ya mibali to ya bana mibali ya lɔkɔlɔ, ya matɛrya mosusu ya textile (mélange ya koton / viscose / élastane)",
+      "fabric": "Mélange ya Koton / Viscose / Élastane",
+      "fit": "Slim Fit ya sika, Biteni 2 to 3 ekoki kopona",
+      "lining": "Veste na doublure mobimba; gilet na option ya biteni 3",
+      "use": "Bampota, bagala mpe commerce ya likolo ya bilamba ya lokumu"
+    }
+  },
+  "modal": {
+    "title": "Fichier ya makambo ya technique",
+    "classification": "Klasifikasyɔ ya HS 2022",
+    "fabric": "Litambala",
+    "gsm": "Kilo ya litambala",
+    "lining": "Doublure",
+    "fit": "Lolenge ya kokata",
+    "colours": "Mitindo ya langi",
+    "sizeChart": "Tableau ya bonene ya EU (46–60)",
+    "sizeNote": "Mesure ya nzoto ya ndakisa na cm. Regular mpe Slim Fit epesami na bonene nyonso.",
+    "size": "Bonene EU",
+    "chest": "Ntolo",
+    "waist": "Loketo",
+    "jacketLength": "Molai ya veste",
+    "moq": "Mitela ya moke",
+    "moqValue": "Bakositimi 50–100 na modèle / langi",
+    "leadTime": "Ntango ya kosala",
+    "leadTimeValue": "Mpósó 3–4",
+    "models": "Lolenge ya kotɛka",
+    "modelsValue": "Kobimisa na marque to private label / OEM mobimba",
+    "selectedColour": "Langi eponami"
+  },
+  "climate": {
+    "eyebrow": "Litambala oyo ebongi na klima",
+    "title": "Bakositimi oyo ebongi na klima.",
+    "subtitle": "Lana ya sanza ya malili ya Eropa ezali 340+ gsm. Biloko ya KAZAN ya kobimisa ezali kati ya 190 mpe 260 gsm — esalemi mpo na bikolo ya moto, bingumba ya mai monene mpe butu ya bangomba.",
+    "gaugeTitle": "Kilo ya litambala",
+    "gaugeHint": "Pona série mpo na komona esika ezali na échelle.",
+    "scaleLabel": "Kilo ya litambala (gsm)",
+    "winterLabel": "Lana ya malili",
+    "winterNote": "340+ gsm — esalemi mpo na malili ya nɔrdi ya mokili; ezali na moto mingi mpo na kolata mokolo na mokolo na Afrika ya Katikati mpe ya Ɛsti mingi.",
+    "rangeLabel": "Bonene ya KAZAN",
+    "fit": {
+      "classic": "Esalemi makasi, na lolenge ya likoki mpo na bandako ya mayangani oyo na klimatiseur, ministɛrɛ mpe mayangani ya lokumu. Ebongi na bingumba ya bangomba mpe butu ya malili moke.",
+      "tropical": "Ya pɛtɛɛ koleka mpo na bingumba ya mai monene mpe ya bikolo ya moto. Mopepe ekoki kopita, na doublure ya katikati mpe malamu mpo na kotambola mokolo mobimba — ponámi na biso ya bonene mingi mpe klima ya moto.",
+      "ceremony": "Kilo ya katikati na kokoka moke mpo na bampota mpe bagala ya mikolo milai. Langi ya motuya oyo ekobomba bozindo na yango."
+    },
+    "positioningTitle": "Esika ya katikati tii likolo",
+    "positioningSubtitle": "Kalite mpe bokokani ya likolo koleka biloko ya prix moke ya kokɔta na mokili mpe mitumba — ntalo ya kokóma na Afrika oyo ezali pɛtɛɛ koleka bamarque ya luxe ya Eropa.",
+    "criteria": "Bikesɛni",
+    "columns": ["KAZAN Menswear", "Biloko ya Shina ya prix moke", "Mitumba (ya kobwaka)", "Bamarque ya luxe ya Eropa"],
+    "rows": [
+      {
+        "label": "Litambala mpe kosala",
+        "cells": [
+          "Mélange ya lana mpe synthétique esalemi malamu, na doublure, esalemi na mayele",
+          "Kalite ya litambala ezali kobongwana, kosala ya mbango",
+          "Bilamba elatami ya lisolo oyo eyebani te",
+          "Ya likolo mingi, pene na bespoke"
+        ]
+      },
+      {
+        "label": "Bokokani ya lot na lot",
+        "cells": [
+          "Spec moko, bonene mpe langi moko na bacommande oyo ezongelami",
+          "Ebongwanaka mbala mingi kati na bashipments",
+          "Ezali te — bilamba ya bakeseni, ekabolami te",
+          "Likolo mingi"
+        ]
+      },
+      {
+        "label": "Ntalo ya kokóma na Afrika",
+        "cells": [
+          "Ntalo ya katikati tii likolo oyo ekoki",
+          "Ntalo ya moke koleka",
+          "Moke, kasi ezali na motuya ya marque te mpo na commerce",
+          "Likolo koleka — douane mpe fret ezali na kilo"
+        ]
+      },
+      {
+        "label": "Bobongi na klima",
+        "cells": [
+          "190–260 gsm ebongisami mpo na bamarché ya moto mpe ya bangomba",
+          "Kilo ya kaka",
+          "Mingi bakositimi ya kilo ya klima ya katikati",
+          "Mbala mingi 300+ gsm ya sanza ya malili"
+        ]
+      },
+      {
+        "label": "Marque mpe private label",
+        "cells": [
+          "Kobimisa na marque to OEM / private label mobimba",
+          "OEM ekoki, kalite ekeseni",
+          "Marque ya kotɔngela ezali te",
+          "Marque ezali na bokonzi na yango, OEM ezali te"
+        ]
+      }
+    ],
+    "legend": "Bapɔ mingi etondi = ebongi mingi mpo na programme ya commerce ya katikati tii likolo."
+  },
+  "specs": {
+    "eyebrow": "Mibeko ya commerce",
+    "title": "Mibeko polele mpo na basombi ya solo.",
+    "subtitle": "Nyonso oyo importateur azali na yango mpo na kobongisa commande ya liboso — bonene, motángo, ntango mpe lolenge ya marque.",
+    "cards": [
+      {
+        "title": "Bonene",
+        "value": "EU 46–60",
+        "text": "Regular mpe Slim Fit, bonene nyonso mpo na modèle nyonso."
+      },
+      {
+        "title": "Commande ya moke (MOQ)",
+        "value": "Bakositimi 50–100",
+        "text": "Na modèle mpe na langi, ekondimami na proforma."
+      },
+      {
+        "title": "Ntango ya kosala",
+        "value": "Mpósó 3–4",
+        "text": "Longwa na commande ekondimami mpe bandakisa ya sample ekondimami tii bobongi ex-works."
+      },
+      {
+        "title": "Lolenge ya kotɛka",
+        "value": "Marque · OEM",
+        "text": "Kobimisa na marque (KAZAN Menswear) to lisungi ya Private Label / OEM mobimba."
+      }
+    ],
+    "hsTitle": "Klasifikasyɔ ya HS 2022",
+    "hsSubtitle": "Ekomami malamu na ITC Trade Map (HS 2022) mpe na structure ya tarif GTİP ya Ministère ya Commerce ya T.C.",
+    "verified": "Ekomami",
+    "colCode": "HS 2022",
+    "colDescription": "Ndimbola ya molɔngɔ",
+    "colSeries": "Série ya KAZAN",
+    "colFabric": "Litambala",
+    "source": "Bisika: ITC Trade Map (HS 2022) · Ministère ya Commerce ya T.C. (GTİP). Bakode ya GTİP ya Turki ebakisaka na kode ya HS ya mitángo 6 mitángo ya mokili na bango.",
+    "excludedTitle": "Libanda ya misala na biso",
+    "excluded": ["Bilamba ya tricot (chapitre 61 ya HS)", "Biteni ya kaka moko moko (veste to pantalɔ moko)", "Bilamba ya kobwaka (mitumba)"]
+  },
+  "logistics": {
+    "eyebrow": "Logistique ya kobimisa",
+    "title": "Longwa na Bosphore tii na dépôt na yo.",
+    "subtitle": "Bapɔtɔ mibale ya kotia na Turki, bapɔtɔ misato ya monene ya Afrika mpe bacorridors oyo ememaka biloko na kati ya mokili.",
+    "originTitle": "Bapɔtɔ ya Türkiye",
+    "origins": {
+      "istanbul": { "name": "Istanbul", "note": "Pɔtɔ monene ya kotia mpo na bosalemi ya etando ya Marmara" },
+      "mersin": { "name": "Mersin", "note": "Ekuke ya Mediterané mpo na kosangisa ba container" }
+    },
+    "gatewayTitle": "Bakuke ya Afrika",
+    "gatewayHint": "Pona ekuke mpo na komona corridor mpe bamarché oyo ezali kosunga.",
+    "corridorLabel": "Corridor ya transit",
+    "servesLabel": "Esungaka",
+    "gateways": {
+      "mombasa": {
+        "name": "Mombasa",
+        "country": "Kenya",
+        "corridor": "Corridor ya Nɔrdi",
+        "serves": ["Kenya", "Uganda", "Rwanda", "Burundi", "RDC ya Ɛsti"]
+      },
+      "djibouti": {
+        "name": "Djibouti",
+        "country": "Djibouti",
+        "corridor": "Corridor Djibouti–Addis Abeba",
+        "serves": ["Etiopi", "Djibouti", "Somalia / Somaliland", "Mpembe ya Afrika"]
+      },
+      "daressalaam": {
+        "name": "Dar es Salaam",
+        "country": "Tanzania",
+        "corridor": "Corridor ya Katikati",
+        "serves": ["Tanzania", "Rwanda", "Burundi", "RDC ya Ɛsti"]
+      }
+    },
+    "transitNote": "Bacorridors ya transit ya Afrika ya Katikati ekangisaka bakuke oyo na RD Congo mpe na bamarché ya pembeni. Nzela eyebisami na chargement moko moko.",
+    "incotermsTitle": "Incoterms",
+    "fob": {
+      "title": "FOB",
+      "place": "Istanbul / Mersin",
+      "text": "Yo ozali kopona transporteur; biso totiaka biloko na masuwa na pɔtɔ ya Turki, na douane ya kobimisa esili.",
+      "points": ["KAZAN ezali kosala douane ya kobimisa", "Malamu mpo na basombi oyo bazali na transitaire ya bondimi", "Fret mpe assurance ezali na mokumba ya mosombi"]
+    },
+    "cif": {
+      "title": "CIF",
+      "place": "Mombasa · Djibouti · Dar es Salaam · bacorridors ya transit",
+      "text": "Tozali kobuka fret mpe assurance tii na pɔtɔ ya kokóma; yo ozali kosala douane ya kokɔta mpe kokómisa biloko na kati ya mokili.",
+      "points": ["Fret mpe assurance ya mai ezali na kati", "Devis moko ya ntalo ya kokóma", "Malamu mpo na bacommandes ya container ya liboso mpe oyo ezongelami"]
+    },
+    "paymentTitle": "Bobongo ya kofuta",
+    "lc": {
+      "title": "Lettre ya Crédit (L/C)",
+      "text": "Kofuta oyo banki ebateli mpo na bacommandes minene — ebatelaka mosombisi mpe mosombi tii mikanda ekokani.",
+      "points": ["L/C irrévocable na vue", "Mikanda ekotalama na banki na yo", "Ebongi mpo na bokokani ya liboso"]
+    },
+    "tt": {
+      "title": "Virement ya Banki T/T",
+      "text": "Virement télégraphique mpo na kofuta ya noki mpe pɛtɛɛ elongo na baninga oyo boyebani.",
+      "points": ["Ntango ya acompte mpe solde etiami na proforma", "Mosolo ya banki ya moke koleka L/C", "Elingami mpo na bacommandes oyo ezongelami"]
+    }
+  },
+  "rfq": {
+    "eyebrow": "Devis mpe kotánga ya commande",
+    "title": "Tánga commande na yo ya container ya liboso.",
+    "subtitle": "Kanisa commande na yo molongo na molongo. Totángaka bakartɔ mpe ntango ya kosala noki, sima bureau na biso ya kobimisa ya Istanbul ezongiselaka yo proforma ya molɔngɔ.",
+    "linesTitle": "Bamolongo ya commande",
+    "emptyLines": "Modèle ezali naino te. Bakisa molongo awa na nse, to bakisa modèle longwa na katalogi.",
+    "collection": "Kolekisyɔ",
+    "colour": "Langi",
+    "quantity": "Bakositimi",
+    "quantityHint": "Mitela ya moke ezali bakositimi 50 na modèle / langi (50–100 engebene na modèle).",
+    "addLine": "Bakisa molongo mosusu",
+    "removeLine": "Kolongola molongo",
+    "termsTitle": "Mibeko ya commerce",
+    "incoterm": "Incoterm",
+    "incotermFob": "FOB — Istanbul / Mersin",
+    "incotermCif": "CIF — pɔtɔ ya kokóma",
+    "loadingPort": "Pɔtɔ ya kotia",
+    "ports": { "istanbul": "Istanbul", "mersin": "Mersin" },
+    "destination": "Esika ya kokóma",
+    "destinations": {
+      "mombasa": "Mombasa (Kenya)",
+      "djibouti": "Djibouti",
+      "daressalaam": "Dar es Salaam (Tanzania)",
+      "transit": "Corridor ya transit ya Afrika ya Katikati"
+    },
+    "payment": "Kofuta",
+    "paymentOptions": { "lc": "Lettre ya Crédit (L/C)", "tt": "Virement ya Banki T/T" },
+    "salesModel": "Lolenge ya kotɛka",
+    "salesModels": { "branded": "Kobimisa na marque (KAZAN Menswear)", "privateLabel": "Private label / OEM" },
+    "contactTitle": "Kompanyi na yo",
+    "company": "Nkombo ya kompanyi",
+    "contactName": "Moto oyo tokoki kobenga",
+    "email": "Email ya mosala",
+    "phone": "Telefɔni / WhatsApp",
+    "country": "Mboka",
+    "notes": "Bamoko (kokabola bonene, bamarque, mikolo ya suka)",
+    "summaryTitle": "Kotánga",
+    "totalSuits": "Bakositimi nyonso",
+    "cartons": "Bakartɔ oyo ekanisami",
+    "perCarton": "Na kotalela bakositimi 10 na kartɔ",
+    "production": "Ntango ya kosala",
+    "productionValue": "Mpósó 3–4",
+    "readyWindow": "Ebongi mpo na kotinda",
+    "readyWindowNote": "Etángami longwa na kondimisama ya commande mpe kondimama ya sample.",
+    "submit": "Tinda RFQ na bureau ya kobimisa",
+    "submitting": "Ezali kotinda…",
+    "successTitle": "RFQ ekómi",
+    "successText": "Matondi. Mosenga na yo ezali na bureau na biso ya kobimisa ya Istanbul — tozali kozela facture proforma ya molɔngɔ nsima ya moke.",
+    "referenceLabel": "Référence",
+    "cartonsLabel": "Bakartɔ oyo ekanisami",
+    "scheduleLabel": "Programme ya kosala",
+    "readyBetween": "Ebongi kati na {from} mpe {to}",
+    "newRequest": "Banda kotánga ya sika",
+    "errors": {
+      "required": "Esika oyo esengeli kotondisama.",
+      "email": "Kotia adrese ya email ya solo.",
+      "minQty": "Mitela ya moke ezali bakositimi 50 na molongo.",
+      "noLines": "Bakisa mbala moko minso molongo moko ya commande.",
+      "server": "Serveur ekokaki te kosala mosenga na yo. Tala formulaire mpe meká lisusu.",
+      "network": "Mpas na réseau. Meká lisusu to benga biso na WhatsApp."
+    }
+  },
+  "footer": {
+    "tagline": "Bilamba ya mibali ya lokumu ya kimia, esalemi malamu na Türkiye mpo na Afrika ya Katikati mpe ya Ɛsti.",
+    "scopeNote": "Bakositimi ya mibali ya lɔkɔlɔ kaka — tricot, biteni ya kaka moko moko to bilamba ya kobwaka ezali te.",
+    "navTitle": "Zwa",
+    "deskTitle": "Bureau ya kobimisa ya Istanbul",
+    "address": "Istanbul, Türkiye",
+    "hours": "Lundi–Vendredi · 09:00–18:00 (GMT+3)",
+    "whatsappCta": "WhatsApp bureau ya B2B",
+    "complianceTitle": "Bokokani ya commerce",
+    "complianceBadge": "Ekomami malamu: ITC Trade Map (HS 2022) · Ministère ya Commerce ya T.C. (GTİP)",
+    "languageTitle": "Lokóta",
+    "rights": "© KAZAN Menswear. Makoki nyonso ebatelami. Mituna ya commerce ya bwanya mpe ya kobimisa kaka."
+  }
+}

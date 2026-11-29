@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "title": "KAZAN Menswear — Türkiye Üretimi | Orta ve Doğu Afrika İçin Erkek Takım Elbise İhracatı",
+    "description": "İstanbul'dan Orta ve Doğu Afrika'daki toptan alıcılara dokuma erkek takım elbise (2 parça ve 3 parça). EU 46–60, minimum sipariş 50–100 adet, 3–4 hafta termin, markalı ihracat veya özel etiket. FOB İstanbul/Mersin, CIF Mombasa, Djibouti, Dar es Salaam."
+  },
+  "common": {
+    "close": "Kapat",
+    "language": "Dil",
+    "madeIn": "Türkiye Üretimi",
+    "gsm": "gsm",
+    "suits": "takım",
+    "cartons": "koli",
+    "weeks": "hafta",
+    "hsCode": "HS",
+    "skipToContent": "İçeriğe geç"
+  },
+  "nav": {
+    "collections": "Koleksiyonlar",
+    "climate": "İklim ve Konumlandırma",
+    "specs": "B2B Şartlar ve HS",
+    "logistics": "Lojistik",
+    "quote": "Teklif Hesaplayıcı",
+    "cta": "Teklif İsteyin",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "home": "KAZAN Menswear — ana sayfa"
+  },
+  "hero": {
+    "eyebrow": "Dokuma erkek takım elbise · İstanbul ihracat evi",
+    "titleA": "Türkiye'de dikildi.",
+    "titleB": "Afrika'nın toplantı salonları için tasarlandı.",
+    "subtitle": "KAZAN Menswear, Orta ve Doğu Afrika'daki toptan alıcılara iş, resmi protokol ve düğünler için 2 parça ve 3 parça dokuma takım elbise sunar — tutarlı beden ölçüleri, iklime uygun kumaşlar ve eksiksiz hazırlanmış ihracat evrakı.",
+    "ctaPrimary": "Koleksiyonları keşfedin",
+    "ctaSecondary": "Teklif tahmini alın",
+    "regionLabel": "Hedef bölge",
+    "regionValue": "Orta ve Doğu Afrika",
+    "scopeTitle": "Ürün kapsamı",
+    "scope": "İş, resmi protokol ve düğünler için 2 parça ve 3 parça dokuma erkek takım elbise.",
+    "excludesTitle": "Kapsam dışı",
+    "excludes": "Örme giysiler, tekli ayrı parçalar ve ikinci el (mitumba) giyim.",
+    "imageAlt": "KAZAN Menswear dikim takım elbise kumaşı",
+    "metricsLabel": "Temel ticaret göstergeleri",
+    "metrics": [
+      { "value": "EU 46–60", "label": "Regular ve Slim tam beden serisi" },
+      { "value": "50–100", "label": "MOQ — model / renk başına takım" },
+      { "value": "3–4 hf", "label": "Üretim termini" },
+      { "value": "FOB · CIF", "label": "İstanbul / Mersin'den Afrika'ya" }
+    ]
+  },
+  "catalog": {
+    "eyebrow": "İhracat koleksiyonları",
+    "title": "Üç seri. Tek dikim standardı.",
+    "subtitle": "Her seri kendi HS 2022 alt pozisyonu altında sınıflandırılır; böylece gümrük evrakınız ilk konteynerden itibaren düzenli kalır.",
+    "filterLabel": "HS koduna göre filtrele",
+    "filterAll": "Tüm seriler",
+    "fabric": "Kumaş",
+    "fit": "Kalıp",
+    "use": "Kullanım",
+    "colour": "Renk",
+    "selected": "Seçili",
+    "gsmBadge": "gsm",
+    "addToQuote": "B2B Teklife Ekle",
+    "addedToQuote": "Teklife eklendi",
+    "specSheet": "Teknik Şartname",
+    "badgeHighVolume": "Yüksek Hacim — Sıcak İklim Tercihi",
+    "quoteListTitle": "Teklif listeniz",
+    "quoteListEmpty": "B2B teklifinizi başlatmak için bir renk seçin ve bir model ekleyin.",
+    "quoteListOpen": "Teklif hesaplayıcıyı aç",
+    "removeItem": "Kaldır",
+    "colours": {
+      "deepNavy": "Koyu Lacivert",
+      "charcoal": "Antrasit",
+      "midnightBlack": "Gece Siyahı",
+      "sandBeige": "Kum Bej",
+      "lightGrey": "Açık Gri",
+      "royalBlue": "Saks Mavisi",
+      "black": "Siyah",
+      "emerald": "Zümrüt Yeşili",
+      "deepIndigo": "Koyu İndigo",
+      "burgundy": "Bordo"
+    }
+  },
+  "products": {
+    "classic": {
+      "name": "Klasik Yün Serisi",
+      "hsOfficial": "Yünden veya ince hayvan kılından dokuma erkek ya da erkek çocuk takım elbiseleri",
+      "fabric": "%70 Yün / %30 Polyester",
+      "fit": "Regular ve Slim Fit, Tam Astarlı",
+      "lining": "Tam astarlı",
+      "use": "Kurumsal Yönetici ve Resmi Törenler"
+    },
+    "tropical": {
+      "name": "Tropikal İş Serisi",
+      "hsOfficial": "Sentetik liflerden dokuma erkek ya da erkek çocuk takım elbiseleri",
+      "fabric": "Nefes Alan Sentetik / Viskon",
+      "fit": "Hafif Yarım Astarlı, Tropikal Konfor",
+      "lining": "Yarım astarlı (hafif, nefes alan sırt)",
+      "use": "Günlük İş ve Bölgesel Perakende (Yüksek Hacim)"
+    },
+    "ceremony": {
+      "name": "Tören ve Karışım Serisi",
+      "hsOfficial": "Diğer tekstil malzemelerinden dokuma erkek ya da erkek çocuk takım elbiseleri (pamuk / viskon / elastan karışımları)",
+      "fabric": "Pamuk / Viskon / Elastan Karışımı",
+      "fit": "Modern Slim Fit, 2 Parça ve 3 Parça Seçenekleri",
+      "lining": "Tam astarlı ceket; 3 parça seçenekte yelek",
+      "use": "Düğünler, Galalar ve Premium Resmi Perakende"
+    }
+  },
+  "modal": {
+    "title": "Teknik Şartname",
+    "classification": "HS 2022 sınıflandırması",
+    "fabric": "Kumaş",
+    "gsm": "Kumaş ağırlığı",
+    "lining": "Astar",
+    "fit": "Kalıp",
+    "colours": "Renk seçenekleri",
+    "sizeChart": "EU beden tablosu (46–60)",
+    "sizeNote": "Vücut ölçüleri cm cinsinden yaklaşık değerlerdir. Regular ve Slim Fit, tam beden serisinde sunulur.",
+    "size": "EU beden",
+    "chest": "Göğüs",
+    "waist": "Bel",
+    "jacketLength": "Ceket boyu",
+    "moq": "Minimum sipariş",
+    "moqValue": "Model / renk başına 50–100 takım",
+    "leadTime": "Üretim termini",
+    "leadTimeValue": "3–4 hafta",
+    "models": "Satış modeli",
+    "modelsValue": "Markalı ihracat veya tam özel etiket / OEM",
+    "selectedColour": "Seçilen renk"
+  },
+  "climate": {
+    "eyebrow": "İklime uygun kumaşlar",
+    "title": "İklime yakışan takım elbiseler.",
+    "subtitle": "Avrupa kışlık yünü 340+ gsm düzeyindedir. KAZAN'ın ihracat serisi 190 ile 260 gsm arasındadır — sıcak ovalar, kıyı şehirleri ve yayla akşamları için tasarlanmıştır.",
+    "gaugeTitle": "Kumaş ağırlığı skalası",
+    "gaugeHint": "Skaladaki yerini görmek için bir seri seçin.",
+    "scaleLabel": "Kumaş ağırlığı (gsm)",
+    "winterLabel": "Kışlık yün",
+    "winterNote": "340+ gsm — kuzey yarımküre kışları için üretilmiştir; Orta ve Doğu Afrika'nın çoğunda günlük kullanım için fazla sıcaktır.",
+    "rangeLabel": "KAZAN serisi",
+    "fit": {
+      "classic": "Klimalı toplantı salonları, bakanlıklar ve resmi törenler için yapılandırılmış, premium dokunuşlu kumaş. Yayla şehirlerine ve serin akşamlara uygundur.",
+      "tropical": "Sıcak kıyı ve ova şehirleri için en hafif yapı. Nefes alan, yarım astarlı ve gün boyu rahat hareket imkânı sunar — yüksek hacimli, sıcak iklim tercihimiz.",
+      "ceremony": "Uzun düğün ve gala günleri için hafif esneklikli, orta ağırlıkta kumaş. Derinliğini koruyan zengin mücevher tonları."
+    },
+    "positioningTitle": "Orta-üst segment konumlandırması",
+    "positioningSubtitle": "Düşük bütçeli ithalat ve mitumbaya kıyasla daha yüksek kalite ve tutarlılık — Avrupa lüksüne kıyasla daha erişilebilir varış maliyeti.",
+    "criteria": "Kriterler",
+    "columns": ["KAZAN Menswear", "Düşük bütçeli Çin ithalatı", "Mitumba (ikinci el)", "Avrupalı lüks markalar"],
+    "rows": [
+      {
+        "label": "Kumaş ve işçilik",
+        "cells": [
+          "Yün karışımları ve geliştirilmiş sentetikler, astarlı, usulüne uygun dikim",
+          "Değişken kumaş kalitesi, basit işçilik",
+          "Geçmişi bilinmeyen kullanılmış giysiler",
+          "Olağanüstü, neredeyse ısmarlama"
+        ]
+      },
+      {
+        "label": "Partiler arası tutarlılık",
+        "cells": [
+          "Tekrar siparişlerde aynı şartname, beden serisi ve ton",
+          "Sevkiyatlar arasında sıklıkla değişir",
+          "Yok — karışık, ayrıştırılmamış partiler",
+          "Çok yüksek"
+        ]
+      },
+      {
+        "label": "Afrika'da varış maliyeti",
+        "cells": [
+          "Erişilebilir orta-üst fiyat noktası",
+          "En düşük fiyat",
+          "Düşük, ancak perakende için marka değeri yok",
+          "En yüksek — vergi ve navlun yükü ağır"
+        ]
+      },
+      {
+        "label": "İklime uygunluk",
+        "cells": [
+          "Sıcak ve yayla pazarlarına göre ayarlanmış 190–260 gsm",
+          "Standart ağırlıklar",
+          "Çoğunlukla ılıman iklime uygun ağır takım elbiseler",
+          "Çoğunlukla 300+ gsm kışlık ağırlıklar"
+        ]
+      },
+      {
+        "label": "Marka ve özel etiket",
+        "cells": [
+          "Markalı ihracat veya tam OEM / özel etiket",
+          "OEM mümkün, kalite değişken",
+          "Üzerine marka inşa edilemez",
+          "Marka kontrollü, OEM yok"
+        ]
+      }
+    ],
+    "legend": "Daha fazla dolu nokta = orta-üst segment perakende programı için daha güçlü uyum."
+  },
+  "specs": {
+    "eyebrow": "Ticari standartlar",
+    "title": "Ciddi alıcılar için net şartlar.",
+    "subtitle": "Bir ithalatçının ilk siparişini planlaması için gereken her şey — bedenler, miktarlar, termin süresi ve marka modeli.",
+    "cards": [
+      {
+        "title": "Bedenler",
+        "value": "EU 46–60",
+        "text": "Regular ve Slim Fit, her model için tam beden serisi."
+      },
+      {
+        "title": "Minimum sipariş (MOQ)",
+        "value": "50–100 takım",
+        "text": "Model ve renk başına; proforma faturada teyit edilir."
+      },
+      {
+        "title": "Üretim termini",
+        "value": "3–4 hafta",
+        "text": "Onaylı siparişten ve onaylanmış numunelerden fabrika teslimine hazır olmaya kadar."
+      },
+      {
+        "title": "Satış modelleri",
+        "value": "Markalı · OEM",
+        "text": "Markalı ihracat (KAZAN Menswear) veya tam Özel Etiket / OEM desteği."
+      }
+    ],
+    "hsTitle": "HS 2022 sınıflandırması",
+    "hsSubtitle": "ITC Trade Map (HS 2022) ve T.C. Ticaret Bakanlığı GTİP tarife yapısı ile doğrulanmıştır.",
+    "verified": "Doğrulandı",
+    "colCode": "HS 2022",
+    "colDescription": "Resmi tanım",
+    "colSeries": "KAZAN serisi",
+    "colFabric": "Kumaş",
+    "source": "Kaynaklar: ITC Trade Map (HS 2022) · T.C. Ticaret Bakanlığı (GTİP). Türk GTİP kodları, 6 haneli HS kodunu ulusal hanelerle genişletir.",
+    "excludedTitle": "Kapsamımız dışında",
+    "excluded": ["Örme giysiler (HS fasıl 61)", "Tekli ayrı parçalar (yalnızca ceket veya pantolon)", "İkinci el giyim (mitumba)"]
+  },
+  "logistics": {
+    "eyebrow": "İhracat lojistiği",
+    "title": "Boğaz'dan deponuza.",
+    "subtitle": "İki Türk yükleme limanı, üç büyük Afrika kapısı ve kargoyu iç bölgelere taşıyan bölgesel koridorlar.",
+    "originTitle": "Türkiye limanları",
+    "origins": {
+      "istanbul": { "name": "İstanbul", "note": "Marmara bölgesi üretimi için ana yükleme limanı" },
+      "mersin": { "name": "Mersin", "note": "Konteyner konsolidasyonu için Akdeniz kapısı" }
+    },
+    "gatewayTitle": "Afrika kapıları",
+    "gatewayHint": "Hizmet verdiği koridoru ve pazarları görmek için bir kapı seçin.",
+    "corridorLabel": "Transit koridor",
+    "servesLabel": "Hizmet verdiği pazarlar",
+    "gateways": {
+      "mombasa": {
+        "name": "Mombasa",
+        "country": "Kenya",
+        "corridor": "Kuzey Koridoru",
+        "serves": ["Kenya", "Uganda", "Ruanda", "Burundi", "Doğu DKC"]
+      },
+      "djibouti": {
+        "name": "Cibuti",
+        "country": "Cibuti",
+        "corridor": "Cibuti–Addis Ababa Koridoru",
+        "serves": ["Etiyopya", "Cibuti", "Somali / Somaliland", "Afrika Boynuzu"]
+      },
+      "daressalaam": {
+        "name": "Dar es Salaam",
+        "country": "Tanzanya",
+        "corridor": "Merkez Koridoru",
+        "serves": ["Tanzanya", "Ruanda", "Burundi", "Doğu DKC"]
+      }
+    },
+    "transitNote": "Orta Afrika transit koridorları bu kapıları Demokratik Kongo Cumhuriyeti'ne ve komşu pazarlara bağlar. Güzergâh her sevkiyat için ayrıca teyit edilir.",
+    "incotermsTitle": "Incoterms",
+    "fob": {
+      "title": "FOB",
+      "place": "İstanbul / Mersin",
+      "text": "Taşıyıcıyı siz belirlersiniz; biz malı Türk limanında, ihracat gümrük işlemleri tamamlanmış olarak gemiye teslim ederiz.",
+      "points": ["İhracat gümrükleme KAZAN tarafından yapılır", "Güvendiği bir nakliyecisi olan alıcılar için en uygunu", "Navlun ve sigorta alıcıya aittir"]
+    },
+    "cif": {
+      "title": "CIF",
+      "place": "Mombasa · Cibuti · Dar es Salaam · transit koridorlar",
+      "text": "Varış limanına kadar navlun ve sigortayı biz ayarlarız; ithalat gümrükleme ve iç bölge teslimatını siz yönetirsiniz.",
+      "points": ["Navlun ve deniz sigortası dâhildir", "Tek kalemde varış maliyeti teklifi", "İlk ve tekrar konteyner siparişleri için ideal"]
+    },
+    "paymentTitle": "Ödeme yöntemleri",
+    "lc": {
+      "title": "Akreditif (L/C)",
+      "text": "Büyük programlar için banka teminatlı ödeme — belgeler uygun olana kadar hem ihracatçıyı hem ithalatçıyı korur.",
+      "points": ["Görüldüğünde ödenir, gayri kabili rücu L/C", "Belgeler bankanız tarafından kontrol edilir", "İlk kez çalışılan iş ortaklıkları için uygundur"]
+    },
+    "tt": {
+      "title": "T/T Banka Havalesi",
+      "text": "Köklü iş ortaklarıyla daha hızlı ve daha basit tahsilat için telgrafik havale.",
+      "points": ["Avans ve bakiye takvimi proformada belirlenir", "L/C'ye göre daha düşük banka maliyeti", "Tekrar siparişler için tercih edilir"]
+    }
+  },
+  "rfq": {
+    "eyebrow": "Teklif ve sipariş hesaplayıcı",
+    "title": "İlk konteyner siparişinizi tahmin edin.",
+    "subtitle": "Siparişinizi satır satır oluşturun. Koli sayısını ve üretim zamanlamasını anında hesaplarız; ardından İstanbul ihracat ekibimiz resmi bir proforma ile yanıt verir.",
+    "linesTitle": "Sipariş kalemleri",
+    "emptyLines": "Henüz model yok. Aşağıdan bir kalem ekleyin veya katalogdan model ekleyin.",
+    "collection": "Koleksiyon",
+    "colour": "Renk",
+    "quantity": "Takım",
+    "quantityHint": "Model / renk başına en az 50 takım (modele göre 50–100).",
+    "addLine": "Başka bir kalem ekle",
+    "removeLine": "Kalemi kaldır",
+    "termsTitle": "Ticari şartlar",
+    "incoterm": "Incoterm",
+    "incotermFob": "FOB — İstanbul / Mersin",
+    "incotermCif": "CIF — varış limanı",
+    "loadingPort": "Yükleme limanı",
+    "ports": { "istanbul": "İstanbul", "mersin": "Mersin" },
+    "destination": "Varış yeri",
+    "destinations": {
+      "mombasa": "Mombasa (Kenya)",
+      "djibouti": "Cibuti",
+      "daressalaam": "Dar es Salaam (Tanzanya)",
+      "transit": "Orta Afrika transit koridoru"
+    },
+    "payment": "Ödeme",
+    "paymentOptions": { "lc": "Akreditif (L/C)", "tt": "T/T Banka Havalesi" },
+    "salesModel": "Satış modeli",
+    "salesModels": { "branded": "Markalı ihracat (KAZAN Menswear)", "privateLabel": "Özel etiket / OEM" },
+    "contactTitle": "Şirketiniz",
+    "company": "Şirket adı",
+    "contactName": "İletişim kişisi",
+    "email": "Kurumsal e-posta",
+    "phone": "Telefon / WhatsApp",
+    "country": "Ülke",
+    "notes": "Notlar (beden dağılımı, etiketler, teslim tarihleri)",
+    "summaryTitle": "Tahmin",
+    "totalSuits": "Toplam takım",
+    "cartons": "Tahmini koli",
+    "perCarton": "Koli başına 10 takım esas alınmıştır",
+    "production": "Üretim süresi",
+    "productionValue": "3–4 hafta",
+    "readyWindow": "Sevkiyata hazır",
+    "readyWindowNote": "Sipariş teyidi ve numune onayından itibaren hesaplanır.",
+    "submit": "Teklif talebini ihracat ekibine gönder",
+    "submitting": "Gönderiliyor…",
+    "successTitle": "Teklif talebi alındı",
+    "successText": "Teşekkür ederiz. Talebiniz İstanbul ihracat ekibimizde — kısa süre içinde resmi bir proforma fatura bekleyebilirsiniz.",
+    "referenceLabel": "Referans",
+    "cartonsLabel": "Tahmini koli",
+    "scheduleLabel": "Üretim takvimi",
+    "readyBetween": "{from} ile {to} arasında hazır",
+    "newRequest": "Yeni tahmin başlat",
+    "errors": {
+      "required": "Bu alan zorunludur.",
+      "email": "Geçerli bir e-posta adresi girin.",
+      "minQty": "Kalem başına en az 50 takım.",
+      "noLines": "En az bir sipariş kalemi ekleyin.",
+      "server": "Sunucu talebinizi işleyemedi. Lütfen formu kontrol edip tekrar deneyin.",
+      "network": "Ağ hatası. Lütfen tekrar deneyin veya bizimle WhatsApp üzerinden iletişime geçin."
+    }
+  },
+  "footer": {
+    "tagline": "Orta ve Doğu Afrika için Türkiye'de dikilen, sessiz lüks erkek giyim.",
+    "scopeNote": "Yalnızca dokuma erkek takım elbise — örme giyim, ayrı parçalar veya ikinci el ürün yoktur.",
+    "navTitle": "Keşfedin",
+    "deskTitle": "İstanbul ihracat ekibi",
+    "address": "İstanbul, Türkiye",
+    "hours": "Pzt–Cum · 09:00–18:00 (GMT+3)",
+    "whatsappCta": "WhatsApp B2B hattı",
+    "complianceTitle": "Ticari uyumluluk",
+    "complianceBadge": "Doğrulanmış veri: ITC Trade Map (HS 2022) · T.C. Ticaret Bakanlığı (GTİP)",
+    "languageTitle": "Dil",
+    "rights": "© KAZAN Menswear. Tüm hakları saklıdır. Yalnızca toptan ve ihracat talepleri."
+  }
+}

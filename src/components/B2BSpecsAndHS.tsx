@@ -1,0 +1,136 @@
+"use client";
+
+import {
+  BadgeCheck,
+  Ban,
+  Boxes,
+  Clock,
+  Ruler,
+  Tag,
+} from "lucide-react";
+import { HS_TABLE } from "@/lib/products";
+import { useDict } from "./LocaleProvider";
+import { Reveal } from "./ui/Reveal";
+import { SectionHeading } from "./ui/SectionHeading";
+
+const CARD_ICONS = [Ruler, Boxes, Clock, Tag] as const;
+
+export function B2BSpecsAndHS() {
+  const dict = useDict();
+
+  return (
+    <section id="specs" className="scroll-mt-20 py-20 sm:py-28">
+      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+        <SectionHeading
+          eyebrow={dict.specs.eyebrow}
+          title={dict.specs.title}
+          subtitle={dict.specs.subtitle}
+        />
+
+        {/* Commercial Spec Cards */}
+        <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {dict.specs.cards.map((card, idx) => {
+            const Icon = CARD_ICONS[idx] ?? Boxes;
+            return (
+              <Reveal key={card.title} delay={idx * 0.06}>
+                <div className="flex h-full flex-col rounded-3xl border border-line bg-surface p-6 text-start shadow-soft transition-all hover:-translate-y-0.5 hover:border-gold/60 hover:shadow-lift">
+                  <div className="grid h-11 w-11 place-items-center rounded-2xl bg-navy text-gold">
+                    <Icon aria-hidden className="h-5 w-5" />
+                  </div>
+                  <p className="mt-5 text-xs font-semibold uppercase tracking-wider text-slate">
+                    {card.title}
+                  </p>
+                  <p className="mt-1.5 font-display text-2xl font-semibold text-navy">
+                    {card.value}
+                  </p>
+                  <p className="mt-2.5 text-sm leading-relaxed text-slate">{card.text}</p>
+                </div>
+              </Reveal>
+            );
+          })}
+        </div>
+
+        {/* Verified HS 2022 Table + Explicit Exclusions */}
+        <Reveal className="mt-12 grid gap-6 lg:grid-cols-12">
+          <div className="rounded-3xl border border-line bg-surface p-6 shadow-soft sm:p-8 lg:col-span-8 text-start">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h3 className="font-display text-2xl font-semibold text-navy">
+                  {dict.specs.hsTitle}
+                </h3>
+                <p className="mt-1 text-sm text-slate">{dict.specs.hsSubtitle}</p>
+              </div>
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-800">
+                <BadgeCheck aria-hidden className="h-4 w-4 text-emerald-700" />
+                <span>{dict.specs.verified}</span>
+              </span>
+            </div>
+
+            <div className="mt-6 overflow-x-auto rounded-2xl border border-line">
+              <table className="w-full min-w-[560px] text-start text-sm">
+                <thead className="bg-canvas text-xs uppercase text-slate">
+                  <tr>
+                    <th className="px-4 py-3 font-semibold text-start">{dict.specs.colCode}</th>
+                    <th className="px-4 py-3 font-semibold text-start">{dict.specs.colDescription}</th>
+                    <th className="px-4 py-3 font-semibold text-start">{dict.specs.colSeries}</th>
+                    <th className="px-4 py-3 font-semibold text-start">{dict.specs.colFabric}</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {HS_TABLE.map((row) => {
+                    const prod = dict.products[row.productId];
+                    return (
+                      <tr key={row.code} className="hover:bg-canvas/50">
+                        <td className="px-4 py-3.5 font-mono font-bold text-navy whitespace-nowrap" dir="ltr">
+                          {row.code}
+                        </td>
+                        <td className="px-4 py-3.5 text-charcoal leading-relaxed">
+                          {prod.hsOfficial}
+                        </td>
+                        <td className="px-4 py-3.5 font-semibold text-navy whitespace-nowrap">
+                          {prod.name}
+                        </td>
+                        <td className="px-4 py-3.5 text-slate">{prod.fabric}</td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+
+            <p className="mt-4 text-xs leading-relaxed text-slate">{dict.specs.source}</p>
+          </div>
+
+          {/* Excluded Scope Panel */}
+          <div className="flex flex-col justify-between rounded-3xl border border-line bg-navy p-6 text-white shadow-soft sm:p-8 lg:col-span-4 text-start">
+            <div>
+              <div className="inline-flex items-center gap-2 text-xs font-semibold text-gold">
+                <Ban aria-hidden className="h-4 w-4" />
+                <span>{dict.specs.excludedTitle}</span>
+              </div>
+              <ul className="mt-5 space-y-3.5">
+                {dict.specs.excluded.map((item) => (
+                  <li
+                    key={item}
+                    className="flex items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-3.5 text-sm leading-relaxed text-white/85"
+                  >
+                    <span
+                      aria-hidden
+                      className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"
+                    />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="mt-6 border-t border-white/10 pt-5 text-xs text-white/65">
+              <p className="font-mono text-gold">ITC Trade Map · HS 2022 · GTİP</p>
+              <p className="mt-1">{dict.common.madeIn}</p>
+            </div>
+          </div>
+        </Reveal>
+      </div>
+    </section>
+  );
+}

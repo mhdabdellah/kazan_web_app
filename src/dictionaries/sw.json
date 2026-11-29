@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "title": "KAZAN Menswear — Imetengenezwa Türkiye | Usafirishaji wa Suti za Kiume kwa Afrika ya Kati na Mashariki",
+    "description": "Suti za kiume za kitambaa cha kufuma (vipande 2 na vipande 3) kutoka Istanbul kwa wanunuzi wa jumla katika Afrika ya Kati na Mashariki. EU 46–60, MOQ 50–100, muda wa uzalishaji wiki 3–4, usafirishaji wenye chapa au private label. FOB Istanbul/Mersin, CIF Mombasa, Djibouti, Dar es Salaam."
+  },
+  "common": {
+    "close": "Funga",
+    "language": "Lugha",
+    "madeIn": "Imetengenezwa Türkiye",
+    "gsm": "gsm",
+    "suits": "suti",
+    "cartons": "katoni",
+    "weeks": "wiki",
+    "hsCode": "HS",
+    "skipToContent": "Ruka hadi maudhui"
+  },
+  "nav": {
+    "collections": "Makusanyo",
+    "climate": "Hali ya Hewa na Nafasi Sokoni",
+    "specs": "Vigezo vya B2B na HS",
+    "logistics": "Usafirishaji",
+    "quote": "Kikadiriaji cha RFQ",
+    "cta": "Omba Nukuu ya Bei",
+    "openMenu": "Fungua menyu",
+    "closeMenu": "Funga menyu",
+    "home": "KAZAN Menswear — mwanzo"
+  },
+  "hero": {
+    "eyebrow": "Suti za kiume za kitambaa cha kufuma · Nyumba ya usafirishaji ya Istanbul",
+    "titleA": "Imeshonwa Türkiye.",
+    "titleB": "Imeundwa kwa vyumba vya mikutano vya Afrika.",
+    "subtitle": "KAZAN Menswear huwahudumia wanunuzi wa jumla kote Afrika ya Kati na Mashariki kwa suti za vipande 2 na vipande 3 za kitambaa cha kufuma kwa ajili ya biashara, itifaki rasmi na harusi — vipimo vinavyolingana, vitambaa vinavyofaa hali ya hewa, na nyaraka za usafirishaji zilizokamilishwa ipasavyo.",
+    "ctaPrimary": "Gundua makusanyo",
+    "ctaSecondary": "Pata makadirio ya bei",
+    "regionLabel": "Eneo lengwa",
+    "regionValue": "Afrika ya Kati na Mashariki",
+    "scopeTitle": "Wigo wa bidhaa",
+    "scope": "Suti za kiume za kitambaa cha kufuma, vipande 2 na vipande 3, kwa ajili ya biashara, itifaki rasmi na harusi.",
+    "excludesTitle": "Hatutoi",
+    "excludes": "Nguo za kusokotwa (knitted), vipande vya pekee (separates) na nguo za mitumba.",
+    "imageAlt": "Kitambaa cha suti iliyoshonwa ya KAZAN Menswear",
+    "metricsLabel": "Vipimo muhimu vya biashara",
+    "metrics": [
+      { "value": "EU 46–60", "label": "Saizi kamili za Regular na Slim" },
+      { "value": "50–100", "label": "MOQ — suti kwa kila mtindo / rangi" },
+      { "value": "3–4 wiki", "label": "Muda wa uzalishaji" },
+      { "value": "FOB · CIF", "label": "Istanbul / Mersin hadi Afrika" }
+    ]
+  },
+  "catalog": {
+    "eyebrow": "Makusanyo ya usafirishaji",
+    "title": "Mfululizo mitatu. Kiwango kimoja cha ushonaji.",
+    "subtitle": "Kila mfululizo umeainishwa chini ya kifungu chake kidogo cha HS 2022, ili nyaraka zako za forodha ziwe safi tangu kontena la kwanza.",
+    "filterLabel": "Chuja kwa msimbo wa HS",
+    "filterAll": "Mfululizo wote",
+    "fabric": "Kitambaa",
+    "fit": "Mkato",
+    "use": "Matumizi",
+    "colour": "Rangi",
+    "selected": "Imechaguliwa",
+    "gsmBadge": "gsm",
+    "addToQuote": "Ongeza kwenye Nukuu ya B2B",
+    "addedToQuote": "Imeongezwa kwenye nukuu",
+    "specSheet": "Karatasi ya Vigezo vya Kiufundi",
+    "badgeHighVolume": "Kiasi Kikubwa — Chaguo la Hali ya Hewa ya Joto",
+    "quoteListTitle": "Orodha yako ya nukuu",
+    "quoteListEmpty": "Chagua rangi na uongeze mtindo ili kuanza nukuu yako ya B2B.",
+    "quoteListOpen": "Fungua kikadiriaji cha RFQ",
+    "removeItem": "Ondoa",
+    "colours": {
+      "deepNavy": "Bluu Bahari Iliyokolea",
+      "charcoal": "Kijivu Makaa",
+      "midnightBlack": "Nyeusi ya Usiku wa Manane",
+      "sandBeige": "Beige ya Mchanga",
+      "lightGrey": "Kijivu Hafifu",
+      "royalBlue": "Bluu ya Kifalme",
+      "black": "Nyeusi",
+      "emerald": "Kijani Zumaridi",
+      "deepIndigo": "Indigo Iliyokolea",
+      "burgundy": "Burgundy"
+    }
+  },
+  "products": {
+    "classic": {
+      "name": "Mfululizo wa Classic Wool",
+      "hsOfficial": "Suti za kiume au za wavulana za kitambaa cha kufuma za sufu au nywele laini za wanyama",
+      "fabric": "Sufu 70% / Polyester 30%",
+      "fit": "Regular na Slim Fit, Zenye Bitana Kamili",
+      "lining": "Bitana kamili",
+      "use": "Mashirika ya Hadhi ya Juu na Sherehe Rasmi"
+    },
+    "tropical": {
+      "name": "Mfululizo wa Tropical Business",
+      "hsOfficial": "Suti za kiume au za wavulana za kitambaa cha kufuma cha nyuzi sintetiki",
+      "fabric": "Sintetiki Inayopitisha Hewa / Viscose",
+      "fit": "Nyepesi, Bitana Nusu, Starehe ya Tropiki",
+      "lining": "Bitana nusu (mgongo mwepesi unaopitisha hewa)",
+      "use": "Biashara za Kila Siku na Rejareja ya Kikanda (Kiasi Kikubwa)"
+    },
+    "ceremony": {
+      "name": "Mfululizo wa Ceremony na Blend",
+      "hsOfficial": "Suti za kiume au za wavulana za kitambaa cha kufuma cha malighafi nyingine za nguo (mchanganyiko wa pamba / viscose / elastane)",
+      "fabric": "Mchanganyiko wa Pamba / Viscose / Elastane",
+      "fit": "Modern Slim Fit, Chaguo la Vipande 2 na Vipande 3",
+      "lining": "Koti lenye bitana kamili; fulana ya ndani katika chaguo la vipande 3",
+      "use": "Harusi, Hafla za Gala na Rejareja ya Hadhi ya Juu Rasmi"
+    }
+  },
+  "modal": {
+    "title": "Karatasi ya Vigezo vya Kiufundi",
+    "classification": "Uainishaji wa HS 2022",
+    "fabric": "Kitambaa",
+    "gsm": "Uzito wa kitambaa",
+    "lining": "Bitana",
+    "fit": "Mkato",
+    "colours": "Rangi zinazopatikana",
+    "sizeChart": "Jedwali la saizi za EU (46–60)",
+    "sizeNote": "Vipimo elekezi vya mwili kwa sentimita. Regular na Slim Fit zinapatikana katika saizi zote.",
+    "size": "Saizi ya EU",
+    "chest": "Kifua",
+    "waist": "Kiuno",
+    "jacketLength": "Urefu wa koti",
+    "moq": "Oda ya chini",
+    "moqValue": "Suti 50–100 kwa kila mtindo / rangi",
+    "leadTime": "Muda wa uzalishaji",
+    "leadTimeValue": "Wiki 3–4",
+    "models": "Mfumo wa mauzo",
+    "modelsValue": "Usafirishaji wenye chapa au private label kamili / OEM",
+    "selectedColour": "Rangi iliyochaguliwa"
+  },
+  "climate": {
+    "eyebrow": "Vitambaa vinavyolingana na hali ya hewa",
+    "title": "Suti zinazofaa hali ya hewa.",
+    "subtitle": "Sufu ya baridi ya Ulaya huwa na zaidi ya gsm 340. Mkusanyiko wa KAZAN wa usafirishaji uko kati ya gsm 190 na 260 — umeundwa kwa nyanda za chini zenye joto, miji ya pwani na jioni za nyanda za juu.",
+    "gaugeTitle": "Kipimo cha uzito wa kitambaa",
+    "gaugeHint": "Chagua mfululizo ili kuona mahali ulipo kwenye kipimo.",
+    "scaleLabel": "Uzito wa kitambaa (gsm)",
+    "winterLabel": "Sufu ya baridi",
+    "winterNote": "Zaidi ya gsm 340 — imeundwa kwa baridi ya kaskazini mwa dunia; ni nzito mno kwa kuvaliwa kila siku katika sehemu kubwa ya Afrika ya Kati na Mashariki.",
+    "rangeLabel": "Mkusanyiko wa KAZAN",
+    "fit": {
+      "classic": "Muundo imara na mguso wa hadhi ya juu kwa vyumba vya mikutano vyenye kiyoyozi, wizara na sherehe rasmi. Inafaa miji ya nyanda za juu na jioni zenye baridi kidogo.",
+      "tropical": "Ujenzi mwepesi zaidi kwa miji ya pwani na nyanda za chini yenye joto. Inapitisha hewa, ina bitana nusu na ni rahisi kutembea nayo siku nzima — chaguo letu la kiasi kikubwa kwa hali ya hewa ya joto.",
+      "ceremony": "Uzito wa kati wenye unyumbufu kidogo kwa siku ndefu za harusi na hafla za gala. Rangi tajiri za vito zinazodumisha kina chake."
+    },
+    "positioningTitle": "Nafasi ya kati hadi juu",
+    "positioningSubtitle": "Ubora na uthabiti wa juu kuliko bidhaa za bei nafuu zinazoagizwa na mitumba — gharama ya kufikisha mzigo inayofikika zaidi kuliko anasa ya Ulaya.",
+    "criteria": "Vigezo",
+    "columns": ["KAZAN Menswear", "Bidhaa za bei nafuu kutoka China", "Mitumba (nguo zilizotumika)", "Chapa za anasa za Ulaya"],
+    "rows": [
+      {
+        "label": "Kitambaa na ushonaji",
+        "cells": [
+          "Mchanganyiko wa sufu na sintetiki zilizobuniwa, zenye bitana, zilizoshonwa ipasavyo",
+          "Ubora wa kitambaa hubadilika, ushonaji wa kawaida",
+          "Nguo zilizovaliwa zisizojulikana historia yake",
+          "Wa kipekee, karibu wa kushonewa mahsusi"
+        ]
+      },
+      {
+        "label": "Uthabiti kati ya kundi na kundi",
+        "cells": [
+          "Vigezo, saizi na kivuli vilevile katika oda za kurudia",
+          "Mara nyingi hubadilika kati ya shehena",
+          "Hakuna — mizigo iliyochanganywa isiyopangwa",
+          "Wa juu sana"
+        ]
+      },
+      {
+        "label": "Gharama ya kufikisha mzigo Afrika",
+        "cells": [
+          "Bei inayofikika ya kati hadi juu",
+          "Bei ya chini kabisa",
+          "Ya chini, lakini haina thamani ya chapa kwa rejareja",
+          "Ya juu kabisa — ushuru na usafirishaji mzito"
+        ]
+      },
+      {
+        "label": "Kufaa hali ya hewa",
+        "cells": [
+          "gsm 190–260 zilizorekebishwa kwa masoko ya joto na nyanda za juu",
+          "Uzito wa jumla usiolenga hali ya hewa",
+          "Mara nyingi suti nzito za hali ya hewa ya wastani",
+          "Mara nyingi uzito wa baridi wa zaidi ya gsm 300"
+        ]
+      },
+      {
+        "label": "Chapa na private label",
+        "cells": [
+          "Usafirishaji wenye chapa au OEM / private label kamili",
+          "OEM inawezekana, ubora hutofautiana",
+          "Hakuna chapa ya kujengea",
+          "Chapa inadhibitiwa, hakuna OEM"
+        ]
+      }
+    ],
+    "legend": "Vitone vingi zaidi vilivyojazwa = kufaa zaidi kwa mpango wa rejareja wa kati hadi juu."
+  },
+  "specs": {
+    "eyebrow": "Viwango vya kibiashara",
+    "title": "Masharti wazi kwa wanunuzi makini.",
+    "subtitle": "Kila kitu ambacho mwagizaji anahitaji kupanga oda yake ya kwanza — saizi, kiasi, muda wa uzalishaji na mfumo wa chapa.",
+    "cards": [
+      {
+        "title": "Saizi",
+        "value": "EU 46–60",
+        "text": "Regular na Slim Fit, saizi kamili kwa kila mtindo."
+      },
+      {
+        "title": "Oda ya chini (MOQ)",
+        "value": "Suti 50–100",
+        "text": "Kwa kila mtindo na kila rangi, inathibitishwa kwenye proforma."
+      },
+      {
+        "title": "Muda wa uzalishaji",
+        "value": "Wiki 3–4",
+        "text": "Kuanzia oda iliyothibitishwa na sampuli zilizoidhinishwa hadi utayari wa ex-works."
+      },
+      {
+        "title": "Mifumo ya mauzo",
+        "value": "Chapa · OEM",
+        "text": "Usafirishaji wenye chapa (KAZAN Menswear) au huduma kamili ya Private Label / OEM."
+      }
+    ],
+    "hsTitle": "Uainishaji wa HS 2022",
+    "hsSubtitle": "Umehakikiwa kwa ITC Trade Map (HS 2022) na muundo wa ushuru wa GTİP wa Wizara ya Biashara ya T.C.",
+    "verified": "Imehakikiwa",
+    "colCode": "HS 2022",
+    "colDescription": "Maelezo rasmi",
+    "colSeries": "Mfululizo wa KAZAN",
+    "colFabric": "Kitambaa",
+    "source": "Vyanzo: ITC Trade Map (HS 2022) · Wizara ya Biashara ya T.C. (GTİP). Misimbo ya GTİP ya Türkiye huongeza tarakimu za kitaifa kwenye msimbo wa HS wa tarakimu 6.",
+    "excludedTitle": "Nje ya wigo wetu",
+    "excluded": ["Nguo za kusokotwa (HS sura ya 61)", "Vipande vya pekee (koti au suruali peke yake)", "Nguo zilizotumika (mitumba)"]
+  },
+  "logistics": {
+    "eyebrow": "Usafirishaji wa nje",
+    "title": "Kutoka Bosphorus hadi ghala lako.",
+    "subtitle": "Bandari mbili za kupakia za Türkiye, milango mikuu mitatu ya Afrika na ukanda wa kikanda unaosafirisha mizigo bara.",
+    "originTitle": "Bandari za Türkiye",
+    "origins": {
+      "istanbul": { "name": "Istanbul", "note": "Bandari kuu ya kupakia kwa uzalishaji wa eneo la Marmara" },
+      "mersin": { "name": "Mersin", "note": "Lango la Mediterania kwa ukusanyaji wa makontena" }
+    },
+    "gatewayTitle": "Milango ya Afrika",
+    "gatewayHint": "Chagua lango ili kuona ukanda na masoko inayohudumia.",
+    "corridorLabel": "Ukanda wa usafirishaji",
+    "servesLabel": "Inahudumia",
+    "gateways": {
+      "mombasa": {
+        "name": "Mombasa",
+        "country": "Kenya",
+        "corridor": "Ukanda wa Kaskazini",
+        "serves": ["Kenya", "Uganda", "Rwanda", "Burundi", "DRC Mashariki"]
+      },
+      "djibouti": {
+        "name": "Djibouti",
+        "country": "Djibouti",
+        "corridor": "Ukanda wa Djibouti–Addis Ababa",
+        "serves": ["Ethiopia", "Djibouti", "Somalia / Somaliland", "Pembe ya Afrika"]
+      },
+      "daressalaam": {
+        "name": "Dar es Salaam",
+        "country": "Tanzania",
+        "corridor": "Ukanda wa Kati",
+        "serves": ["Tanzania", "Rwanda", "Burundi", "DRC Mashariki"]
+      }
+    },
+    "transitNote": "Korido za usafirishaji za Afrika ya Kati huunganisha milango hii na DR Congo na masoko jirani. Njia ya usafirishaji huthibitishwa kwa kila shehena.",
+    "incotermsTitle": "Incoterms",
+    "fob": {
+      "title": "FOB",
+      "place": "Istanbul / Mersin",
+      "text": "Wewe unamteua msafirishaji; sisi tunakabidhi bidhaa ndani ya meli katika bandari ya Türkiye, zikiwa zimeidhinishwa kwa usafirishaji nje.",
+      "points": ["Uidhinishaji wa usafirishaji nje unashughulikiwa na KAZAN", "Bora kwa wanunuzi walio na wakala wa usafirishaji wanaomwamini", "Mizigo na bima ni gharama ya mnunuzi"]
+    },
+    "cif": {
+      "title": "CIF",
+      "place": "Mombasa · Djibouti · Dar es Salaam · korido za usafirishaji",
+      "text": "Sisi tunakata nafasi ya mizigo na bima hadi bandari ya kufikia; wewe unashughulikia uidhinishaji wa uagizaji na uwasilishaji bara.",
+      "points": ["Mizigo na bima ya baharini vimejumuishwa", "Nukuu moja ya gharama ya kufikisha mzigo", "Bora kwa oda za kwanza na za kurudia za kontena"]
+    },
+    "paymentTitle": "Njia za malipo",
+    "lc": {
+      "title": "Hati ya Mkopo (L/C)",
+      "text": "Malipo yanayodhaminiwa na benki kwa mipango mikubwa — hulinda msafirishaji na mwagizaji hadi nyaraka zikidhi masharti.",
+      "points": ["L/C isiyobatilishika ya papo hapo", "Nyaraka hukaguliwa na benki yako", "Inafaa kwa ushirikiano wa mara ya kwanza"]
+    },
+    "tt": {
+      "title": "Uhamisho wa Benki wa T/T",
+      "text": "Uhamisho wa telegrafu kwa malipo ya haraka na rahisi zaidi na washirika wa muda mrefu.",
+      "points": ["Ratiba ya amana na salio huwekwa kwenye proforma", "Gharama ndogo ya benki kuliko L/C", "Inapendekezwa kwa oda za kurudia"]
+    }
+  },
+  "rfq": {
+    "eyebrow": "Kikadiriaji cha nukuu na oda",
+    "title": "Kadiria oda yako ya kwanza ya kontena.",
+    "subtitle": "Jenga oda yako mstari kwa mstari. Tunakokotoa katoni na muda wa uzalishaji papo hapo, kisha dawati letu la usafirishaji la Istanbul hukujibu kwa proforma rasmi.",
+    "linesTitle": "Mistari ya oda",
+    "emptyLines": "Bado hakuna mitindo. Ongeza mstari hapa chini, au ongeza mitindo kutoka kwenye katalogi.",
+    "collection": "Mkusanyiko",
+    "colour": "Rangi",
+    "quantity": "Suti",
+    "quantityHint": "Kima cha chini suti 50 kwa kila mtindo / rangi (50–100 kulingana na mtindo).",
+    "addLine": "Ongeza mstari mwingine",
+    "removeLine": "Ondoa mstari",
+    "termsTitle": "Masharti ya kibiashara",
+    "incoterm": "Incoterm",
+    "incotermFob": "FOB — Istanbul / Mersin",
+    "incotermCif": "CIF — bandari ya kufikia",
+    "loadingPort": "Bandari ya kupakia",
+    "ports": { "istanbul": "Istanbul", "mersin": "Mersin" },
+    "destination": "Mahali pa kufikia",
+    "destinations": {
+      "mombasa": "Mombasa (Kenya)",
+      "djibouti": "Djibouti",
+      "daressalaam": "Dar es Salaam (Tanzania)",
+      "transit": "Ukanda wa usafirishaji wa Afrika ya Kati"
+    },
+    "payment": "Malipo",
+    "paymentOptions": { "lc": "Hati ya Mkopo (L/C)", "tt": "Uhamisho wa Benki wa T/T" },
+    "salesModel": "Mfumo wa mauzo",
+    "salesModels": { "branded": "Usafirishaji wenye chapa (KAZAN Menswear)", "privateLabel": "Private label / OEM" },
+    "contactTitle": "Kampuni yako",
+    "company": "Jina la kampuni",
+    "contactName": "Mtu wa mawasiliano",
+    "email": "Barua pepe ya biashara",
+    "phone": "Simu / WhatsApp",
+    "country": "Nchi",
+    "notes": "Maelezo (mgawanyo wa saizi, lebo, tarehe za mwisho)",
+    "summaryTitle": "Makadirio",
+    "totalSuits": "Jumla ya suti",
+    "cartons": "Makadirio ya katoni",
+    "perCarton": "Kwa msingi wa suti 10 kwa katoni",
+    "production": "Muda wa uzalishaji",
+    "productionValue": "Wiki 3–4",
+    "readyWindow": "Tayari kwa usafirishaji",
+    "readyWindowNote": "Huhesabiwa kuanzia uthibitisho wa oda na idhini ya sampuli.",
+    "submit": "Tuma RFQ kwa dawati la usafirishaji",
+    "submitting": "Inatuma…",
+    "successTitle": "RFQ imepokelewa",
+    "successText": "Asante. Ombi lako liko kwenye dawati letu la usafirishaji la Istanbul — tarajia ankara rasmi ya proforma hivi karibuni.",
+    "referenceLabel": "Kumbukumbu",
+    "cartonsLabel": "Makadirio ya katoni",
+    "scheduleLabel": "Ratiba ya uzalishaji",
+    "readyBetween": "Tayari kati ya {from} na {to}",
+    "newRequest": "Anza makadirio mapya",
+    "errors": {
+      "required": "Sehemu hii inahitajika.",
+      "email": "Weka anwani sahihi ya barua pepe.",
+      "minQty": "Kima cha chini ni suti 50 kwa kila mstari.",
+      "noLines": "Ongeza angalau mstari mmoja wa oda.",
+      "server": "Seva haikuweza kuchakata ombi lako. Tafadhali kagua fomu na ujaribu tena.",
+      "network": "Hitilafu ya mtandao. Tafadhali jaribu tena au wasiliana nasi kupitia WhatsApp."
+    }
+  },
+  "footer": {
+    "tagline": "Mavazi ya kiume ya anasa tulivu, yaliyoshonwa Türkiye kwa Afrika ya Kati na Mashariki.",
+    "scopeNote": "Suti za kiume za kitambaa cha kufuma pekee — hakuna nguo za kusokotwa, vipande vya pekee wala nguo zilizotumika.",
+    "navTitle": "Gundua",
+    "deskTitle": "Dawati la usafirishaji la Istanbul",
+    "address": "Istanbul, Türkiye",
+    "hours": "Jumatatu–Ijumaa · 09:00–18:00 (GMT+3)",
+    "whatsappCta": "Dawati la B2B kwenye WhatsApp",
+    "complianceTitle": "Uzingatiaji wa biashara",
+    "complianceBadge": "Data imehakikiwa: ITC Trade Map (HS 2022) · Wizara ya Biashara ya T.C. (GTİP)",
+    "languageTitle": "Lugha",
+    "rights": "© KAZAN Menswear. Haki zote zimehifadhiwa. Maswali ya jumla na usafirishaji nje pekee."
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "meta": {
+    "title": "KAZAN Menswear — Made in Türkiye | Men's Suit Export for Central & East Africa",
+    "description": "Woven men's suits (2-piece & 3-piece) from Istanbul for wholesale buyers in Central & East Africa. EU 46–60, MOQ 50–100, 3–4 week lead time, branded export or private label. FOB Istanbul/Mersin, CIF Mombasa, Djibouti, Dar es Salaam."
+  },
+  "common": {
+    "close": "Close",
+    "language": "Language",
+    "madeIn": "Made in Türkiye",
+    "gsm": "gsm",
+    "suits": "suits",
+    "cartons": "cartons",
+    "weeks": "weeks",
+    "hsCode": "HS",
+    "skipToContent": "Skip to content"
+  },
+  "nav": {
+    "collections": "Collections",
+    "climate": "Climate & Positioning",
+    "specs": "B2B Specs & HS",
+    "logistics": "Logistics",
+    "quote": "RFQ Estimator",
+    "cta": "Request a Quote",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "home": "KAZAN Menswear — home"
+  },
+  "hero": {
+    "eyebrow": "Woven men's suits · Istanbul export house",
+    "titleA": "Tailored in Türkiye.",
+    "titleB": "Built for Africa's boardrooms.",
+    "subtitle": "KAZAN Menswear supplies wholesale buyers across Central & East Africa with 2-piece and 3-piece woven suits for business, formal protocol and weddings — consistent sizing, climate-matched fabrics and export documentation done properly.",
+    "ctaPrimary": "Explore the collections",
+    "ctaSecondary": "Get a quote estimate",
+    "regionLabel": "Target region",
+    "regionValue": "Central & East Africa",
+    "scopeTitle": "Product scope",
+    "scope": "Woven men's suits, 2-piece & 3-piece, for business, formal protocol and weddings.",
+    "excludesTitle": "Not offered",
+    "excludes": "Knitted garments, single separates and secondhand (mitumba) clothing.",
+    "imageAlt": "KAZAN Menswear tailored suit fabric",
+    "metricsLabel": "Key trade metrics",
+    "metrics": [
+      { "value": "EU 46–60", "label": "Regular & Slim full size runs" },
+      { "value": "50–100", "label": "MOQ — suits per style / colour" },
+      { "value": "3–4 wks", "label": "Production lead time" },
+      { "value": "FOB · CIF", "label": "Istanbul / Mersin to Africa" }
+    ]
+  },
+  "catalog": {
+    "eyebrow": "Export collections",
+    "title": "Three series. One tailoring standard.",
+    "subtitle": "Each series is classified under its own HS 2022 subheading, so your customs paperwork stays clean from the first container.",
+    "filterLabel": "Filter by HS code",
+    "filterAll": "All series",
+    "fabric": "Fabric",
+    "fit": "Fit",
+    "use": "Use",
+    "colour": "Colour",
+    "selected": "Selected",
+    "gsmBadge": "gsm",
+    "addToQuote": "Add to B2B Quote",
+    "addedToQuote": "Added to quote",
+    "specSheet": "Technical Spec Sheet",
+    "badgeHighVolume": "High Volume — Warm Climate Choice",
+    "quoteListTitle": "Your quote list",
+    "quoteListEmpty": "Pick a colour and add a style to start your B2B quote.",
+    "quoteListOpen": "Open RFQ estimator",
+    "removeItem": "Remove",
+    "colours": {
+      "deepNavy": "Deep Navy",
+      "charcoal": "Charcoal",
+      "midnightBlack": "Midnight Black",
+      "sandBeige": "Sand Beige",
+      "lightGrey": "Light Grey",
+      "royalBlue": "Royal Blue",
+      "black": "Black",
+      "emerald": "Emerald",
+      "deepIndigo": "Deep Indigo",
+      "burgundy": "Burgundy"
+    }
+  },
+  "products": {
+    "classic": {
+      "name": "Classic Wool Series",
+      "hsOfficial": "Woven men's or boys' suits of wool or fine animal hair",
+      "fabric": "70% Wool / 30% Polyester",
+      "fit": "Regular & Slim Fit, Fully Lined",
+      "lining": "Fully lined",
+      "use": "Corporate Executive & Official Ceremonies"
+    },
+    "tropical": {
+      "name": "Tropical Business Series",
+      "hsOfficial": "Woven men's or boys' suits of synthetic fibres",
+      "fabric": "Breathable Synthetic / Viscose",
+      "fit": "Lightweight Half-Lined, Tropical Comfort",
+      "lining": "Half-lined (lightweight, breathable back)",
+      "use": "Daily Business & Regional Retail (High Volume)"
+    },
+    "ceremony": {
+      "name": "Ceremony & Blend Series",
+      "hsOfficial": "Woven men's or boys' suits of other textile materials (cotton / viscose / elastane blends)",
+      "fabric": "Cotton / Viscose / Elastane Blend",
+      "fit": "Modern Slim Fit, 2-Piece & 3-Piece Options",
+      "lining": "Fully lined jacket; waistcoat in 3-piece option",
+      "use": "Weddings, Galas & Premium Formal Retail"
+    }
+  },
+  "modal": {
+    "title": "Technical Specification Sheet",
+    "classification": "HS 2022 classification",
+    "fabric": "Fabric",
+    "gsm": "Fabric weight",
+    "lining": "Lining",
+    "fit": "Fit",
+    "colours": "Colourways",
+    "sizeChart": "EU size chart (46–60)",
+    "sizeNote": "Indicative body measurements in cm. Regular and Slim Fit are offered across the full run.",
+    "size": "EU size",
+    "chest": "Chest",
+    "waist": "Waist",
+    "jacketLength": "Jacket length",
+    "moq": "Minimum order",
+    "moqValue": "50–100 suits per style / colour",
+    "leadTime": "Production lead time",
+    "leadTimeValue": "3–4 weeks",
+    "models": "Sales model",
+    "modelsValue": "Branded export or full private label / OEM",
+    "selectedColour": "Selected colour"
+  },
+  "climate": {
+    "eyebrow": "Climate-matched fabrics",
+    "title": "Suits that suit the climate.",
+    "subtitle": "European winter wool runs 340+ gsm. KAZAN's export range sits between 190 and 260 gsm — engineered for warm lowlands, coastal cities and highland evenings alike.",
+    "gaugeTitle": "Fabric weight gauge",
+    "gaugeHint": "Select a series to see where it sits on the scale.",
+    "scaleLabel": "Fabric weight (gsm)",
+    "winterLabel": "Winter wool",
+    "winterNote": "340+ gsm — built for northern-hemisphere winters; too hot for daily wear in most of Central & East Africa.",
+    "rangeLabel": "KAZAN range",
+    "fit": {
+      "classic": "Structured, premium hand-feel for air-conditioned boardrooms, ministries and official ceremonies. Suited to highland cities and cooler evenings.",
+      "tropical": "The lightest build for hot coastal and lowland cities. Breathable, half-lined and easy to move in all day — our high-volume, warm-climate choice.",
+      "ceremony": "Mid-weight with a little stretch for long wedding and gala days. Rich jewel colours that hold their depth."
+    },
+    "positioningTitle": "Mid-to-upper positioning",
+    "positioningSubtitle": "Higher quality and consistency than budget imports and mitumba — a more accessible landed cost than European luxury.",
+    "criteria": "Criteria",
+    "columns": ["KAZAN Menswear", "Budget Chinese imports", "Mitumba (secondhand)", "European luxury brands"],
+    "rows": [
+      {
+        "label": "Fabric & construction",
+        "cells": [
+          "Wool blends and engineered synthetics, lined, properly tailored",
+          "Variable fabric quality, basic construction",
+          "Worn garments of unknown history",
+          "Exceptional, near-bespoke"
+        ]
+      },
+      {
+        "label": "Batch-to-batch consistency",
+        "cells": [
+          "Same spec, size runs and shade on repeat orders",
+          "Often fluctuates between shipments",
+          "None — mixed, unsorted lots",
+          "Very high"
+        ]
+      },
+      {
+        "label": "Landed cost in Africa",
+        "cells": [
+          "Accessible mid-to-upper price point",
+          "Lowest price",
+          "Low, but no brand value for retail",
+          "Highest — duty and freight heavy"
+        ]
+      },
+      {
+        "label": "Climate suitability",
+        "cells": [
+          "190–260 gsm tuned for warm and highland markets",
+          "Generic weights",
+          "Mostly heavy temperate-climate suits",
+          "Often 300+ gsm winter weights"
+        ]
+      },
+      {
+        "label": "Brand & private label",
+        "cells": [
+          "Branded export or full OEM / private label",
+          "OEM possible, quality varies",
+          "No brand to build on",
+          "Brand-controlled, no OEM"
+        ]
+      }
+    ],
+    "legend": "More filled dots = stronger fit for a mid-to-upper retail programme."
+  },
+  "specs": {
+    "eyebrow": "Commercial standards",
+    "title": "Clear terms for serious buyers.",
+    "subtitle": "Everything an importer needs to plan a first order — sizes, quantities, lead time and brand model.",
+    "cards": [
+      {
+        "title": "Sizing",
+        "value": "EU 46–60",
+        "text": "Regular & Slim Fit, full size runs for every style."
+      },
+      {
+        "title": "Minimum order (MOQ)",
+        "value": "50–100 suits",
+        "text": "Per style and per colour, confirmed in the proforma."
+      },
+      {
+        "title": "Production lead time",
+        "value": "3–4 weeks",
+        "text": "From confirmed order and approved samples to ex-works readiness."
+      },
+      {
+        "title": "Sales models",
+        "value": "Branded · OEM",
+        "text": "Branded export (KAZAN Menswear) or full Private Label / OEM support."
+      }
+    ],
+    "hsTitle": "HS 2022 classification",
+    "hsSubtitle": "Verified against ITC Trade Map (HS 2022) and the T.C. Ministry of Trade GTİP tariff structure.",
+    "verified": "Verified",
+    "colCode": "HS 2022",
+    "colDescription": "Official description",
+    "colSeries": "KAZAN series",
+    "colFabric": "Fabric",
+    "source": "Sources: ITC Trade Map (HS 2022) · T.C. Ministry of Trade (GTİP). Turkish GTİP codes extend the 6-digit HS code with national digits.",
+    "excludedTitle": "Outside our scope",
+    "excluded": ["Knitted garments (HS chapter 61)", "Single separates (jackets or trousers alone)", "Secondhand clothing (mitumba)"]
+  },
+  "logistics": {
+    "eyebrow": "Export logistics",
+    "title": "From the Bosphorus to your warehouse.",
+    "subtitle": "Two Turkish loading ports, three major African gateways and the regional corridors that carry cargo inland.",
+    "originTitle": "Türkiye ports",
+    "origins": {
+      "istanbul": { "name": "Istanbul", "note": "Main loading port for Marmara-region production" },
+      "mersin": { "name": "Mersin", "note": "Mediterranean gateway for container consolidation" }
+    },
+    "gatewayTitle": "African gateways",
+    "gatewayHint": "Select a gateway to see the corridor and markets it serves.",
+    "corridorLabel": "Transit corridor",
+    "servesLabel": "Serves",
+    "gateways": {
+      "mombasa": {
+        "name": "Mombasa",
+        "country": "Kenya",
+        "corridor": "Northern Corridor",
+        "serves": ["Kenya", "Uganda", "Rwanda", "Burundi", "Eastern DRC"]
+      },
+      "djibouti": {
+        "name": "Djibouti",
+        "country": "Djibouti",
+        "corridor": "Djibouti–Addis Ababa Corridor",
+        "serves": ["Ethiopia", "Djibouti", "Somalia / Somaliland", "Horn of Africa"]
+      },
+      "daressalaam": {
+        "name": "Dar es Salaam",
+        "country": "Tanzania",
+        "corridor": "Central Corridor",
+        "serves": ["Tanzania", "Rwanda", "Burundi", "Eastern DRC"]
+      }
+    },
+    "transitNote": "Central African transit corridors link these gateways to DR Congo and neighbouring markets. Routing is confirmed per consignment.",
+    "incotermsTitle": "Incoterms",
+    "fob": {
+      "title": "FOB",
+      "place": "Istanbul / Mersin",
+      "text": "You nominate the carrier; we deliver the goods on board at the Turkish port, export-cleared.",
+      "points": ["Export clearance handled by KAZAN", "Best for buyers with a trusted forwarder", "Freight and insurance on buyer's account"]
+    },
+    "cif": {
+      "title": "CIF",
+      "place": "Mombasa · Djibouti · Dar es Salaam · transit corridors",
+      "text": "We book the freight and insurance to the destination port; you manage import clearance and inland delivery.",
+      "points": ["Freight and marine insurance included", "Single landed-cost quotation", "Ideal for first and repeat container orders"]
+    },
+    "paymentTitle": "Payment methods",
+    "lc": {
+      "title": "Letter of Credit (L/C)",
+      "text": "Bank-secured payment for larger programmes — protects both exporter and importer until documents comply.",
+      "points": ["Irrevocable L/C at sight", "Documents checked by your bank", "Suitable for first-time partnerships"]
+    },
+    "tt": {
+      "title": "T/T Bank Transfer",
+      "text": "Telegraphic transfer for faster, simpler settlement with established partners.",
+      "points": ["Deposit and balance schedule set in the proforma", "Lower banking cost than L/C", "Preferred for repeat orders"]
+    }
+  },
+  "rfq": {
+    "eyebrow": "Quote & order estimator",
+    "title": "Estimate your first container order.",
+    "subtitle": "Build your order line by line. We calculate cartons and production timing instantly, then our Istanbul export desk replies with a formal proforma.",
+    "linesTitle": "Order lines",
+    "emptyLines": "No styles yet. Add a line below, or add styles from the catalogue.",
+    "collection": "Collection",
+    "colour": "Colour",
+    "quantity": "Suits",
+    "quantityHint": "Minimum 50 suits per style / colour (50–100 depending on style).",
+    "addLine": "Add another line",
+    "removeLine": "Remove line",
+    "termsTitle": "Commercial terms",
+    "incoterm": "Incoterm",
+    "incotermFob": "FOB — Istanbul / Mersin",
+    "incotermCif": "CIF — destination port",
+    "loadingPort": "Port of loading",
+    "ports": { "istanbul": "Istanbul", "mersin": "Mersin" },
+    "destination": "Destination",
+    "destinations": {
+      "mombasa": "Mombasa (Kenya)",
+      "djibouti": "Djibouti",
+      "daressalaam": "Dar es Salaam (Tanzania)",
+      "transit": "Central African transit corridor"
+    },
+    "payment": "Payment",
+    "paymentOptions": { "lc": "Letter of Credit (L/C)", "tt": "T/T Bank Transfer" },
+    "salesModel": "Sales model",
+    "salesModels": { "branded": "Branded export (KAZAN Menswear)", "privateLabel": "Private label / OEM" },
+    "contactTitle": "Your company",
+    "company": "Company name",
+    "contactName": "Contact person",
+    "email": "Business email",
+    "phone": "Phone / WhatsApp",
+    "country": "Country",
+    "notes": "Notes (sizes split, labels, deadlines)",
+    "summaryTitle": "Estimate",
+    "totalSuits": "Total suits",
+    "cartons": "Estimated cartons",
+    "perCarton": "Based on 10 suits per carton",
+    "production": "Production time",
+    "productionValue": "3–4 weeks",
+    "readyWindow": "Ready for shipment",
+    "readyWindowNote": "Counted from order confirmation and sample approval.",
+    "submit": "Send RFQ to export desk",
+    "submitting": "Sending…",
+    "successTitle": "RFQ received",
+    "successText": "Thank you. Your request is with our Istanbul export desk — expect a formal proforma invoice shortly.",
+    "referenceLabel": "Reference",
+    "cartonsLabel": "Estimated cartons",
+    "scheduleLabel": "Production schedule",
+    "readyBetween": "Ready between {from} and {to}",
+    "newRequest": "Start a new estimate",
+    "errors": {
+      "required": "This field is required.",
+      "email": "Enter a valid email address.",
+      "minQty": "Minimum 50 suits per line.",
+      "noLines": "Add at least one order line.",
+      "server": "The server could not process your request. Please check the form and try again.",
+      "network": "Network error. Please try again or contact us on WhatsApp."
+    }
+  },
+  "footer": {
+    "tagline": "Quiet-luxury menswear, tailored in Türkiye for Central & East Africa.",
+    "scopeNote": "Woven men's suits only — no knitwear, separates or secondhand.",
+    "navTitle": "Explore",
+    "deskTitle": "Istanbul export desk",
+    "address": "Istanbul, Türkiye",
+    "hours": "Mon–Fri · 09:00–18:00 (GMT+3)",
+    "whatsappCta": "WhatsApp B2B desk",
+    "complianceTitle": "Trade compliance",
+    "complianceBadge": "Data verified: ITC Trade Map (HS 2022) · T.C. Ministry of Trade (GTİP)",
+    "languageTitle": "Language",
+    "rights": "© KAZAN Menswear. All rights reserved. Wholesale and export enquiries only."
+  }
+}
