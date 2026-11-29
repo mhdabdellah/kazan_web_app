@@ -19,8 +19,20 @@ export function Hero() {
 
   return (
     <section className="relative overflow-hidden bg-navy text-white">
+      {/* Subtle Istanbul flagship boutique architectural backdrop */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/images/kazan-storefront.jpg"
+        alt=""
+        aria-hidden
+        className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-[0.14]"
+      />
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0 bg-gradient-to-b from-navy/80 via-navy/85 to-navy"
+      />
       {/* Subtle twill & radial gold glow */}
-      <div aria-hidden className="twill pointer-events-none absolute inset-0 opacity-70" />
+      <div aria-hidden className="twill pointer-events-none absolute inset-0 opacity-60" />
       <div
         aria-hidden
         className="pointer-events-none absolute -top-40 end-0 h-[36rem] w-[36rem] rounded-full bg-gold/12 blur-[120px]"

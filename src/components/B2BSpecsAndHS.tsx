@@ -101,32 +101,47 @@ export function B2BSpecsAndHS() {
             <p className="mt-4 text-xs leading-relaxed text-slate">{dict.specs.source}</p>
           </div>
 
-          {/* Excluded Scope Panel */}
-          <div className="flex flex-col justify-between rounded-3xl border border-line bg-navy p-6 text-white shadow-soft sm:p-8 lg:col-span-4 text-start">
-            <div>
-              <div className="inline-flex items-center gap-2 text-xs font-semibold text-gold">
-                <Ban aria-hidden className="h-4 w-4" />
-                <span>{dict.specs.excludedTitle}</span>
-              </div>
-              <ul className="mt-5 space-y-3.5">
-                {dict.specs.excluded.map((item) => (
-                  <li
-                    key={item}
-                    className="flex items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-3.5 text-sm leading-relaxed text-white/85"
-                  >
-                    <span
-                      aria-hidden
-                      className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"
-                    />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
+          {/* Istanbul Atelier & Excluded Scope Panel */}
+          <div className="flex flex-col justify-between overflow-hidden rounded-3xl border border-line bg-navy text-white shadow-soft lg:col-span-4 text-start">
+            <div className="relative h-44 w-full overflow-hidden border-b border-white/10">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/kazan-atelier.jpg"
+                alt="KAZAN Menswear Istanbul Tailoring Atelier"
+                className="h-full w-full object-cover object-center"
+              />
+              <div
+                aria-hidden
+                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-navy via-navy/25 to-transparent"
+              />
             </div>
 
-            <div className="mt-6 border-t border-white/10 pt-5 text-xs text-white/65">
-              <p className="font-mono text-gold">ITC Trade Map · HS 2022 · GTİP</p>
-              <p className="mt-1">{dict.common.madeIn}</p>
+            <div className="flex flex-1 flex-col justify-between p-6 sm:p-8">
+              <div>
+                <div className="inline-flex items-center gap-2 text-xs font-semibold text-gold">
+                  <Ban aria-hidden className="h-4 w-4" />
+                  <span>{dict.specs.excludedTitle}</span>
+                </div>
+                <ul className="mt-5 space-y-3.5">
+                  {dict.specs.excluded.map((item) => (
+                    <li
+                      key={item}
+                      className="flex items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-3.5 text-sm leading-relaxed text-white/85"
+                    >
+                      <span
+                        aria-hidden
+                        className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold"
+                      />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="mt-6 border-t border-white/10 pt-5 text-xs text-white/65">
+                <p className="font-mono text-gold">ITC Trade Map · HS 2022 · GTİP</p>
+                <p className="mt-1">{dict.common.madeIn}</p>
+              </div>
             </div>
           </div>
         </Reveal>
