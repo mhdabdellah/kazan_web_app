@@ -1,4 +1,6 @@
 import { NextResponse } from "next/server";
+import { createLead } from "@/lib/erp-store";
+import { getProduct } from "@/lib/products";
 import {
   estimateOrder,
   productionWeeks,
@@ -58,6 +60,23 @@ export async function POST(request: Request) {
     },
   };
 
-  // Hook point: forward `data` to CRM / e-mail (e.g. the Istanbul export desk inbox) here.
+  // Persist incoming B2B RFQ into the ERP CRM Lead pipeline (PostgreSQL or Demo store)
+  const firstProduct = getProduct(data.lines[0]?.productId ?? "tropical");
+  try {
+    await createLead({
+      companyName: data.company,
+      contactPerson: data.contactName,
+      email: data.email,
+      whatsapp: data.phone || undefined,
+      country: data.country,
+      hsCode: firstProduct?.hs ?? "6203.12",
+      estimatedUnits: totalSuits,
+      estimatedValueUsd: totalSuits * 135,
+      notes: `${confirmation.referenceId} · ${data.incoterm} ${data.loadingPort} -> ${data.destination} (${data.payment.toUpperCase()}). ${data.notes}`.trim(),
+    });
+  } catch {
+    /* never block RFQ confirmation if ERP logging fails */
+  }
+
   return NextResponse.json(confirmation, { status: 201 });
 }

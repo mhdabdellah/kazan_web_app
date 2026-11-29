@@ -1,0 +1,164 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Product {
+  id               String   @id @default(cuid())
+  sku              String   @unique
+  name             String
+  hsCode           String   // 6203.11 | 6203.12 | 6203.19
+  fabric           String
+  gsmRange         String
+  fit              String
+  colors           String[]
+  inStock          Int      @default(0)
+  allocated        Int      @default(0)
+  available        Int      @default(0)
+  fabricMeters     Int      @default(0)
+  reorderThreshold Int      @default(400)
+  unitPriceUsd     Float    @default(145)
+  updatedAt        DateTime @updatedAt
+  createdAt        DateTime @default(now())
+}
+
+model MaterialItem {
+  id           String   @id @default(cuid())
+  code         String   @unique
+  name         String
+  category     String   // Fabric | Thread | Trims | Lining | Packaging
+  hsLinked     String?
+  unit         String   // meters | spools | pcs | cartons
+  stockLevel   Int      @default(0)
+  minThreshold Int      @default(100)
+  supplier     String
+  updatedAt    DateTime @updatedAt
+  createdAt    DateTime @default(now())
+}
+
+model Client {
+  id               String   @id @default(cuid())
+  companyName      String
+  contactPerson    String
+  email            String   @unique
+  whatsapp         String
+  country          String
+  region           String   // East Africa | Central Africa | Horn of Africa
+  segment          String   // East Africa Distributors | Central Africa Department Stores | Corporate/Protocol Uniform Clients
+  tier             String   @default("GOLD") // PLATINUM | GOLD | SILVER
+  lifetimeValueUsd Float    @default(0)
+  activeOrders     Int      @default(0)
+  notes            String?
+  orders           Order[]
+  leads            Lead[]
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+}
+
+model Lead {
+  id                String   @id @default(cuid())
+  companyName       String
+  contactPerson     String
+  email             String
+  whatsapp          String?
+  country           String
+  hsCode            String
+  estimatedUnits    Int
+  estimatedValueUsd Float
+  stage             String   @default("NEW_RFQ") // NEW_RFQ | DISCOVERY | SAMPLE_DISPATCHED | PRICE_QUOTED | LC_VERIFICATION | CONTRACT_SIGNED
+  notes             String?
+  clientId          String?
+  client            Client?  @relation(fields: [clientId], references: [id], onDelete: SetNull)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+}
+
+model Order {
+  id              String   @id @default(cuid())
+  orderNumber     String   @unique
+  clientId        String?
+  client          Client?  @relation(fields: [clientId], references: [id], onDelete: SetNull)
+  clientName      String
+  country         String
+  collection      String
+  hsCode          String
+  sizeMatrix      Json     // { "46": 20, "48": 40, ... "60": 15 }
+  quantity        Int
+  totalUsd        Float
+  incoterm        String   // FOB | CIF
+  originPort      String   @default("Istanbul Ambarlı")
+  destinationPort String   @default("Mombasa")
+  salesModel      String   @default("KAZAN_BRANDED") // KAZAN_BRANDED | PRIVATE_LABEL_OEM
+  oemSpecs        String?
+  paymentTerms    String   @default("L/C 60% Confirmed / T/T 40% Advance")
+  status          String   @default("PENDING_RFQ") // PENDING_RFQ | IN_NEGOTIATION | APPROVED | IN_PRODUCTION | SHIPPED | COMPLETED
+  orderDate       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+model ProductionBatch {
+  id                 String   @id @default(cuid())
+  batchCode          String   @unique
+  orderNumber        String?
+  hsCode             String
+  collection         String
+  destinationCountry String
+  quantity           Int
+  stage              String   @default("CUTTING") // CUTTING | SEWING | PRESSING | QC | PACKAGING
+  qcPassRate         Float    @default(99.2)
+  targetLeadDays     Int      @default(28)
+  actualLeadDays     Int      @default(24)
+  supervisor         String   @default("Kemal Yılmaz")
+  notes              String?
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+}
+
+model Shipment {
+  id              String   @id @default(cuid())
+  shipmentCode    String   @unique
+  batchCode       String
+  originPort      String   // Istanbul Ambarlı | Mersin Port
+  destinationPort String   // Mombasa | Djibouti | Dar es Salaam
+  carrier         String
+  incoterm        String   // FOB | CIF
+  containerNo     String
+  transitStatus   String   @default("LOADING") // LOADING | IN_TRANSIT | CUSTOMS_CLEARANCE | DELIVERED
+  eta             String
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+model ExportDoc {
+  id         String   @id @default(cuid())
+  docCode    String   @unique
+  orderRef   String
+  docType    String   // Packing List | Certificate of Origin | Bill of Lading | EUR.1 / Commercial Invoice | Customs Declaration (GTİP 6203)
+  hsCode     String
+  status     String   @default("VERIFIED") // DRAFT | PENDING_APPROVAL | VERIFIED | ISSUED
+  issuedDate String
+  createdAt  DateTime @default(now())
+}
+
+model IntegrationConfig {
+  id        String   @id @default(cuid())
+  key       String   @unique
+  name      String
+  category  String   // DATABASE | TRADE_COMPLIANCE | WEBHOOK | ERP
+  status    String   @default("ACTIVE")
+  endpoint  String?
+  updatedAt DateTime @updatedAt
+}
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  actor     String
+  role      String
+  action    String
+  entity    String
+  timestamp DateTime @default(now())
+}
