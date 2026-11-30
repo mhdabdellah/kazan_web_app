@@ -2,14 +2,36 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { LOCALE_COOKIE, defaultLocale, isLocale, locales, matchLocale } from "@/lib/i18n";
 
+const ADMIN_SESSION_COOKIE = "kazan_admin_session";
+
 /**
- * Locale routing (Next.js 16 renamed `middleware.ts` to `proxy.ts`; behaviour is identical).
- * `/` and any path without a locale prefix redirect to the visitor's locale:
- * saved cookie → Accept-Language → default `en`.
+ * Combined routing proxy (Next.js 16):
+ * 1. Protects `/admin/*` routes (redirects unauthenticated requests to `/admin/login`).
+ * 2. Redirects public storefront paths without a locale prefix to the visitor's locale.
  */
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
+  // Admin ERP route protection
+  if (pathname === "/admin" || pathname.startsWith("/admin/")) {
+    const hasSession = Boolean(request.cookies.get(ADMIN_SESSION_COOKIE)?.value);
+    if (pathname === "/admin/login") {
+      if (hasSession) {
+        const url = request.nextUrl.clone();
+        url.pathname = "/admin/dashboard";
+        return NextResponse.redirect(url);
+      }
+      return NextResponse.next();
+    }
+    if (!hasSession) {
+      const url = request.nextUrl.clone();
+      url.pathname = "/admin/login";
+      return NextResponse.redirect(url);
+    }
+    return NextResponse.next();
+  }
+
+  // Public storefront locale routing
   const hasLocale = locales.some(
     (locale) => pathname === `/${locale}` || pathname.startsWith(`/${locale}/`),
   );
@@ -25,6 +47,6 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // Skip API routes, Admin ERP routes, Next internals and any file with an extension.
-  matcher: ["/((?!api|admin|_next|.*\\..*).*)"],
+  // Skip API routes, Next internals and any file with an extension.
+  matcher: ["/((?!api|_next|.*\\..*).*)"],
 };

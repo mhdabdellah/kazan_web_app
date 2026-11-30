@@ -41,10 +41,22 @@
     "imageAlt": "KAZAN Menswear tailored suit fabric",
     "metricsLabel": "Key trade metrics",
     "metrics": [
-      { "value": "EU 46–60", "label": "Regular & Slim full size runs" },
-      { "value": "50–100", "label": "MOQ — suits per style / colour" },
-      { "value": "3–4 wks", "label": "Production lead time" },
-      { "value": "FOB · CIF", "label": "Istanbul / Mersin to Africa" }
+      {
+        "value": "EU 46–60",
+        "label": "Regular & Slim full size runs"
+      },
+      {
+        "value": "50–100",
+        "label": "MOQ — suits per style / colour"
+      },
+      {
+        "value": "3–4 wks",
+        "label": "Production lead time"
+      },
+      {
+        "value": "FOB · CIF",
+        "label": "Istanbul / Mersin to Africa"
+      }
     ]
   },
   "catalog": {
@@ -146,7 +158,12 @@
     "positioningTitle": "Mid-to-upper positioning",
     "positioningSubtitle": "Higher quality and consistency than budget imports and mitumba — a more accessible landed cost than European luxury.",
     "criteria": "Criteria",
-    "columns": ["KAZAN Menswear", "Budget Chinese imports", "Mitumba (secondhand)", "European luxury brands"],
+    "columns": [
+      "KAZAN Menswear",
+      "Budget Chinese imports",
+      "Mitumba (secondhand)",
+      "European luxury brands"
+    ],
     "rows": [
       {
         "label": "Fabric & construction",
@@ -231,7 +248,11 @@
     "colFabric": "Fabric",
     "source": "Sources: ITC Trade Map (HS 2022) · T.C. Ministry of Trade (GTİP). Turkish GTİP codes extend the 6-digit HS code with national digits.",
     "excludedTitle": "Outside our scope",
-    "excluded": ["Knitted garments (HS chapter 61)", "Single separates (jackets or trousers alone)", "Secondhand clothing (mitumba)"]
+    "excluded": [
+      "Knitted garments (HS chapter 61)",
+      "Single separates (jackets or trousers alone)",
+      "Secondhand clothing (mitumba)"
+    ]
   },
   "logistics": {
     "eyebrow": "Export logistics",
@@ -239,8 +260,14 @@
     "subtitle": "Two Turkish loading ports, three major African gateways and the regional corridors that carry cargo inland.",
     "originTitle": "Türkiye ports",
     "origins": {
-      "istanbul": { "name": "Istanbul", "note": "Main loading port for Marmara-region production" },
-      "mersin": { "name": "Mersin", "note": "Mediterranean gateway for container consolidation" }
+      "istanbul": {
+        "name": "Istanbul",
+        "note": "Main loading port for Marmara-region production"
+      },
+      "mersin": {
+        "name": "Mersin",
+        "note": "Mediterranean gateway for container consolidation"
+      }
     },
     "gatewayTitle": "African gateways",
     "gatewayHint": "Select a gateway to see the corridor and markets it serves.",
@@ -249,47 +276,91 @@
     "gateways": {
       "mombasa": {
         "name": "Mombasa",
-        "country": "Kenya",
-        "corridor": "Northern Corridor",
-        "serves": ["Kenya", "Uganda", "Rwanda", "Burundi", "Eastern DRC"]
-      },
-      "djibouti": {
-        "name": "Djibouti",
-        "country": "Djibouti",
-        "corridor": "Djibouti–Addis Ababa Corridor",
-        "serves": ["Ethiopia", "Djibouti", "Somalia / Somaliland", "Horn of Africa"]
+        "country": "Kenya (EAC)",
+        "corridor": "EAC Northern Corridor",
+        "serves": [
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Eastern DRC"
+        ]
       },
       "daressalaam": {
         "name": "Dar es Salaam",
-        "country": "Tanzania",
-        "corridor": "Central Corridor",
-        "serves": ["Tanzania", "Rwanda", "Burundi", "Eastern DRC"]
+        "country": "Tanzania (EAC)",
+        "corridor": "EAC Central Corridor",
+        "serves": [
+          "Tanzania",
+          "Rwanda",
+          "Burundi",
+          "Eastern DRC",
+          "Zambia"
+        ]
+      },
+      "libreville": {
+        "name": "Libreville / Owendo",
+        "country": "Gabon (CEMAC)",
+        "corridor": "CEMAC Atlantic Gateway",
+        "serves": [
+          "Gabon",
+          "Equatorial Guinea",
+          "São Tomé & Príncipe"
+        ]
+      },
+      "douala": {
+        "name": "Douala",
+        "country": "Cameroon (CEMAC)",
+        "corridor": "CEMAC Regional Hub",
+        "serves": [
+          "Cameroon",
+          "Congo-Brazzaville",
+          "DR Congo",
+          "Chad",
+          "CAR"
+        ]
       }
     },
-    "transitNote": "Central African transit corridors link these gateways to DR Congo and neighbouring markets. Routing is confirmed per consignment.",
+    "transitNote": "All four priority hubs (Kenya, Tanzania, Gabon, Cameroon) are AfCFTA members across EAC & CEMAC, enabling onward distribution into DR Congo, Congo-Brazzaville and neighbouring markets.",
     "incotermsTitle": "Incoterms",
     "fob": {
       "title": "FOB",
       "place": "Istanbul / Mersin",
       "text": "You nominate the carrier; we deliver the goods on board at the Turkish port, export-cleared.",
-      "points": ["Export clearance handled by KAZAN", "Best for buyers with a trusted forwarder", "Freight and insurance on buyer's account"]
+      "points": [
+        "Export clearance handled by KAZAN",
+        "Best for buyers with a trusted forwarder",
+        "Freight and insurance on buyer's account"
+      ]
     },
     "cif": {
       "title": "CIF",
-      "place": "Mombasa · Djibouti · Dar es Salaam · transit corridors",
+      "place": "Mombasa · Dar es Salaam · Libreville · Douala · transit corridors",
       "text": "We book the freight and insurance to the destination port; you manage import clearance and inland delivery.",
-      "points": ["Freight and marine insurance included", "Single landed-cost quotation", "Ideal for first and repeat container orders"]
+      "points": [
+        "Freight and marine insurance included",
+        "Single landed-cost quotation",
+        "Ideal for first and repeat container orders"
+      ]
     },
     "paymentTitle": "Payment methods",
     "lc": {
       "title": "Letter of Credit (L/C)",
       "text": "Bank-secured payment for larger programmes — protects both exporter and importer until documents comply.",
-      "points": ["Irrevocable L/C at sight", "Documents checked by your bank", "Suitable for first-time partnerships"]
+      "points": [
+        "Irrevocable L/C at sight",
+        "Documents checked by your bank",
+        "Suitable for first-time partnerships"
+      ]
     },
     "tt": {
       "title": "T/T Bank Transfer",
       "text": "Telegraphic transfer for faster, simpler settlement with established partners.",
-      "points": ["Deposit and balance schedule set in the proforma", "Lower banking cost than L/C", "Preferred for repeat orders"]
+      "points": [
+        "Deposit and balance schedule set in the proforma",
+        "Lower banking cost than L/C",
+        "Preferred for repeat orders"
+      ]
     }
   },
   "rfq": {
@@ -309,18 +380,28 @@
     "incotermFob": "FOB — Istanbul / Mersin",
     "incotermCif": "CIF — destination port",
     "loadingPort": "Port of loading",
-    "ports": { "istanbul": "Istanbul", "mersin": "Mersin" },
+    "ports": {
+      "istanbul": "Istanbul",
+      "mersin": "Mersin"
+    },
     "destination": "Destination",
     "destinations": {
-      "mombasa": "Mombasa (Kenya)",
-      "djibouti": "Djibouti",
-      "daressalaam": "Dar es Salaam (Tanzania)",
-      "transit": "Central African transit corridor"
+      "mombasa": "Mombasa (Kenya · EAC)",
+      "daressalaam": "Dar es Salaam (Tanzania · EAC)",
+      "libreville": "Libreville / Owendo (Gabon · CEMAC)",
+      "douala": "Douala (Cameroon · CEMAC)",
+      "transit": "DR Congo / Congo-Brazzaville transit corridor"
     },
     "payment": "Payment",
-    "paymentOptions": { "lc": "Letter of Credit (L/C)", "tt": "T/T Bank Transfer" },
+    "paymentOptions": {
+      "lc": "Letter of Credit (L/C)",
+      "tt": "T/T Bank Transfer"
+    },
     "salesModel": "Sales model",
-    "salesModels": { "branded": "Branded export (KAZAN Menswear)", "privateLabel": "Private label / OEM" },
+    "salesModels": {
+      "branded": "Branded export (KAZAN Menswear)",
+      "privateLabel": "Private label / OEM"
+    },
     "contactTitle": "Your company",
     "company": "Company name",
     "contactName": "Contact person",

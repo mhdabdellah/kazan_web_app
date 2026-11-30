@@ -32,6 +32,7 @@ import {
   MONTHLY_VOLUME_VS_DELIVERIES,
   REVENUE_BY_COUNTRY,
   SALES_BY_HS_CODE,
+  TARGET_MARKET_PROFILES,
 } from "@/lib/erp-seed-data";
 import type { Order, ProductionBatch } from "@/lib/erp-types";
 
@@ -94,7 +95,7 @@ export default function AdminDashboardPage() {
     {
       label: t("Active B2B Customers", "Aktif B2B Alıcılar"),
       value: "64",
-      sub: t("Retailers & Distributors across 8 markets", "8 pazarda perakendeci & distribütör"),
+      sub: t("4 core hubs (TZ, KE, GA, CM) + AfCFTA", "4 ana pazar (TZ, KE, GA, CM) + AfCFTA"),
       trend: "+6 new",
       icon: Users,
       spark: SPARK_CLIENTS,
@@ -126,30 +127,30 @@ export default function AdminDashboardPage() {
       icon: CheckCircle2,
       color: "bg-emerald-50 text-emerald-700 border-emerald-200",
       title: t(
-        "Batch #84 Completed QC — 150 Classic Wool Suits (HS 6203.11)",
-        "Parti #84 QC Tamamlandı — 150 Klasik Yün Takım (GTİP 6203.11)",
+        "Batch #84 Completed QC — 150 Tropical Suits for Douala / Yaoundé (Cameroon)",
+        "Parti #84 QC Tamamlandı — Kamerun (Douala/Yaoundé) 150 Tropikal Takım",
       ),
-      meta: "99.4% Pass Rate • Supervisor: Zeynep Arslan • 1h ago",
+      meta: "99.4% Pass Rate • Easy-Care 190–210 gsm • 1h ago",
       href: "/admin/manufacturing",
     },
     {
       icon: Ship,
       color: "bg-cyan-50 text-cyan-700 border-cyan-200",
       title: t(
-        "FOB Shipment Loaded — Port of Mersin to Mombasa (Batch #79)",
-        "FOB Sevkiyat Yüklendi — Mersin Limanı → Mombasa (Parti #79)",
+        "CIF Shipment Loaded — Port of Mersin to Dar es Salaam (Tanzania · EAC)",
+        "CIF Sevkiyat Yüklendi — Mersin Limanı → Darüsselam (Tanzanya · EAC)",
       ),
-      meta: "MSC Mediterranean • 40' HC Container • 3h ago",
+      meta: "Maersk Line • Batch #83 • 300 Suits HS 6203.12 • 3h ago",
       href: "/admin/logistics",
     },
     {
       icon: FileText,
       color: "bg-indigo-50 text-indigo-700 border-indigo-200",
       title: t(
-        "EUR.1 & Customs Declaration Verified — Kinshasa Grand Maison (HS 6203.19)",
-        "EUR.1 & Gümrük Beyannamesi Onaylandı — Kinshasa Grand Maison (GTİP 6203.19)",
+        "EUR.1 & Commercial Invoice Pending — Libreville Maison Royale (Gabon)",
+        "EUR.1 & Ticari Fatura Onayda — Libreville Maison Royale (Gabon)",
       ),
-      meta: "Order KZN-2026-0898 • 200 3-Piece Ceremony Suits • 5h ago",
+      meta: "Order KZN-2026-0894 • 350 Slim Fit Wool Suits (HS 6203.11) • 5h ago",
       href: "/admin/logistics#docs",
     },
   ];
@@ -419,6 +420,78 @@ export default function AdminDashboardPage() {
               );
             })}
           </div>
+        </div>
+      </div>
+
+      {/* Data-Backed Target Countries Matrix (18 East Africa + 9 Central Africa, 4 Core Hubs) */}
+      <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 className="font-display text-lg font-semibold text-[#0F1E33]">
+              {t(
+                "Target Market Intelligence — Top 4 Priority Countries & Primary Alternative",
+                "Hedef Pazar İstihbaratı — En Uygun 4 Ülke & Birincil Alternatif",
+              )}
+            </h2>
+            <p className="text-xs text-slate-500">
+              {t(
+                "UN Sub-Regions: 18 East African + 9 Central African countries (27 total) • All priority hubs are AfCFTA members (EAC & CEMAC gateways)",
+                "BM Sınıflandırması: 18 Doğu Afrika + 9 Orta Afrika ülkesi (27 ülke) • Tüm öncelikli pazarlar AfCFTA üyesidir (EAC & CEMAC merkezleri)",
+              )}
+            </p>
+          </div>
+          <span className="rounded-lg bg-[#0F1E33] px-3 py-1 font-mono text-[11px] font-semibold text-[#C8A45D]">
+            EAC · CEMAC · AfCFTA
+          </span>
+        </div>
+
+        <div className="overflow-x-auto">
+          <table className="w-full min-w-[920px] text-left text-xs">
+            <thead className="border-b border-slate-200 bg-slate-50 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
+              <tr>
+                <th className="px-3.5 py-3">{t("Country & Bloc", "Ülke & Birlik")}</th>
+                <th className="px-3.5 py-3">{t("HS 6203 Imports", "GTİP 6203 İthalat")}</th>
+                <th className="px-3.5 py-3">{t("Recommended Spec (Climate & GSM)", "Önerilen Ürün (İklim & GSM)")}</th>
+                <th className="px-3.5 py-3">{t("Fit & Segment", "Kalıp & Segment")}</th>
+                <th className="px-3.5 py-3">{t("Lang / Peak Season", "Dil / Zirve Sezon")}</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100">
+              {TARGET_MARKET_PROFILES.map((m) => (
+                <tr key={m.country} className="hover:bg-slate-50/70">
+                  <td className="px-3.5 py-3">
+                    <div className="flex items-center gap-2">
+                      <span className="font-bold text-[#0F1E33]">{m.country}</span>
+                      <span
+                        className={`rounded-full px-2 py-0.5 text-[10px] font-semibold ${
+                          m.tier === "Primary Target"
+                            ? "bg-emerald-50 text-emerald-700"
+                            : "bg-amber-50 text-amber-800"
+                        }`}
+                      >
+                        {m.tier === "Primary Target"
+                          ? t("Top 4", "İlk 4")
+                          : t("Alternative", "Alternatif")}
+                      </span>
+                    </div>
+                    <p className="mt-0.5 font-mono text-[10px] text-slate-500">{m.bloc}</p>
+                  </td>
+                  <td className="px-3.5 py-3">
+                    <p className="font-mono font-bold text-[#0F1E33]">{m.hs6203Imports}</p>
+                    <p className="mt-0.5 text-[11px] text-slate-500">{m.turkiyePosition}</p>
+                  </td>
+                  <td className="px-3.5 py-3 text-slate-700">{m.climateAndFabric}</td>
+                  <td className="px-3.5 py-3 font-medium text-[#0F1E33]">{m.fitAndSegment}</td>
+                  <td className="px-3.5 py-3">
+                    <span className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] font-bold text-slate-700">
+                      {m.languages}
+                    </span>
+                    <p className="mt-1 text-[11px] text-slate-500">{m.peaks}</p>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
       </div>
     </div>

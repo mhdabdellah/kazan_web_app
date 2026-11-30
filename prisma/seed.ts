@@ -1,4 +1,5 @@
 import { PrismaClient } from "@prisma/client";
+import { DEFAULT_USERS, hashPassword } from "../src/lib/admin-auth";
 import {
   SEED_AUDIT_LOGS,
   SEED_BATCHES,
@@ -213,7 +214,25 @@ async function main() {
     });
   }
 
-  console.log("Seed complete.");
+  for (const u of DEFAULT_USERS) {
+    await prisma.user.upsert({
+      where: { email: u.email },
+      update: {},
+      create: {
+        id: u.id,
+        name: u.name,
+        email: u.email,
+        passwordHash: hashPassword(u.defaultPassword),
+        role: u.role,
+        roleLabel: u.roleLabel,
+        initials: u.initials,
+        permissions: [...u.permissions],
+        active: u.active,
+      },
+    });
+  }
+
+  console.log("Seed complete (including 4 default ERP user accounts).");
 }
 
 main()

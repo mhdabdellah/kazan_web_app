@@ -112,6 +112,6 @@ export const HS_TABLE: readonly { code: HsCode; productId: ProductId }[] = PRODU
 
 export const LOGISTICS = {
   origins: ["istanbul", "mersin"],
-  gateways: ["mombasa", "djibouti", "daressalaam"],
+  gateways: ["mombasa", "daressalaam", "libreville", "douala"],
 } as const;
 export type GatewayId = (typeof LOGISTICS.gateways)[number];

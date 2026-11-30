@@ -245,7 +245,7 @@ export default function AdminSettingsPage() {
                   className="mt-1 h-9 w-full rounded-xl border border-slate-200 px-2.5 text-slate-900"
                 >
                   <option value="FOB">FOB (Istanbul / Mersin)</option>
-                  <option value="CIF">CIF (Mombasa / Djibouti / Dar es Salaam)</option>
+                  <option value="CIF">CIF (Mombasa / Dar es Salaam / Libreville / Douala)</option>
                 </select>
               </label>
               <label className="block font-semibold text-slate-600">

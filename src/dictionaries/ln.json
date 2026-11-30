@@ -41,10 +41,22 @@
     "imageAlt": "Litambala ya kositimi ya KAZAN Menswear esalemi malamu",
     "metricsLabel": "Mitángo ya ntina ya kosomba",
     "metrics": [
-      { "value": "EU 46–60", "label": "Bonene nyonso, Regular mpe Slim" },
-      { "value": "50–100", "label": "MOQ — bakositimi na modèle / langi" },
-      { "value": "3–4 mps", "label": "Ntango ya kosala" },
-      { "value": "FOB · CIF", "label": "Istanbul / Mersin tii Afrika" }
+      {
+        "value": "EU 46–60",
+        "label": "Bonene nyonso, Regular mpe Slim"
+      },
+      {
+        "value": "50–100",
+        "label": "MOQ — bakositimi na modèle / langi"
+      },
+      {
+        "value": "3–4 mps",
+        "label": "Ntango ya kosala"
+      },
+      {
+        "value": "FOB · CIF",
+        "label": "Istanbul / Mersin tii Afrika"
+      }
     ]
   },
   "catalog": {
@@ -146,7 +158,12 @@
     "positioningTitle": "Esika ya katikati tii likolo",
     "positioningSubtitle": "Kalite mpe bokokani ya likolo koleka biloko ya prix moke ya kokɔta na mokili mpe mitumba — ntalo ya kokóma na Afrika oyo ezali pɛtɛɛ koleka bamarque ya luxe ya Eropa.",
     "criteria": "Bikesɛni",
-    "columns": ["KAZAN Menswear", "Biloko ya Shina ya prix moke", "Mitumba (ya kobwaka)", "Bamarque ya luxe ya Eropa"],
+    "columns": [
+      "KAZAN Menswear",
+      "Biloko ya Shina ya prix moke",
+      "Mitumba (ya kobwaka)",
+      "Bamarque ya luxe ya Eropa"
+    ],
     "rows": [
       {
         "label": "Litambala mpe kosala",
@@ -231,7 +248,11 @@
     "colFabric": "Litambala",
     "source": "Bisika: ITC Trade Map (HS 2022) · Ministère ya Commerce ya T.C. (GTİP). Bakode ya GTİP ya Turki ebakisaka na kode ya HS ya mitángo 6 mitángo ya mokili na bango.",
     "excludedTitle": "Libanda ya misala na biso",
-    "excluded": ["Bilamba ya tricot (chapitre 61 ya HS)", "Biteni ya kaka moko moko (veste to pantalɔ moko)", "Bilamba ya kobwaka (mitumba)"]
+    "excluded": [
+      "Bilamba ya tricot (chapitre 61 ya HS)",
+      "Biteni ya kaka moko moko (veste to pantalɔ moko)",
+      "Bilamba ya kobwaka (mitumba)"
+    ]
   },
   "logistics": {
     "eyebrow": "Logistique ya kobimisa",
@@ -239,8 +260,14 @@
     "subtitle": "Bapɔtɔ mibale ya kotia na Turki, bapɔtɔ misato ya monene ya Afrika mpe bacorridors oyo ememaka biloko na kati ya mokili.",
     "originTitle": "Bapɔtɔ ya Türkiye",
     "origins": {
-      "istanbul": { "name": "Istanbul", "note": "Pɔtɔ monene ya kotia mpo na bosalemi ya etando ya Marmara" },
-      "mersin": { "name": "Mersin", "note": "Ekuke ya Mediterané mpo na kosangisa ba container" }
+      "istanbul": {
+        "name": "Istanbul",
+        "note": "Pɔtɔ monene ya kotia mpo na bosalemi ya etando ya Marmara"
+      },
+      "mersin": {
+        "name": "Mersin",
+        "note": "Ekuke ya Mediterané mpo na kosangisa ba container"
+      }
     },
     "gatewayTitle": "Bakuke ya Afrika",
     "gatewayHint": "Pona ekuke mpo na komona corridor mpe bamarché oyo ezali kosunga.",
@@ -249,47 +276,91 @@
     "gateways": {
       "mombasa": {
         "name": "Mombasa",
-        "country": "Kenya",
-        "corridor": "Corridor ya Nɔrdi",
-        "serves": ["Kenya", "Uganda", "Rwanda", "Burundi", "RDC ya Ɛsti"]
-      },
-      "djibouti": {
-        "name": "Djibouti",
-        "country": "Djibouti",
-        "corridor": "Corridor Djibouti–Addis Abeba",
-        "serves": ["Etiopi", "Djibouti", "Somalia / Somaliland", "Mpembe ya Afrika"]
+        "country": "Kenya (EAC)",
+        "corridor": "Nzela ya Nord (EAC)",
+        "serves": [
+          "Kenya",
+          "Ouganda",
+          "Rwanda",
+          "Burundi",
+          "Est ya RDC"
+        ]
       },
       "daressalaam": {
         "name": "Dar es Salaam",
-        "country": "Tanzania",
-        "corridor": "Corridor ya Katikati",
-        "serves": ["Tanzania", "Rwanda", "Burundi", "RDC ya Ɛsti"]
+        "country": "Tanzania (EAC)",
+        "corridor": "Nzela ya Kati (EAC)",
+        "serves": [
+          "Tanzania",
+          "Rwanda",
+          "Burundi",
+          "Est ya RDC",
+          "Zambie"
+        ]
+      },
+      "libreville": {
+        "name": "Libreville / Owendo",
+        "country": "Gabon (CEMAC)",
+        "corridor": "Libongo ya Atlantique (CEMAC)",
+        "serves": [
+          "Gabon",
+          "Guinée équatoriale",
+          "São Tomé"
+        ]
+      },
+      "douala": {
+        "name": "Douala",
+        "country": "Cameroun (CEMAC)",
+        "corridor": "Esika ya CEMAC",
+        "serves": [
+          "Cameroun",
+          "Congo-Brazzaville",
+          "RDC",
+          "Tchad",
+          "RCA"
+        ]
       }
     },
-    "transitNote": "Bacorridors ya transit ya Afrika ya Katikati ekangisaka bakuke oyo na RD Congo mpe na bamarché ya pembeni. Nzela eyebisami na chargement moko moko.",
+    "transitNote": "Bikolo minei ya liboso (Kenya, Tanzania, Gabon, Cameroun) ezali na kati ya AfCFTA (EAC mpe CEMAC), mpo na kokabola biloko kino na RDC mpe Congo-Brazzaville.",
     "incotermsTitle": "Incoterms",
     "fob": {
       "title": "FOB",
       "place": "Istanbul / Mersin",
       "text": "Yo ozali kopona transporteur; biso totiaka biloko na masuwa na pɔtɔ ya Turki, na douane ya kobimisa esili.",
-      "points": ["KAZAN ezali kosala douane ya kobimisa", "Malamu mpo na basombi oyo bazali na transitaire ya bondimi", "Fret mpe assurance ezali na mokumba ya mosombi"]
+      "points": [
+        "KAZAN ezali kosala douane ya kobimisa",
+        "Malamu mpo na basombi oyo bazali na transitaire ya bondimi",
+        "Fret mpe assurance ezali na mokumba ya mosombi"
+      ]
     },
     "cif": {
       "title": "CIF",
-      "place": "Mombasa · Djibouti · Dar es Salaam · bacorridors ya transit",
+      "place": "Mombasa · Dar es Salaam · Libreville · Douala · banzela ya transit",
       "text": "Tozali kobuka fret mpe assurance tii na pɔtɔ ya kokóma; yo ozali kosala douane ya kokɔta mpe kokómisa biloko na kati ya mokili.",
-      "points": ["Fret mpe assurance ya mai ezali na kati", "Devis moko ya ntalo ya kokóma", "Malamu mpo na bacommandes ya container ya liboso mpe oyo ezongelami"]
+      "points": [
+        "Fret mpe assurance ya mai ezali na kati",
+        "Devis moko ya ntalo ya kokóma",
+        "Malamu mpo na bacommandes ya container ya liboso mpe oyo ezongelami"
+      ]
     },
     "paymentTitle": "Bobongo ya kofuta",
     "lc": {
       "title": "Lettre ya Crédit (L/C)",
       "text": "Kofuta oyo banki ebateli mpo na bacommandes minene — ebatelaka mosombisi mpe mosombi tii mikanda ekokani.",
-      "points": ["L/C irrévocable na vue", "Mikanda ekotalama na banki na yo", "Ebongi mpo na bokokani ya liboso"]
+      "points": [
+        "L/C irrévocable na vue",
+        "Mikanda ekotalama na banki na yo",
+        "Ebongi mpo na bokokani ya liboso"
+      ]
     },
     "tt": {
       "title": "Virement ya Banki T/T",
       "text": "Virement télégraphique mpo na kofuta ya noki mpe pɛtɛɛ elongo na baninga oyo boyebani.",
-      "points": ["Ntango ya acompte mpe solde etiami na proforma", "Mosolo ya banki ya moke koleka L/C", "Elingami mpo na bacommandes oyo ezongelami"]
+      "points": [
+        "Ntango ya acompte mpe solde etiami na proforma",
+        "Mosolo ya banki ya moke koleka L/C",
+        "Elingami mpo na bacommandes oyo ezongelami"
+      ]
     }
   },
   "rfq": {
@@ -309,18 +380,28 @@
     "incotermFob": "FOB — Istanbul / Mersin",
     "incotermCif": "CIF — pɔtɔ ya kokóma",
     "loadingPort": "Pɔtɔ ya kotia",
-    "ports": { "istanbul": "Istanbul", "mersin": "Mersin" },
+    "ports": {
+      "istanbul": "Istanbul",
+      "mersin": "Mersin"
+    },
     "destination": "Esika ya kokóma",
     "destinations": {
-      "mombasa": "Mombasa (Kenya)",
-      "djibouti": "Djibouti",
-      "daressalaam": "Dar es Salaam (Tanzania)",
-      "transit": "Corridor ya transit ya Afrika ya Katikati"
+      "mombasa": "Mombasa (Kenya · EAC)",
+      "daressalaam": "Dar es Salaam (Tanzania · EAC)",
+      "libreville": "Libreville / Owendo (Gabon · CEMAC)",
+      "douala": "Douala (Cameroun · CEMAC)",
+      "transit": "Nzela ya transit RDC / Congo-Brazzaville"
     },
     "payment": "Kofuta",
-    "paymentOptions": { "lc": "Lettre ya Crédit (L/C)", "tt": "Virement ya Banki T/T" },
+    "paymentOptions": {
+      "lc": "Lettre ya Crédit (L/C)",
+      "tt": "Virement ya Banki T/T"
+    },
     "salesModel": "Lolenge ya kotɛka",
-    "salesModels": { "branded": "Kobimisa na marque (KAZAN Menswear)", "privateLabel": "Private label / OEM" },
+    "salesModels": {
+      "branded": "Kobimisa na marque (KAZAN Menswear)",
+      "privateLabel": "Private label / OEM"
+    },
     "contactTitle": "Kompanyi na yo",
     "company": "Nkombo ya kompanyi",
     "contactName": "Moto oyo tokoki kobenga",

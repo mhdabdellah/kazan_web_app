@@ -41,10 +41,22 @@
     "imageAlt": "KAZAN Menswear dikim takım elbise kumaşı",
     "metricsLabel": "Temel ticaret göstergeleri",
     "metrics": [
-      { "value": "EU 46–60", "label": "Regular ve Slim tam beden serisi" },
-      { "value": "50–100", "label": "MOQ — model / renk başına takım" },
-      { "value": "3–4 hf", "label": "Üretim termini" },
-      { "value": "FOB · CIF", "label": "İstanbul / Mersin'den Afrika'ya" }
+      {
+        "value": "EU 46–60",
+        "label": "Regular ve Slim tam beden serisi"
+      },
+      {
+        "value": "50–100",
+        "label": "MOQ — model / renk başına takım"
+      },
+      {
+        "value": "3–4 hf",
+        "label": "Üretim termini"
+      },
+      {
+        "value": "FOB · CIF",
+        "label": "İstanbul / Mersin'den Afrika'ya"
+      }
     ]
   },
   "catalog": {
@@ -146,7 +158,12 @@
     "positioningTitle": "Orta-üst segment konumlandırması",
     "positioningSubtitle": "Düşük bütçeli ithalat ve mitumbaya kıyasla daha yüksek kalite ve tutarlılık — Avrupa lüksüne kıyasla daha erişilebilir varış maliyeti.",
     "criteria": "Kriterler",
-    "columns": ["KAZAN Menswear", "Düşük bütçeli Çin ithalatı", "Mitumba (ikinci el)", "Avrupalı lüks markalar"],
+    "columns": [
+      "KAZAN Menswear",
+      "Düşük bütçeli Çin ithalatı",
+      "Mitumba (ikinci el)",
+      "Avrupalı lüks markalar"
+    ],
     "rows": [
       {
         "label": "Kumaş ve işçilik",
@@ -231,7 +248,11 @@
     "colFabric": "Kumaş",
     "source": "Kaynaklar: ITC Trade Map (HS 2022) · T.C. Ticaret Bakanlığı (GTİP). Türk GTİP kodları, 6 haneli HS kodunu ulusal hanelerle genişletir.",
     "excludedTitle": "Kapsamımız dışında",
-    "excluded": ["Örme giysiler (HS fasıl 61)", "Tekli ayrı parçalar (yalnızca ceket veya pantolon)", "İkinci el giyim (mitumba)"]
+    "excluded": [
+      "Örme giysiler (HS fasıl 61)",
+      "Tekli ayrı parçalar (yalnızca ceket veya pantolon)",
+      "İkinci el giyim (mitumba)"
+    ]
   },
   "logistics": {
     "eyebrow": "İhracat lojistiği",
@@ -239,8 +260,14 @@
     "subtitle": "İki Türk yükleme limanı, üç büyük Afrika kapısı ve kargoyu iç bölgelere taşıyan bölgesel koridorlar.",
     "originTitle": "Türkiye limanları",
     "origins": {
-      "istanbul": { "name": "İstanbul", "note": "Marmara bölgesi üretimi için ana yükleme limanı" },
-      "mersin": { "name": "Mersin", "note": "Konteyner konsolidasyonu için Akdeniz kapısı" }
+      "istanbul": {
+        "name": "İstanbul",
+        "note": "Marmara bölgesi üretimi için ana yükleme limanı"
+      },
+      "mersin": {
+        "name": "Mersin",
+        "note": "Konteyner konsolidasyonu için Akdeniz kapısı"
+      }
     },
     "gatewayTitle": "Afrika kapıları",
     "gatewayHint": "Hizmet verdiği koridoru ve pazarları görmek için bir kapı seçin.",
@@ -249,47 +276,91 @@
     "gateways": {
       "mombasa": {
         "name": "Mombasa",
-        "country": "Kenya",
-        "corridor": "Kuzey Koridoru",
-        "serves": ["Kenya", "Uganda", "Ruanda", "Burundi", "Doğu DKC"]
-      },
-      "djibouti": {
-        "name": "Cibuti",
-        "country": "Cibuti",
-        "corridor": "Cibuti–Addis Ababa Koridoru",
-        "serves": ["Etiyopya", "Cibuti", "Somali / Somaliland", "Afrika Boynuzu"]
+        "country": "Kenya (EAC)",
+        "corridor": "EAC Kuzey Koridoru",
+        "serves": [
+          "Kenya",
+          "Uganda",
+          "Ruanda",
+          "Burundi",
+          "Doğu DKC"
+        ]
       },
       "daressalaam": {
-        "name": "Dar es Salaam",
-        "country": "Tanzanya",
-        "corridor": "Merkez Koridoru",
-        "serves": ["Tanzanya", "Ruanda", "Burundi", "Doğu DKC"]
+        "name": "Darüsselam",
+        "country": "Tanzanya (EAC)",
+        "corridor": "EAC Merkez Koridoru",
+        "serves": [
+          "Tanzanya",
+          "Ruanda",
+          "Burundi",
+          "Doğu DKC",
+          "Zambiya"
+        ]
+      },
+      "libreville": {
+        "name": "Libreville / Owendo",
+        "country": "Gabon (CEMAC)",
+        "corridor": "CEMAC Atlantik Kapısı",
+        "serves": [
+          "Gabon",
+          "Ekvator Ginesi",
+          "São Tomé ve Príncipe"
+        ]
+      },
+      "douala": {
+        "name": "Douala",
+        "country": "Kamerun (CEMAC)",
+        "corridor": "CEMAC Bölgesel Merkezi",
+        "serves": [
+          "Kamerun",
+          "Kongo-Brazzaville",
+          "Demokratik Kongo",
+          "Çad",
+          "OAC"
+        ]
       }
     },
-    "transitNote": "Orta Afrika transit koridorları bu kapıları Demokratik Kongo Cumhuriyeti'ne ve komşu pazarlara bağlar. Güzergâh her sevkiyat için ayrıca teyit edilir.",
+    "transitNote": "Öncelikli dört hedef pazarımız (Kenya, Tanzanya, Gabon, Kamerun) EAC ve CEMAC bünyesinde AfCFTA üyesidir; bu sayede Demokratik Kongo, Kongo-Brazzaville ve çevre pazarlara geçiş kolaylaşır.",
     "incotermsTitle": "Incoterms",
     "fob": {
       "title": "FOB",
       "place": "İstanbul / Mersin",
       "text": "Taşıyıcıyı siz belirlersiniz; biz malı Türk limanında, ihracat gümrük işlemleri tamamlanmış olarak gemiye teslim ederiz.",
-      "points": ["İhracat gümrükleme KAZAN tarafından yapılır", "Güvendiği bir nakliyecisi olan alıcılar için en uygunu", "Navlun ve sigorta alıcıya aittir"]
+      "points": [
+        "İhracat gümrükleme KAZAN tarafından yapılır",
+        "Güvendiği bir nakliyecisi olan alıcılar için en uygunu",
+        "Navlun ve sigorta alıcıya aittir"
+      ]
     },
     "cif": {
       "title": "CIF",
-      "place": "Mombasa · Cibuti · Dar es Salaam · transit koridorlar",
+      "place": "Mombasa · Darüsselam · Libreville · Douala · transit koridorlar",
       "text": "Varış limanına kadar navlun ve sigortayı biz ayarlarız; ithalat gümrükleme ve iç bölge teslimatını siz yönetirsiniz.",
-      "points": ["Navlun ve deniz sigortası dâhildir", "Tek kalemde varış maliyeti teklifi", "İlk ve tekrar konteyner siparişleri için ideal"]
+      "points": [
+        "Navlun ve deniz sigortası dâhildir",
+        "Tek kalemde varış maliyeti teklifi",
+        "İlk ve tekrar konteyner siparişleri için ideal"
+      ]
     },
     "paymentTitle": "Ödeme yöntemleri",
     "lc": {
       "title": "Akreditif (L/C)",
       "text": "Büyük programlar için banka teminatlı ödeme — belgeler uygun olana kadar hem ihracatçıyı hem ithalatçıyı korur.",
-      "points": ["Görüldüğünde ödenir, gayri kabili rücu L/C", "Belgeler bankanız tarafından kontrol edilir", "İlk kez çalışılan iş ortaklıkları için uygundur"]
+      "points": [
+        "Görüldüğünde ödenir, gayri kabili rücu L/C",
+        "Belgeler bankanız tarafından kontrol edilir",
+        "İlk kez çalışılan iş ortaklıkları için uygundur"
+      ]
     },
     "tt": {
       "title": "T/T Banka Havalesi",
       "text": "Köklü iş ortaklarıyla daha hızlı ve daha basit tahsilat için telgrafik havale.",
-      "points": ["Avans ve bakiye takvimi proformada belirlenir", "L/C'ye göre daha düşük banka maliyeti", "Tekrar siparişler için tercih edilir"]
+      "points": [
+        "Avans ve bakiye takvimi proformada belirlenir",
+        "L/C'ye göre daha düşük banka maliyeti",
+        "Tekrar siparişler için tercih edilir"
+      ]
     }
   },
   "rfq": {
@@ -309,18 +380,28 @@
     "incotermFob": "FOB — İstanbul / Mersin",
     "incotermCif": "CIF — varış limanı",
     "loadingPort": "Yükleme limanı",
-    "ports": { "istanbul": "İstanbul", "mersin": "Mersin" },
+    "ports": {
+      "istanbul": "İstanbul",
+      "mersin": "Mersin"
+    },
     "destination": "Varış yeri",
     "destinations": {
-      "mombasa": "Mombasa (Kenya)",
-      "djibouti": "Cibuti",
-      "daressalaam": "Dar es Salaam (Tanzanya)",
-      "transit": "Orta Afrika transit koridoru"
+      "mombasa": "Mombasa (Kenya · EAC)",
+      "daressalaam": "Darüsselam (Tanzanya · EAC)",
+      "libreville": "Libreville / Owendo (Gabon · CEMAC)",
+      "douala": "Douala (Kamerun · CEMAC)",
+      "transit": "Demokratik Kongo / Kongo-Brazzaville transit koridoru"
     },
     "payment": "Ödeme",
-    "paymentOptions": { "lc": "Akreditif (L/C)", "tt": "T/T Banka Havalesi" },
+    "paymentOptions": {
+      "lc": "Akreditif (L/C)",
+      "tt": "T/T Banka Havalesi"
+    },
     "salesModel": "Satış modeli",
-    "salesModels": { "branded": "Markalı ihracat (KAZAN Menswear)", "privateLabel": "Özel etiket / OEM" },
+    "salesModels": {
+      "branded": "Markalı ihracat (KAZAN Menswear)",
+      "privateLabel": "Özel etiket / OEM"
+    },
     "contactTitle": "Şirketiniz",
     "company": "Şirket adı",
     "contactName": "İletişim kişisi",

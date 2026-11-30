@@ -16,6 +16,7 @@ import {
   Globe,
   Layers,
   LayoutDashboard,
+  LogOut,
   Menu,
   MessageSquare,
   Package,
@@ -225,6 +226,8 @@ export function AdminShell({ children }: { children: ReactNode }) {
     setSearchQuery,
     dbHealth,
     testingDb,
+    currentUser,
+    logout,
     testDbConnection,
     t,
   } = useAdmin();
@@ -232,6 +235,11 @@ export function AdminShell({ children }: { children: ReactNode }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [notifOpen, setNotifOpen] = useState(false);
   const [notifications, setNotifications] = useState(INITIAL_NOTIFICATIONS);
+
+  // Render login page without ERP sidebar/topbar chrome
+  if (pathname === "/admin/login") {
+    return <>{children}</>;
+  }
 
   const unreadCount = notifications.filter((n) => n.unread).length;
   const isConnected = dbHealth?.connected === true;
@@ -524,18 +532,29 @@ export function AdminShell({ children }: { children: ReactNode }) {
                 </AnimatePresence>
               </div>
 
-              {/* Executive User Profile */}
+              {/* Executive User Profile + Logout */}
               <div className="hidden items-center gap-2.5 border-l border-slate-200 pl-3 sm:flex">
                 <div className="grid h-9 w-9 place-items-center rounded-xl bg-[#0F1E33] text-xs font-bold text-[#C8A45D] ring-1 ring-[#C8A45D]/40">
-                  MB
+                  {currentUser?.initials ?? "MB"}
                 </div>
                 <div className="leading-tight">
-                  <p className="text-xs font-semibold text-slate-900">Mohamed Abdellahi Blal</p>
+                  <p className="text-xs font-semibold text-slate-900">
+                    {currentUser?.name ?? "Mohamed Abdellahi Blal"}
+                  </p>
                   <p className="flex items-center gap-1 text-[10px] font-medium text-slate-500">
                     <CheckCircle2 className="h-3 w-3 text-[#C8A45D]" />
-                    {t("Director of Export Operations", "İhracat Operasyonları Direktörü")}
+                    {currentUser?.roleLabel ??
+                      t("Director of Export Operations", "İhracat Operasyonları Direktörü")}
                   </p>
                 </div>
+                <button
+                  type="button"
+                  onClick={() => void logout()}
+                  title={t("Sign Out", "Çıkış Yap")}
+                  className="ml-1 grid h-8 w-8 place-items-center rounded-lg border border-slate-200 text-slate-500 transition-colors hover:border-rose-300 hover:bg-rose-50 hover:text-rose-600"
+                >
+                  <LogOut className="h-3.5 w-3.5" />
+                </button>
               </div>
             </div>
           </div>

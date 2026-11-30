@@ -9,7 +9,7 @@ import { LEAD_TIME_WEEKS, MIN_SUITS_PER_LINE, SUITS_PER_CARTON } from "./site";
 
 export const INCOTERMS = ["FOB", "CIF"] as const;
 export const LOADING_PORTS = ["istanbul", "mersin"] as const;
-export const DESTINATIONS = ["mombasa", "djibouti", "daressalaam", "transit"] as const;
+export const DESTINATIONS = ["mombasa", "daressalaam", "libreville", "douala", "transit"] as const;
 export const PAYMENTS = ["lc", "tt"] as const;
 export const SALES_MODELS = ["branded", "privateLabel"] as const;
 

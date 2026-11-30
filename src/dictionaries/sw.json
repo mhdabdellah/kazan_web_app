@@ -41,10 +41,22 @@
     "imageAlt": "Kitambaa cha suti iliyoshonwa ya KAZAN Menswear",
     "metricsLabel": "Vipimo muhimu vya biashara",
     "metrics": [
-      { "value": "EU 46–60", "label": "Saizi kamili za Regular na Slim" },
-      { "value": "50–100", "label": "MOQ — suti kwa kila mtindo / rangi" },
-      { "value": "3–4 wiki", "label": "Muda wa uzalishaji" },
-      { "value": "FOB · CIF", "label": "Istanbul / Mersin hadi Afrika" }
+      {
+        "value": "EU 46–60",
+        "label": "Saizi kamili za Regular na Slim"
+      },
+      {
+        "value": "50–100",
+        "label": "MOQ — suti kwa kila mtindo / rangi"
+      },
+      {
+        "value": "3–4 wiki",
+        "label": "Muda wa uzalishaji"
+      },
+      {
+        "value": "FOB · CIF",
+        "label": "Istanbul / Mersin hadi Afrika"
+      }
     ]
   },
   "catalog": {
@@ -146,7 +158,12 @@
     "positioningTitle": "Nafasi ya kati hadi juu",
     "positioningSubtitle": "Ubora na uthabiti wa juu kuliko bidhaa za bei nafuu zinazoagizwa na mitumba — gharama ya kufikisha mzigo inayofikika zaidi kuliko anasa ya Ulaya.",
     "criteria": "Vigezo",
-    "columns": ["KAZAN Menswear", "Bidhaa za bei nafuu kutoka China", "Mitumba (nguo zilizotumika)", "Chapa za anasa za Ulaya"],
+    "columns": [
+      "KAZAN Menswear",
+      "Bidhaa za bei nafuu kutoka China",
+      "Mitumba (nguo zilizotumika)",
+      "Chapa za anasa za Ulaya"
+    ],
     "rows": [
       {
         "label": "Kitambaa na ushonaji",
@@ -231,7 +248,11 @@
     "colFabric": "Kitambaa",
     "source": "Vyanzo: ITC Trade Map (HS 2022) · Wizara ya Biashara ya T.C. (GTİP). Misimbo ya GTİP ya Türkiye huongeza tarakimu za kitaifa kwenye msimbo wa HS wa tarakimu 6.",
     "excludedTitle": "Nje ya wigo wetu",
-    "excluded": ["Nguo za kusokotwa (HS sura ya 61)", "Vipande vya pekee (koti au suruali peke yake)", "Nguo zilizotumika (mitumba)"]
+    "excluded": [
+      "Nguo za kusokotwa (HS sura ya 61)",
+      "Vipande vya pekee (koti au suruali peke yake)",
+      "Nguo zilizotumika (mitumba)"
+    ]
   },
   "logistics": {
     "eyebrow": "Usafirishaji wa nje",
@@ -239,8 +260,14 @@
     "subtitle": "Bandari mbili za kupakia za Türkiye, milango mikuu mitatu ya Afrika na ukanda wa kikanda unaosafirisha mizigo bara.",
     "originTitle": "Bandari za Türkiye",
     "origins": {
-      "istanbul": { "name": "Istanbul", "note": "Bandari kuu ya kupakia kwa uzalishaji wa eneo la Marmara" },
-      "mersin": { "name": "Mersin", "note": "Lango la Mediterania kwa ukusanyaji wa makontena" }
+      "istanbul": {
+        "name": "Istanbul",
+        "note": "Bandari kuu ya kupakia kwa uzalishaji wa eneo la Marmara"
+      },
+      "mersin": {
+        "name": "Mersin",
+        "note": "Lango la Mediterania kwa ukusanyaji wa makontena"
+      }
     },
     "gatewayTitle": "Milango ya Afrika",
     "gatewayHint": "Chagua lango ili kuona ukanda na masoko inayohudumia.",
@@ -249,47 +276,91 @@
     "gateways": {
       "mombasa": {
         "name": "Mombasa",
-        "country": "Kenya",
-        "corridor": "Ukanda wa Kaskazini",
-        "serves": ["Kenya", "Uganda", "Rwanda", "Burundi", "DRC Mashariki"]
-      },
-      "djibouti": {
-        "name": "Djibouti",
-        "country": "Djibouti",
-        "corridor": "Ukanda wa Djibouti–Addis Ababa",
-        "serves": ["Ethiopia", "Djibouti", "Somalia / Somaliland", "Pembe ya Afrika"]
+        "country": "Kenya (EAC)",
+        "corridor": "Ukanda wa Kaskazini (EAC)",
+        "serves": [
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "DRC Mashariki"
+        ]
       },
       "daressalaam": {
         "name": "Dar es Salaam",
-        "country": "Tanzania",
-        "corridor": "Ukanda wa Kati",
-        "serves": ["Tanzania", "Rwanda", "Burundi", "DRC Mashariki"]
+        "country": "Tanzania (EAC)",
+        "corridor": "Ukanda wa Kati (EAC)",
+        "serves": [
+          "Tanzania",
+          "Rwanda",
+          "Burundi",
+          "DRC Mashariki",
+          "Zambia"
+        ]
+      },
+      "libreville": {
+        "name": "Libreville / Owendo",
+        "country": "Gabon (CEMAC)",
+        "corridor": "Lango la Atlantiki (CEMAC)",
+        "serves": [
+          "Gabon",
+          "Guinea ya Ikweta",
+          "São Tomé na Príncipe"
+        ]
+      },
+      "douala": {
+        "name": "Douala",
+        "country": "Kamerun (CEMAC)",
+        "corridor": "Kitovu cha Kikanda (CEMAC)",
+        "serves": [
+          "Kamerun",
+          "Kongo-Brazzaville",
+          "DRC",
+          "Chad",
+          "CAR"
+        ]
       }
     },
-    "transitNote": "Korido za usafirishaji za Afrika ya Kati huunganisha milango hii na DR Congo na masoko jirani. Njia ya usafirishaji huthibitishwa kwa kila shehena.",
+    "transitNote": "Masoko manne ya kipaumbele (Kenya, Tanzania, Gabon, Kamerun) ni wanachama wa AfCFTA kupitia EAC na CEMAC, na kurahisisha usambazaji kwenda DRC na Kongo-Brazzaville.",
     "incotermsTitle": "Incoterms",
     "fob": {
       "title": "FOB",
       "place": "Istanbul / Mersin",
       "text": "Wewe unamteua msafirishaji; sisi tunakabidhi bidhaa ndani ya meli katika bandari ya Türkiye, zikiwa zimeidhinishwa kwa usafirishaji nje.",
-      "points": ["Uidhinishaji wa usafirishaji nje unashughulikiwa na KAZAN", "Bora kwa wanunuzi walio na wakala wa usafirishaji wanaomwamini", "Mizigo na bima ni gharama ya mnunuzi"]
+      "points": [
+        "Uidhinishaji wa usafirishaji nje unashughulikiwa na KAZAN",
+        "Bora kwa wanunuzi walio na wakala wa usafirishaji wanaomwamini",
+        "Mizigo na bima ni gharama ya mnunuzi"
+      ]
     },
     "cif": {
       "title": "CIF",
-      "place": "Mombasa · Djibouti · Dar es Salaam · korido za usafirishaji",
+      "place": "Mombasa · Dar es Salaam · Libreville · Douala · njia za usafirishaji",
       "text": "Sisi tunakata nafasi ya mizigo na bima hadi bandari ya kufikia; wewe unashughulikia uidhinishaji wa uagizaji na uwasilishaji bara.",
-      "points": ["Mizigo na bima ya baharini vimejumuishwa", "Nukuu moja ya gharama ya kufikisha mzigo", "Bora kwa oda za kwanza na za kurudia za kontena"]
+      "points": [
+        "Mizigo na bima ya baharini vimejumuishwa",
+        "Nukuu moja ya gharama ya kufikisha mzigo",
+        "Bora kwa oda za kwanza na za kurudia za kontena"
+      ]
     },
     "paymentTitle": "Njia za malipo",
     "lc": {
       "title": "Hati ya Mkopo (L/C)",
       "text": "Malipo yanayodhaminiwa na benki kwa mipango mikubwa — hulinda msafirishaji na mwagizaji hadi nyaraka zikidhi masharti.",
-      "points": ["L/C isiyobatilishika ya papo hapo", "Nyaraka hukaguliwa na benki yako", "Inafaa kwa ushirikiano wa mara ya kwanza"]
+      "points": [
+        "L/C isiyobatilishika ya papo hapo",
+        "Nyaraka hukaguliwa na benki yako",
+        "Inafaa kwa ushirikiano wa mara ya kwanza"
+      ]
     },
     "tt": {
       "title": "Uhamisho wa Benki wa T/T",
       "text": "Uhamisho wa telegrafu kwa malipo ya haraka na rahisi zaidi na washirika wa muda mrefu.",
-      "points": ["Ratiba ya amana na salio huwekwa kwenye proforma", "Gharama ndogo ya benki kuliko L/C", "Inapendekezwa kwa oda za kurudia"]
+      "points": [
+        "Ratiba ya amana na salio huwekwa kwenye proforma",
+        "Gharama ndogo ya benki kuliko L/C",
+        "Inapendekezwa kwa oda za kurudia"
+      ]
     }
   },
   "rfq": {
@@ -309,18 +380,28 @@
     "incotermFob": "FOB — Istanbul / Mersin",
     "incotermCif": "CIF — bandari ya kufikia",
     "loadingPort": "Bandari ya kupakia",
-    "ports": { "istanbul": "Istanbul", "mersin": "Mersin" },
+    "ports": {
+      "istanbul": "Istanbul",
+      "mersin": "Mersin"
+    },
     "destination": "Mahali pa kufikia",
     "destinations": {
-      "mombasa": "Mombasa (Kenya)",
-      "djibouti": "Djibouti",
-      "daressalaam": "Dar es Salaam (Tanzania)",
-      "transit": "Ukanda wa usafirishaji wa Afrika ya Kati"
+      "mombasa": "Mombasa (Kenya · EAC)",
+      "daressalaam": "Dar es Salaam (Tanzania · EAC)",
+      "libreville": "Libreville / Owendo (Gabon · CEMAC)",
+      "douala": "Douala (Kamerun · CEMAC)",
+      "transit": "Njia ya usafirishaji ya DRC / Kongo-Brazzaville"
     },
     "payment": "Malipo",
-    "paymentOptions": { "lc": "Hati ya Mkopo (L/C)", "tt": "Uhamisho wa Benki wa T/T" },
+    "paymentOptions": {
+      "lc": "Hati ya Mkopo (L/C)",
+      "tt": "Uhamisho wa Benki wa T/T"
+    },
     "salesModel": "Mfumo wa mauzo",
-    "salesModels": { "branded": "Usafirishaji wenye chapa (KAZAN Menswear)", "privateLabel": "Private label / OEM" },
+    "salesModels": {
+      "branded": "Usafirishaji wenye chapa (KAZAN Menswear)",
+      "privateLabel": "Private label / OEM"
+    },
     "contactTitle": "Kampuni yako",
     "company": "Jina la kampuni",
     "contactName": "Mtu wa mawasiliano",

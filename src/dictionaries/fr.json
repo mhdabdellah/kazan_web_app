@@ -41,10 +41,22 @@
     "imageAlt": "Tissu de costume sur mesure KAZAN Menswear",
     "metricsLabel": "Indicateurs commerciaux clés",
     "metrics": [
-      { "value": "EU 46–60", "label": "Séries complètes Regular et Slim" },
-      { "value": "50–100", "label": "MOQ — costumes par modèle / coloris" },
-      { "value": "3–4 sem.", "label": "Délai de fabrication" },
-      { "value": "FOB · CIF", "label": "Istanbul / Mersin vers l'Afrique" }
+      {
+        "value": "EU 46–60",
+        "label": "Séries complètes Regular et Slim"
+      },
+      {
+        "value": "50–100",
+        "label": "MOQ — costumes par modèle / coloris"
+      },
+      {
+        "value": "3–4 sem.",
+        "label": "Délai de fabrication"
+      },
+      {
+        "value": "FOB · CIF",
+        "label": "Istanbul / Mersin vers l'Afrique"
+      }
     ]
   },
   "catalog": {
@@ -146,7 +158,12 @@
     "positioningTitle": "Positionnement milieu-haut de gamme",
     "positioningSubtitle": "Qualité et régularité supérieures aux importations à bas prix et à la mitumba — un coût rendu plus accessible que le luxe européen.",
     "criteria": "Critères",
-    "columns": ["KAZAN Menswear", "Importations chinoises à bas prix", "Mitumba (occasion)", "Marques de luxe européennes"],
+    "columns": [
+      "KAZAN Menswear",
+      "Importations chinoises à bas prix",
+      "Mitumba (occasion)",
+      "Marques de luxe européennes"
+    ],
     "rows": [
       {
         "label": "Tissu et construction",
@@ -231,7 +248,11 @@
     "colFabric": "Tissu",
     "source": "Sources : ITC Trade Map (HS 2022) · ministère turc du Commerce, T.C. (GTİP). Les codes GTİP turcs prolongent le code HS à 6 chiffres par des chiffres nationaux.",
     "excludedTitle": "Hors de notre périmètre",
-    "excluded": ["Vêtements en maille (chapitre 61 du HS)", "Pièces dépareillées (vestes ou pantalons seuls)", "Vêtements d'occasion (mitumba)"]
+    "excluded": [
+      "Vêtements en maille (chapitre 61 du HS)",
+      "Pièces dépareillées (vestes ou pantalons seuls)",
+      "Vêtements d'occasion (mitumba)"
+    ]
   },
   "logistics": {
     "eyebrow": "Logistique export",
@@ -239,8 +260,14 @@
     "subtitle": "Deux ports de chargement turcs, trois grandes portes d'entrée africaines et les corridors régionaux qui acheminent la marchandise vers l'intérieur des terres.",
     "originTitle": "Ports de Türkiye",
     "origins": {
-      "istanbul": { "name": "Istanbul", "note": "Principal port de chargement pour la production de la région de Marmara" },
-      "mersin": { "name": "Mersin", "note": "Porte méditerranéenne pour la consolidation des conteneurs" }
+      "istanbul": {
+        "name": "Istanbul",
+        "note": "Principal port de chargement pour la production de la région de Marmara"
+      },
+      "mersin": {
+        "name": "Mersin",
+        "note": "Porte méditerranéenne pour la consolidation des conteneurs"
+      }
     },
     "gatewayTitle": "Portes d'entrée africaines",
     "gatewayHint": "Sélectionnez un port pour voir le corridor et les marchés qu'il dessert.",
@@ -249,47 +276,91 @@
     "gateways": {
       "mombasa": {
         "name": "Mombasa",
-        "country": "Kenya",
-        "corridor": "Corridor Nord",
-        "serves": ["Kenya", "Ouganda", "Rwanda", "Burundi", "Est de la RDC"]
-      },
-      "djibouti": {
-        "name": "Djibouti",
-        "country": "Djibouti",
-        "corridor": "Corridor Djibouti–Addis-Abeba",
-        "serves": ["Éthiopie", "Djibouti", "Somalie / Somaliland", "Corne de l'Afrique"]
+        "country": "Kenya (EAC)",
+        "corridor": "Corridor Nord (EAC)",
+        "serves": [
+          "Kenya",
+          "Ouganda",
+          "Rwanda",
+          "Burundi",
+          "Est de la RDC"
+        ]
       },
       "daressalaam": {
         "name": "Dar es Salaam",
-        "country": "Tanzanie",
-        "corridor": "Corridor Central",
-        "serves": ["Tanzanie", "Rwanda", "Burundi", "Est de la RDC"]
+        "country": "Tanzanie (EAC)",
+        "corridor": "Corridor Central (EAC)",
+        "serves": [
+          "Tanzanie",
+          "Rwanda",
+          "Burundi",
+          "Est de la RDC",
+          "Zambie"
+        ]
+      },
+      "libreville": {
+        "name": "Libreville / Owendo",
+        "country": "Gabon (CEMAC)",
+        "corridor": "Porte Atlantique CEMAC",
+        "serves": [
+          "Gabon",
+          "Guinée équatoriale",
+          "São Tomé-et-Príncipe"
+        ]
+      },
+      "douala": {
+        "name": "Douala",
+        "country": "Cameroun (CEMAC)",
+        "corridor": "Hub Régional CEMAC",
+        "serves": [
+          "Cameroun",
+          "Congo-Brazzaville",
+          "RDC",
+          "Tchad",
+          "RCA"
+        ]
       }
     },
-    "transitNote": "Les corridors de transit d'Afrique centrale relient ces ports à la RD Congo et aux marchés voisins. L'itinéraire est confirmé pour chaque expédition.",
+    "transitNote": "Nos quatre marchés prioritaires (Kenya, Tanzanie, Gabon, Cameroun) sont membres de la ZLECAf (AfCFTA) au sein de l'EAC et de la CEMAC, facilitant la distribution vers la RDC et le Congo-Brazzaville.",
     "incotermsTitle": "Incoterms",
     "fob": {
       "title": "FOB",
       "place": "Istanbul / Mersin",
       "text": "Vous désignez le transporteur ; nous livrons la marchandise à bord, au port turc, dédouanée à l'export.",
-      "points": ["Formalités d'exportation prises en charge par KAZAN", "Idéal pour les acheteurs disposant d'un transitaire de confiance", "Fret et assurance à la charge de l'acheteur"]
+      "points": [
+        "Formalités d'exportation prises en charge par KAZAN",
+        "Idéal pour les acheteurs disposant d'un transitaire de confiance",
+        "Fret et assurance à la charge de l'acheteur"
+      ]
     },
     "cif": {
       "title": "CIF",
-      "place": "Mombasa · Djibouti · Dar es Salaam · corridors de transit",
+      "place": "Mombasa · Dar es Salaam · Libreville · Douala · corridors de transit",
       "text": "Nous réservons le fret et l'assurance jusqu'au port de destination ; vous gérez le dédouanement à l'import et la livraison à l'intérieur du pays.",
-      "points": ["Fret et assurance maritime inclus", "Une seule cotation en coût rendu", "Idéal pour les premières commandes et les réassorts en conteneur"]
+      "points": [
+        "Fret et assurance maritime inclus",
+        "Une seule cotation en coût rendu",
+        "Idéal pour les premières commandes et les réassorts en conteneur"
+      ]
     },
     "paymentTitle": "Modes de paiement",
     "lc": {
       "title": "Crédit documentaire (L/C)",
       "text": "Paiement sécurisé par la banque pour les programmes importants — protège l'exportateur comme l'importateur jusqu'à la conformité des documents.",
-      "points": ["L/C irrévocable à vue", "Documents contrôlés par votre banque", "Adapté aux premiers partenariats"]
+      "points": [
+        "L/C irrévocable à vue",
+        "Documents contrôlés par votre banque",
+        "Adapté aux premiers partenariats"
+      ]
     },
     "tt": {
       "title": "Virement bancaire T/T",
       "text": "Virement télégraphique pour un règlement plus rapide et plus simple avec des partenaires établis.",
-      "points": ["Échéancier d'acompte et de solde fixé dans la proforma", "Frais bancaires inférieurs à ceux d'un L/C", "Privilégié pour les commandes récurrentes"]
+      "points": [
+        "Échéancier d'acompte et de solde fixé dans la proforma",
+        "Frais bancaires inférieurs à ceux d'un L/C",
+        "Privilégié pour les commandes récurrentes"
+      ]
     }
   },
   "rfq": {
@@ -309,18 +380,28 @@
     "incotermFob": "FOB — Istanbul / Mersin",
     "incotermCif": "CIF — port de destination",
     "loadingPort": "Port de chargement",
-    "ports": { "istanbul": "Istanbul", "mersin": "Mersin" },
+    "ports": {
+      "istanbul": "Istanbul",
+      "mersin": "Mersin"
+    },
     "destination": "Destination",
     "destinations": {
-      "mombasa": "Mombasa (Kenya)",
-      "djibouti": "Djibouti",
-      "daressalaam": "Dar es Salaam (Tanzanie)",
-      "transit": "Corridor de transit d'Afrique centrale"
+      "mombasa": "Mombasa (Kenya · EAC)",
+      "daressalaam": "Dar es Salaam (Tanzanie · EAC)",
+      "libreville": "Libreville / Owendo (Gabon · CEMAC)",
+      "douala": "Douala (Cameroun · CEMAC)",
+      "transit": "Corridor de transit RDC / Congo-Brazzaville"
     },
     "payment": "Paiement",
-    "paymentOptions": { "lc": "Crédit documentaire (L/C)", "tt": "Virement bancaire T/T" },
+    "paymentOptions": {
+      "lc": "Crédit documentaire (L/C)",
+      "tt": "Virement bancaire T/T"
+    },
     "salesModel": "Modèle de vente",
-    "salesModels": { "branded": "Export sous marque (KAZAN Menswear)", "privateLabel": "Marque de distributeur / OEM" },
+    "salesModels": {
+      "branded": "Export sous marque (KAZAN Menswear)",
+      "privateLabel": "Marque de distributeur / OEM"
+    },
     "contactTitle": "Votre entreprise",
     "company": "Raison sociale",
     "contactName": "Interlocuteur",

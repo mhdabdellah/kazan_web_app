@@ -41,10 +41,22 @@
     "imageAlt": "Dharka suudhka la tumay ee KAZAN Menswear",
     "metricsLabel": "Tilmaamayaasha ugu muhiimsan ee ganacsiga",
     "metrics": [
-      { "value": "EU 46–60", "label": "Cabbirro buuxa oo Caadi ah & Slim" },
-      { "value": "50–100", "label": "MOQ — suudhadh qaab / midab kasta" },
-      { "value": "3–4 toddobaad", "label": "Wakhtiga soo saarista" },
-      { "value": "FOB · CIF", "label": "Istanbul / Mersin ilaa Afrika" }
+      {
+        "value": "EU 46–60",
+        "label": "Cabbirro buuxa oo Caadi ah & Slim"
+      },
+      {
+        "value": "50–100",
+        "label": "MOQ — suudhadh qaab / midab kasta"
+      },
+      {
+        "value": "3–4 toddobaad",
+        "label": "Wakhtiga soo saarista"
+      },
+      {
+        "value": "FOB · CIF",
+        "label": "Istanbul / Mersin ilaa Afrika"
+      }
     ]
   },
   "catalog": {
@@ -146,7 +158,12 @@
     "positioningTitle": "Booska dhexe ilaa sare",
     "positioningSubtitle": "Tayo iyo joogteyn ka sarraysa alaabta jaban ee la soo dhoofiyo iyo mitumba — qiimo gaadhsiin ka dhaqaalaysan inta ay yihiin alaabta qaaliga ah ee Yurub.",
     "criteria": "Shuruudaha",
-    "columns": ["KAZAN Menswear", "Soo-dejinta jaban ee Shiinaha", "Mitumba (la isticmaalay)", "Summadaha qaaliga ah ee Yurub"],
+    "columns": [
+      "KAZAN Menswear",
+      "Soo-dejinta jaban ee Shiinaha",
+      "Mitumba (la isticmaalay)",
+      "Summadaha qaaliga ah ee Yurub"
+    ],
     "rows": [
       {
         "label": "Dharka & dhismaha",
@@ -231,7 +248,11 @@
     "colFabric": "Dharka",
     "source": "Ilaha: ITC Trade Map (HS 2022) · Wasaaradda Ganacsiga ee T.C. (GTİP). Koodhadhka GTİP ee Turkiga waxay koodhka HS ee 6-lambar ah ku kordhiyaan lambarro qaran.",
     "excludedTitle": "Ka baxsan baaxaddeenna",
-    "excluded": ["Dharka la xidhxidhay (cutubka HS 61)", "Gabalo kali ah oo gooni ah (jaakado ama surwaallo oo keli ah)", "Dharka la isticmaalay (mitumba)"]
+    "excluded": [
+      "Dharka la xidhxidhay (cutubka HS 61)",
+      "Gabalo kali ah oo gooni ah (jaakado ama surwaallo oo keli ah)",
+      "Dharka la isticmaalay (mitumba)"
+    ]
   },
   "logistics": {
     "eyebrow": "Gaadiidka dhoofinta",
@@ -239,8 +260,14 @@
     "subtitle": "Laba dekedood oo Turkiga ah oo rarka laga rarro, saddex albaab oo waaweyn oo Afrika ah iyo marinnada gobolka ee xamuulka dhex u gudbiya.",
     "originTitle": "Dekedaha Türkiye",
     "origins": {
-      "istanbul": { "name": "Istanbul", "note": "Dekedda ugu muhiimsan ee rarka ee wax-soo-saarka gobolka Marmara" },
-      "mersin": { "name": "Mersin", "note": "Albaabka Mediterranean-ka ee ururinta konteenarrada" }
+      "istanbul": {
+        "name": "Istanbul",
+        "note": "Dekedda ugu muhiimsan ee rarka ee wax-soo-saarka gobolka Marmara"
+      },
+      "mersin": {
+        "name": "Mersin",
+        "note": "Albaabka Mediterranean-ka ee ururinta konteenarrada"
+      }
     },
     "gatewayTitle": "Albaabbada Afrika",
     "gatewayHint": "Dooro albaab si aad u aragto marinka iyo suuqyada uu u adeego.",
@@ -249,47 +276,91 @@
     "gateways": {
       "mombasa": {
         "name": "Mombasa",
-        "country": "Kenya",
-        "corridor": "Marinka Woqooyi",
-        "serves": ["Kenya", "Uganda", "Rwanda", "Burundi", "Bariga DRC"]
-      },
-      "djibouti": {
-        "name": "Jabuuti",
-        "country": "Jabuuti",
-        "corridor": "Marinka Jabuuti–Addis Ababa",
-        "serves": ["Itoobiya", "Jabuuti", "Soomaaliya / Somaliland", "Geeska Afrika"]
+        "country": "Kenya (EAC)",
+        "corridor": "Marinka Waqooyi (EAC)",
+        "serves": [
+          "Kenya",
+          "Uganda",
+          "Rwanda",
+          "Burundi",
+          "Bariga DRC"
+        ]
       },
       "daressalaam": {
         "name": "Dar es Salaam",
-        "country": "Tanzania",
-        "corridor": "Marinka Dhexe",
-        "serves": ["Tanzania", "Rwanda", "Burundi", "Bariga DRC"]
+        "country": "Tansaaniya (EAC)",
+        "corridor": "Marinka Dhexe (EAC)",
+        "serves": [
+          "Tansaaniya",
+          "Rwanda",
+          "Burundi",
+          "Bariga DRC",
+          "Zambia"
+        ]
+      },
+      "libreville": {
+        "name": "Libreville / Owendo",
+        "country": "Gabon (CEMAC)",
+        "corridor": "Albaabka Atlantikada (CEMAC)",
+        "serves": [
+          "Gabon",
+          "Equatorial Guinea",
+          "São Tomé & Príncipe"
+        ]
+      },
+      "douala": {
+        "name": "Douala",
+        "country": "Cameroon (CEMAC)",
+        "corridor": "Xarunta Gobolka (CEMAC)",
+        "serves": [
+          "Cameroon",
+          "Congo-Brazzaville",
+          "DR Congo",
+          "Chad",
+          "CAR"
+        ]
       }
     },
-    "transitNote": "Marinnada gudbinta ee Bartamaha Afrika waxay albaabbadan ku xidhaan DR Congo iyo suuqyada deriska ah. Wadada waxaa lagu xaqiijiyaa rar kasta.",
+    "transitNote": "Afarta suuq ee mudnaanta leh (Kenya, Tansaaniya, Gabon, Cameroon) waxay xubin ka yihiin AfCFTA iyagoo ku jira EAC iyo CEMAC, taasoo fududeyneysa u gudbinta DR Congo iyo Congo-Brazzaville.",
     "incotermsTitle": "Incoterms",
     "fob": {
       "title": "FOB",
       "place": "Istanbul / Mersin",
       "text": "Adigu waxaad magacaabaysaa shirkadda qaadda; annagu waxaan alaabta saaraynaa markabka dekedda Turkiga, iyada oo dhoofinta la ogolaaday.",
-      "points": ["KAZAN ayaa maamusha ogolaanshaha dhoofinta", "Ugu fiican iibsadayaasha leh wakiil rar oo la aamini karo", "Rarka iyo caymiska waxay saaran yihiin iibsadaha"]
+      "points": [
+        "KAZAN ayaa maamusha ogolaanshaha dhoofinta",
+        "Ugu fiican iibsadayaasha leh wakiil rar oo la aamini karo",
+        "Rarka iyo caymiska waxay saaran yihiin iibsadaha"
+      ]
     },
     "cif": {
       "title": "CIF",
-      "place": "Mombasa · Jabuuti · Dar es Salaam · marinnada gudbinta",
+      "place": "Mombasa · Dar es Salaam · Libreville · Douala · marinnada gaadiidka",
       "text": "Annagu waxaan dalbanaa rarka iyo caymiska ilaa dekedda ujeeddada; adigu waxaad maamushaa ogolaanshaha soo-dejinta iyo gaadhsiinta gudaha.",
-      "points": ["Rarka iyo caymiska badda waa lagu jiraa", "Hal qiimeyn oo kharashka gaadhsiinta ah", "Ku habboon dalabyada konteenarka ee ugu horreeya iyo kuwa soo noqnoqda"]
+      "points": [
+        "Rarka iyo caymiska badda waa lagu jiraa",
+        "Hal qiimeyn oo kharashka gaadhsiinta ah",
+        "Ku habboon dalabyada konteenarka ee ugu horreeya iyo kuwa soo noqnoqda"
+      ]
     },
     "paymentTitle": "Habka lacag-bixinta",
     "lc": {
       "title": "Warqadda Amaahda (L/C)",
       "text": "Lacag-bixin bangi dammaanad qaaday oo loogu talagalay barnaamijyada waaweyn — waxay ilaalisaa dhoofiyaha iyo soo-dejiyaha ilaa waraaqaha ay buuxiyaan shuruudaha.",
-      "points": ["L/C aan laga noqon karin oo isla markiiba la bixiyo", "Waraaqaha waxaa hubiya bangigaaga", "Ku habboon iskaashiyada markii ugu horreysay"]
+      "points": [
+        "L/C aan laga noqon karin oo isla markiiba la bixiyo",
+        "Waraaqaha waxaa hubiya bangigaaga",
+        "Ku habboon iskaashiyada markii ugu horreysay"
+      ]
     },
     "tt": {
       "title": "Wareejinta Bangiga T/T",
       "text": "Wareejin telegaraaf ah oo loogu talagalay xisaabtan degdeg ah oo fudud iyo lammaanayaasha la aasaasay.",
-      "points": ["Jadwalka dhigaalka iyo hadhaaga waxaa lagu qeexaa proforma-da", "Kharash bangi oo ka hooseeya L/C", "Waa la door bidaa dalabyada soo noqnoqda"]
+      "points": [
+        "Jadwalka dhigaalka iyo hadhaaga waxaa lagu qeexaa proforma-da",
+        "Kharash bangi oo ka hooseeya L/C",
+        "Waa la door bidaa dalabyada soo noqnoqda"
+      ]
     }
   },
   "rfq": {
@@ -309,18 +380,28 @@
     "incotermFob": "FOB — Istanbul / Mersin",
     "incotermCif": "CIF — dekedda ujeeddada",
     "loadingPort": "Dekedda rarka",
-    "ports": { "istanbul": "Istanbul", "mersin": "Mersin" },
+    "ports": {
+      "istanbul": "Istanbul",
+      "mersin": "Mersin"
+    },
     "destination": "Ujeeddada",
     "destinations": {
-      "mombasa": "Mombasa (Kenya)",
-      "djibouti": "Jabuuti",
-      "daressalaam": "Dar es Salaam (Tanzania)",
-      "transit": "Marinka gudbinta ee Bartamaha Afrika"
+      "mombasa": "Mombasa (Kenya · EAC)",
+      "daressalaam": "Dar es Salaam (Tansaaniya · EAC)",
+      "libreville": "Libreville / Owendo (Gabon · CEMAC)",
+      "douala": "Douala (Cameroon · CEMAC)",
+      "transit": "Marinka gaadiidka DR Congo / Congo-Brazzaville"
     },
     "payment": "Lacag-bixinta",
-    "paymentOptions": { "lc": "Warqadda Amaahda (L/C)", "tt": "Wareejinta Bangiga T/T" },
+    "paymentOptions": {
+      "lc": "Warqadda Amaahda (L/C)",
+      "tt": "Wareejinta Bangiga T/T"
+    },
     "salesModel": "Habka iibka",
-    "salesModels": { "branded": "Dhoofin summad leh (KAZAN Menswear)", "privateLabel": "Summadda macmiilka / OEM" },
+    "salesModels": {
+      "branded": "Dhoofin summad leh (KAZAN Menswear)",
+      "privateLabel": "Summadda macmiilka / OEM"
+    },
     "contactTitle": "Shirkaddaada",
     "company": "Magaca shirkadda",
     "contactName": "Qofka la xiriirayo",

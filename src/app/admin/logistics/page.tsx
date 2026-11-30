@@ -92,7 +92,10 @@ export default function AdminLogisticsPage() {
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
           <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#8A6B2C]">
-            {t("Istanbul Ambarlı & Mersin → East & Central Africa", "İstanbul Ambarlı & Mersin → Doğu & Orta Afrika")}
+            {t(
+              "Istanbul Ambarlı & Mersin → Mombasa / Dar es Salaam / Libreville / Douala",
+              "İstanbul Ambarlı & Mersin → Mombasa / Darüsselam / Libreville / Douala",
+            )}
           </p>
           <h1 className="mt-1 font-display text-2xl font-semibold text-[#0F1E33] sm:text-3xl">
             {t("Export Logistics & Customs Vault", "İhracat Lojistiği & Gümrük Belge Kasası")}
