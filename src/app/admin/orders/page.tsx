@@ -14,7 +14,7 @@ import {
   Tag,
   X,
 } from "lucide-react";
-import { useCallback, useEffect, useMemo, useState, type FormEvent } from "react";
+import { useEffect, useMemo, useState, type FormEvent } from "react";
 import { useAdmin } from "@/components/admin/AdminProvider";
 import type { HsCode, Order, OrderStatus } from "@/lib/erp-types";
 
@@ -59,19 +59,18 @@ export default function AdminOrdersPage() {
     setTimeout(() => setToast(null), 3500);
   };
 
-  const loadOrders = useCallback(async () => {
-    try {
-      const res = await fetch("/api/orders", { cache: "no-store" });
-      const data = (await res.json()) as { orders?: Order[] };
-      if (Array.isArray(data.orders)) setOrders(data.orders);
-    } catch {
-      /* ignore */
-    }
-  }, []);
-
   useEffect(() => {
-    void loadOrders();
-  }, [loadOrders]);
+    let active = true;
+    fetch("/api/orders", { cache: "no-store" })
+      .then((res) => res.json() as Promise<{ orders?: Order[] }>)
+      .then((data) => {
+        if (active && Array.isArray(data.orders)) setOrders(data.orders);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
 
   const filtered = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();

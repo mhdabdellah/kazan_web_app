@@ -78,8 +78,17 @@ export function AdminProvider({ children }: { children: ReactNode }) {
   }, []);
 
   useEffect(() => {
-    void testDbConnection();
-  }, [testDbConnection]);
+    let active = true;
+    fetch("/api/health/db", { cache: "no-store" })
+      .then((res) => (res.ok ? (res.json() as Promise<DbConnectionStatus>) : null))
+      .then((data) => {
+        if (active && data) setDbHealth(data);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
 
   const formatMoney = useCallback(
     (usdAmount: number, compact = false) => {
