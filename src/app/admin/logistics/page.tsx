@@ -185,6 +185,122 @@ export default function AdminLogisticsPage() {
         </div>
       </div>
 
+      {/* Transport Modes, Incoterms 2020, Tariffs & Payment Risk Governance */}
+      <div className="grid gap-5 lg:grid-cols-3">
+        {/* Transport Modes */}
+        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs text-xs">
+          <h3 className="font-display text-base font-semibold text-[#0F1E33]">
+            {t("Transport Modes (HS 6203 Suits)", "Taşıma Modları (GTİP 6203)")}
+          </h3>
+          <ul className="mt-3 space-y-2.5 text-slate-600">
+            <li className="rounded-xl border border-slate-100 bg-slate-50 p-3">
+              <p className="font-bold text-[#0F1E33]">
+                {t("Sea Freight (FCL / LCL)", "Denizyolu (FCL / LCL)")}
+              </p>
+              <p className="mt-0.5 leading-relaxed">
+                {t(
+                  "Lowest unit cost for high-volume runs (Tanzania, Kenya, Cameroon, Gabon); uses moisture-barrier cartons against humidity.",
+                  "Yüksek hacimde en düşük birim maliyet (Tanzanya, Kenya, Kamerun, Gabon); nem/kırışma korumalı ihracat kolileri.",
+                )}
+              </p>
+            </li>
+            <li className="rounded-xl border border-slate-100 bg-slate-50 p-3">
+              <p className="font-bold text-[#0F1E33]">
+                {t("Air Cargo (CIP / CPT)", "Havayolu Kargo (CIP / CPT)")}
+              </p>
+              <p className="mt-0.5 leading-relaxed">
+                {t(
+                  "Fast delivery for samples, Aug–Dec Nairobi wedding peaks & Libreville boutique upper-segment orders.",
+                  "Numune, Nairobi Ağustos–Aralık düğün zirvesi ve Libreville üst segment butik siparişler için hızlı teslim.",
+                )}
+              </p>
+            </li>
+            <li className="rounded-xl border border-slate-100 bg-slate-50 p-3">
+              <p className="font-bold text-[#0F1E33]">
+                {t("Road & Multimodal (DAP)", "Karayolu & Çok Modlu (DAP)")}
+              </p>
+              <p className="mt-0.5 leading-relaxed">
+                {t(
+                  "Port/airport to inland hubs (Mombasa→Nairobi DAP, Douala→Yaoundé, EAC/CEMAC cross-border).",
+                  "Liman/havalimanından iç merkezlere aktarma (Mombasa→Nairobi DAP, Douala→Yaoundé).",
+                )}
+              </p>
+            </li>
+          </ul>
+        </div>
+
+        {/* Tariffs, Quotas & FTA Reality */}
+        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs text-xs">
+          <h3 className="font-display text-base font-semibold text-[#0F1E33]">
+            {t("Tariffs, Levies & Trade Blocs", "Gümrük Vergileri & Ticari Anlaşmalar")}
+          </h3>
+          <div className="mt-3 space-y-2.5 text-slate-600">
+            <div className="rounded-xl border border-amber-200 bg-amber-50/70 p-3">
+              <p className="font-bold text-amber-950">
+                {t("No Bilateral FTA with Türkiye", "Türkiye ile İkili STA Yoktur")}
+              </p>
+              <p className="mt-0.5 leading-relaxed text-amber-900">
+                {t(
+                  "No preferential EUR.1 duty exemption; shipments use Commercial Invoice + Certificate of Origin (Menşe Şahadetnamesi).",
+                  "İkili STA muafiyeti (EUR.1) bulunmaz; sevkiyatlar Ticari Fatura + Menşe Şahadetnamesi ile yürütülür.",
+                )}
+              </p>
+            </div>
+            <div className="rounded-xl border border-slate-100 bg-slate-50 p-3">
+              <p className="font-bold text-[#0F1E33]">
+                {t("EAC CET & Kenya Import Levies", "EAC Ortak Dış Tarife & Kenya Ek Yükleri")}
+              </p>
+              <p className="mt-0.5 leading-relaxed">
+                {t(
+                  "EAC Common External Tariff: 25%–35% on finished garments (HS 6203). Kenya adds VAT (16%), IDF (2.5%), and RDL (2%). No general quantitative quotas.",
+                  "EAC CET mamul giyimde %25–%35 gümrük vergisi; Kenya'da ek KDV (%16), IDF (%2,5) ve RDL (%2). Genel miktar kotası yoktur.",
+                )}
+              </p>
+            </div>
+            <div className="rounded-xl border border-emerald-200 bg-emerald-50/60 p-3">
+              <p className="font-bold text-emerald-950">AfCFTA · EAC · CEMAC</p>
+              <p className="mt-0.5 leading-relaxed text-emerald-900">
+                {t(
+                  "All target countries are AfCFTA members — clearing into one regional hub eases onward distribution.",
+                  "Hedef ülkelerin tamamı AfCFTA üyesidir; bir merkeze giriş sonrası çevre ülkelere dağıtım kolaylaşır.",
+                )}
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Incoterms 2020 & ICC Payment Governance */}
+        <div className="rounded-2xl border border-slate-200 bg-[#0F1E33] p-5 text-white shadow-xs text-xs">
+          <h3 className="font-display text-base font-semibold text-[#C8A45D]">
+            {t("Incoterms® 2020 & ICC Payment Policy", "Incoterms® 2020 & Ödeme Risk Politikası")}
+          </h3>
+          <ul className="mt-3 space-y-2.5 text-white/80">
+            <li className="rounded-xl border border-white/10 bg-[#14243B] p-3">
+              <p className="font-bold text-white">
+                C Group (CFR/CIF · CPT/CIP) — {t("Risk Clarification", "Risk Geçişi")}
+              </p>
+              <p className="mt-0.5 leading-relaxed text-white/70">
+                {t(
+                  "Seller pays main freight (+ insurance in CIF/CIP), but risk transfers to buyer at loading / first carrier. DDP avoided for new markets.",
+                  "Satıcı ana navlunu (+ CIF/CIP'te sigortayı) öder; ancak yol riski yükleme/ilk taşıyıcıda alıcıya geçer. DDP risk nedeniyle önerilmez.",
+                )}
+              </p>
+            </li>
+            <li className="rounded-xl border border-white/10 bg-[#14243B] p-3">
+              <p className="font-bold text-[#C8A45D]">
+                {t("Approved: Advance T/T · L/C (UCP 600) · CAD (URC 522)", "Onaylı: Peşin T/T · L/C (UCP 600) · CAD (URC 522)")}
+              </p>
+              <p className="mt-0.5 leading-relaxed text-white/70">
+                {t(
+                  "Open Account (Mal Mukabili) is disabled for new buyers to protect against collection, FX/dollarization, and customs-delay risk.",
+                  "Tahsilat, kur/dolarizasyon ve gümrük risklerine karşı yeni alıcılarda Mal Mukabili (Open Account) uygulanmaz.",
+                )}
+              </p>
+            </li>
+          </ul>
+        </div>
+      </div>
+
       {/* Export Document Vault */}
       <div id="docs" className="scroll-mt-20 rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
         <div id="customs" className="mb-4 flex flex-wrap items-center justify-between gap-2">
@@ -269,7 +385,12 @@ export default function AdminLogisticsPage() {
                   Certificate of Origin (Menşe Şahadetnamesi)
                 </option>
                 <option value="Bill of Lading (B/L)">Bill of Lading (B/L)</option>
-                <option value="EUR.1 / Commercial Invoice">EUR.1 / Commercial Invoice</option>
+                <option value="Commercial Invoice & Certificate of Origin">
+                  Commercial Invoice & Certificate of Origin (Menşe Şahadetnamesi)
+                </option>
+                <option value="Air Waybill (AWB · Air Cargo CIP/CPT)">
+                  Air Waybill (AWB · Air Cargo CIP/CPT)
+                </option>
                 <option value="Customs Declaration (GTİP 6203)">
                   Customs Declaration (GTİP 6203)
                 </option>

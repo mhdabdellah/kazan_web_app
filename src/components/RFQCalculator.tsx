@@ -362,7 +362,13 @@ export function RFQCalculator() {
                     >
                       {INCOTERMS.map((term) => (
                         <option key={term} value={term}>
-                          {term === "FOB" ? dict.rfq.incotermFob : dict.rfq.incotermCif}
+                          {term === "FOB"
+                            ? dict.rfq.incotermFob
+                            : term === "CIF"
+                              ? dict.rfq.incotermCif
+                              : term === "CIP"
+                                ? "CIP / CPT — Air Cargo (Samples & Peak Season)"
+                                : "DAP — Inland Corridor (e.g. Mombasa–Nairobi)"}
                         </option>
                       ))}
                     </select>
@@ -407,7 +413,9 @@ export function RFQCalculator() {
                     >
                       {PAYMENTS.map((p) => (
                         <option key={p} value={p}>
-                          {dict.rfq.paymentOptions[p]}
+                          {p === "cad"
+                            ? "Cash Against Documents (CAD · ICC URC 522)"
+                            : dict.rfq.paymentOptions[p]}
                         </option>
                       ))}
                     </select>

@@ -147,8 +147,8 @@ export default function AdminDashboardPage() {
       icon: FileText,
       color: "bg-indigo-50 text-indigo-700 border-indigo-200",
       title: t(
-        "EUR.1 & Commercial Invoice Pending — Libreville Maison Royale (Gabon)",
-        "EUR.1 & Ticari Fatura Onayda — Libreville Maison Royale (Gabon)",
+        "Commercial Invoice & COO Pending — Libreville Maison Royale (Gabon · Air CIP)",
+        "Ticari Fatura & Menşe Şahadetnamesi Onayda — Libreville Maison Royale (Gabon)",
       ),
       meta: "Order KZN-2026-0894 • 350 Slim Fit Wool Suits (HS 6203.11) • 5h ago",
       href: "/admin/logistics#docs",

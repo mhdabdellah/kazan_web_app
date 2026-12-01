@@ -51,12 +51,25 @@ Chinese imports account for **90%+ of value** in most markets, while Türkiye cu
 
 ---
 
-## 4. B2B Commercial & Logistics Standards
+## 4. B2B Commercial, Logistics, Tariffs & Payment Risk Standards
 - **Sizing:** Full EU `46–60` runs (Regular & Slim Fit).
 - **Minimum Order Quantity (MOQ):** `50–100` suits per style / colorway.
 - **Production Lead Time:** `3–4 weeks` (current Istanbul atelier average: 24 days vs. 28-day target).
 - **Sales Models:** Branded Export (**KAZAN Menswear**) & Full **Private Label / OEM** (custom woven labels, buttons, garment bags).
-- **Incoterms & Ports:**
-  - **FOB:** Istanbul (Ambarlı) / Mersin Port.
-  - **CIF:** Mombasa (Kenya), Dar es Salaam (Tanzania), Libreville / Owendo (Gabon), Douala (Cameroon), plus regional transit corridors.
-- **Payment Terms:** Irrevocable **Letter of Credit (L/C)** (standard for first orders & risk-managed corridors) and **T/T Bank Transfer** (preferred for repeat buyers).
+- **Transport Modes (Speed vs. Garment Protection vs. Unit Cost):**
+  - **Sea Freight (FCL / LCL):** Lowest unit cost for high-volume runs into Mombasa, Dar es Salaam, Libreville, and Douala; moisture-barrier export cartons protect against coastal humidity.
+  - **Air Cargo (CIP / CPT):** Fast transit for samples, Nairobi Aug–Dec wedding peaks, and Libreville upper-segment boutique orders (minimizes wrinkling & dwell time).
+  - **Road & Multimodal (DAP):** Port/airport to inland hubs (e.g., Mombasa–Nairobi DAP, Douala–Yaoundé, regional corridors).
+- **Incoterms® 2020 & Risk Allocation:**
+  - **F Group (`FOB` / `FCA`):** Buyer pays main freight; risk passes at loading port/carrier.
+  - **C Group (`CFR` / `CIF` sea, `CPT` / `CIP` air):** Seller pays main freight (+ insurance in CIF/CIP), **while transit risk transfers to the buyer at loading / first carrier**.
+  - **D Group (`DAP` inland):** Seller bears cost & risk to named destination (buyer unloads; `DDP` avoided for new exporters due to foreign tax/customs exposure).
+- **Tariffs, Quotas & Trade Agreements:**
+  - **No Bilateral FTA (STA) with Türkiye:** No preferential `EUR.1` duty exemption; shipments clear with **Commercial Invoice + Certificate of Origin (Menşe Şahadetnamesi)**.
+  - **EAC Common External Tariff (CET):** `25%–35%` on finished garments (`HS 6203`), plus country levies such as Kenya's **VAT (16%)**, **IDF (2.5%)**, and **RDL (2%)**. No general quantitative quotas.
+  - **Regional Advantage (AfCFTA · EAC · CEMAC):** All priority hubs are AfCFTA members, enabling onward regional distribution after initial hub clearance.
+- **Payment Terms & Risk Governance:**
+  - **Advance Payment (T/T Peşin):** Lowest collection risk for new buyers.
+  - **Letter of Credit (`L/C` — ICC UCP 600):** Bank-backed balanced protection for larger/first container orders and risk-managed markets (e.g., DRC).
+  - **Cash Against Documents (`CAD` — ICC URC 522):** Flexible option for vetted repeat buyers (monitored for port demurrage risk).
+  - **Open Account (*Mal Mukabili*):** Disabled for new exporters to protect against collection, FX/dollarization, and customs-delay risk.

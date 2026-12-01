@@ -647,9 +647,9 @@ export const SEED_EXPORT_DOCS: ExportDoc[] = [
   },
   {
     id: "doc-04",
-    docCode: "INV-EUR1-0894",
+    docCode: "INV-COM-0894",
     orderRef: "KZN-2026-0894",
-    docType: "EUR.1 / Commercial Invoice (Gabon CEMAC)",
+    docType: "Commercial Invoice & COO (Gabon CEMAC · Air CIP)",
     hsCode: "6203.11",
     status: "PENDING_APPROVAL",
     issuedDate: "2026-11-29",

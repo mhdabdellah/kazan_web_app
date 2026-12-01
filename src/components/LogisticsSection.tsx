@@ -6,7 +6,10 @@ import {
   Check,
   Landmark,
   MapPin,
+  Plane,
+  ShieldAlert,
   Ship,
+  Truck,
   Wallet,
 } from "lucide-react";
 import { useState } from "react";
@@ -132,12 +135,43 @@ export function LogisticsSection() {
           </div>
         </Reveal>
 
-        {/* Incoterms & Payment Methods */}
-        <div className="mt-10 grid gap-6 lg:grid-cols-2">
+        {/* Transport Modes + Incoterms 2020 & Tariff Accuracy Strip */}
+        <Reveal className="mt-10 grid gap-4 md:grid-cols-3 text-start">
+          <div className="rounded-3xl border border-white/12 bg-white/[0.04] p-5">
+            <div className="flex items-center gap-2.5 text-gold">
+              <Ship aria-hidden className="h-5 w-5" />
+              <h3 className="font-display text-lg font-semibold text-white">Sea Freight (FCL / LCL)</h3>
+            </div>
+            <p className="mt-2 text-xs leading-relaxed text-white/75">
+              Lowest unit cost for volume runs into Mombasa, Dar es Salaam, Libreville &amp; Douala (CFR/CIF). Packed in moisture-resistant export cartons.
+            </p>
+          </div>
+          <div className="rounded-3xl border border-white/12 bg-white/[0.04] p-5">
+            <div className="flex items-center gap-2.5 text-gold">
+              <Plane aria-hidden className="h-5 w-5" />
+              <h3 className="font-display text-lg font-semibold text-white">Air Cargo (CIP / CPT)</h3>
+            </div>
+            <p className="mt-2 text-xs leading-relaxed text-white/75">
+              Fast transit for swatches, Nairobi Aug–Dec wedding peaks &amp; Libreville upper-segment boutique orders — minimizing wrinkling and lead time.
+            </p>
+          </div>
+          <div className="rounded-3xl border border-white/12 bg-white/[0.04] p-5">
+            <div className="flex items-center gap-2.5 text-gold">
+              <Truck aria-hidden className="h-5 w-5" />
+              <h3 className="font-display text-lg font-semibold text-white">Road &amp; Multimodal (DAP)</h3>
+            </div>
+            <p className="mt-2 text-xs leading-relaxed text-white/75">
+              Inland hub connections (Mombasa–Nairobi DAP, Douala–Yaoundé) and onward EAC / CEMAC / AfCFTA regional distribution.
+            </p>
+          </div>
+        </Reveal>
+
+        {/* Incoterms 2020 & Payment Methods */}
+        <div className="mt-6 grid gap-6 lg:grid-cols-2">
           {/* FOB & CIF */}
           <Reveal className="rounded-3xl border border-white/12 bg-white/[0.04] p-6 text-start sm:p-7">
             <h3 className="font-display text-2xl font-semibold text-white">
-              {dict.logistics.incotermsTitle}
+              {dict.logistics.incotermsTitle} (Incoterms® 2020)
             </h3>
             <div className="mt-5 grid gap-4 sm:grid-cols-2">
               {[dict.logistics.fob, dict.logistics.cif].map((term) => (
@@ -159,12 +193,18 @@ export function LogisticsSection() {
                 </div>
               ))}
             </div>
+            <div className="mt-4 flex items-start gap-2.5 rounded-2xl border border-gold/25 bg-gold/10 px-4 py-3 text-xs leading-relaxed text-white/85">
+              <ShieldAlert aria-hidden className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
+              <span>
+                <strong>Incoterms® 2020 &amp; Tariffs:</strong> Under C-group terms (CFR/CIF, CPT/CIP), risk transfers to the buyer at loading/first carrier. No bilateral FTA exists with Türkiye (EAC CET 25%–35%; Kenya adds 16% VAT, 2.5% IDF &amp; 2% RDL) — all shipments include Commercial Invoice &amp; Certificate of Origin.
+              </span>
+            </div>
           </Reveal>
 
-          {/* L/C & T/T */}
+          {/* L/C & T/T & CAD */}
           <Reveal delay={0.08} className="rounded-3xl border border-white/12 bg-white/[0.04] p-6 text-start sm:p-7">
             <h3 className="font-display text-2xl font-semibold text-white">
-              {dict.logistics.paymentTitle}
+              {dict.logistics.paymentTitle} (ICC Standards)
             </h3>
             <div className="mt-5 grid gap-4 sm:grid-cols-2">
               {[
@@ -190,6 +230,9 @@ export function LogisticsSection() {
                   </ul>
                 </div>
               ))}
+            </div>
+            <div className="mt-4 rounded-2xl border border-white/10 bg-navy/60 px-4 py-3 text-xs leading-relaxed text-white/75">
+              <strong className="text-gold">ICC Governance:</strong> L/C follows <strong>ICC UCP 600</strong>; Cash Against Documents (<strong>CAD · ICC URC 522</strong>) is available for vetted repeat buyers. Open Account is not offered on initial export contracts to manage collection &amp; FX risk.
             </div>
           </Reveal>
         </div>
