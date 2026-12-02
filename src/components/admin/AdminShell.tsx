@@ -570,8 +570,12 @@ export function AdminShell({ children }: { children: ReactNode }) {
               <Globe className="h-3.5 w-3.5 text-[#C8A45D]" />
               KAZAN Menswear B2B Enterprise ERP/CRM • Made in Türkiye • ITC Trade Map HS 2022
             </span>
-            <span className="font-mono text-[10px] text-slate-400">
-              {dbHealth?.hostLabel ?? "Initializing DB health..."}
+            <span className="flex items-center gap-2 font-mono text-[10px] text-slate-400">
+              <Link href="/en/cv" className="font-sans font-semibold text-[#8A6B2C] hover:underline">
+                Engineer CV (M. A. Blal)
+              </Link>
+              <span>•</span>
+              <span>{dbHealth?.hostLabel ?? "Initializing DB health..."}</span>
             </span>
           </div>
         </footer>
