@@ -254,10 +254,10 @@ export function AdminShell({ children }: { children: ReactNode }) {
       <div className="border-b border-white/10 px-5 py-5">
         <div className="flex items-center justify-between gap-3">
           <Link href="/admin/dashboard" className="flex items-center gap-3">
-            <span className="grid h-10 w-10 shrink-0 place-items-center overflow-hidden rounded-xl border border-[#C8A45D]/70 bg-[#F7F6F2] p-0.5 shadow-sm">
+            <span className="grid h-10 w-10 shrink-0 place-items-center overflow-hidden rounded-xl border border-[#C8A45D]/60 bg-[#122338] p-1 shadow-sm">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/kazan-crest.png"
+                src="/images/kazan-shield-logo.svg"
                 alt=""
                 aria-hidden
                 className="h-full w-full object-contain"

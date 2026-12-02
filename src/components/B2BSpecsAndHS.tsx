@@ -50,6 +50,38 @@ export function B2BSpecsAndHS() {
           })}
         </div>
 
+        {/* Volume-Tiered FOB Istanbul Reference Pricing */}
+        <Reveal className="mt-8 rounded-3xl border border-gold/40 bg-white p-6 shadow-soft text-start">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <p className="eyebrow text-gold-deep">FOB İstanbul (Ambarlı) · Volume-Tiered Indicative Pricing</p>
+              <p className="mt-1 text-sm text-slate">
+                30% advance T/T · 70% balance against B/L copy or confirmed irrevocable L/C at sight · Hanger-packed in polybags, 10 suits/carton.
+              </p>
+            </div>
+            <span dir="ltr" className="rounded-full bg-navy px-3.5 py-1 font-mono text-xs font-semibold text-gold">
+              USD $72 – $100 FOB
+            </span>
+          </div>
+          <div className="mt-4 grid gap-3 sm:grid-cols-3">
+            <div className="rounded-2xl border border-line bg-canvas p-4">
+              <p className="font-mono text-xs font-bold text-gold-deep">Pilot · 1,000 pcs (30d)</p>
+              <p className="mt-1 text-sm font-semibold text-navy">Avg $91.20 · $91,200 FOB</p>
+              <p className="mt-1 text-xs text-slate">Tropical $84 · Ceremony $92 · Wool OEM $100</p>
+            </div>
+            <div className="rounded-2xl border border-line bg-canvas p-4">
+              <p className="font-mono text-xs font-bold text-gold-deep">Repeat · 2,000 pcs (40d)</p>
+              <p className="mt-1 text-sm font-semibold text-navy">Avg $87.20 · $174,400 FOB</p>
+              <p className="mt-1 text-xs text-slate">Tropical $80 · Ceremony $88 · Wool OEM $96</p>
+            </div>
+            <div className="rounded-2xl border border-line bg-canvas p-4">
+              <p className="font-mono text-xs font-bold text-gold-deep">Volume · 10,000 pcs (75d)</p>
+              <p className="mt-1 text-sm font-semibold text-navy">Avg $81.00 · $810,000 FOB</p>
+              <p className="mt-1 text-xs text-slate">Tropical $72 · Ceremony $82 · Wool OEM $92</p>
+            </div>
+          </div>
+        </Reveal>
+
         {/* Verified HS 2022 Table + Explicit Exclusions */}
         <Reveal className="mt-12 grid gap-6 lg:grid-cols-12">
           <div className="rounded-3xl border border-line bg-surface p-6 shadow-soft sm:p-8 lg:col-span-8 text-start">

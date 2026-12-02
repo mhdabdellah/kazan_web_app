@@ -1,7 +1,8 @@
-# KAZAN Menswear — Company Profile & Export Market Strategy
-**Prepared for Jury Presentation · Group 11 (Mohamed Abdellahi Blal · Abdul Kudus · Zeeshan Haider · Abdul Nafi)**  
-**Origin:** Istanbul, Türkiye · **Target Region:** East & Central Africa (27 Countries)  
-**Trade Classification:** ITC Trade Map (HS 2022) & T.C. Ministry of Trade (GTİP 6203)
+# KAZAN Menswear — Company Profile & Export Market Strategy (Revised v2)
+**KAZAN Tekstil Sanayi ve Ticaret Limited Şirketi · 11. Genç Ticaret Elçileri Programı (Sunum: 5 Aralık 2026)**  
+**Group 11:** Abdul Kudus · Mohamed Abdellahi Blal · Zeeshan Haider · Abdul Nafi  
+**Contact:** WhatsApp `+90 505 207 01 99` · Email `mhdabdellahi2018@gmail.com`  
+**Trade Classification:** OEC / UN Comtrade / Trading Economics · ITC Trade Map (HS 2022) & T.C. Ministry of Trade (GTİP 6203)
 
 ---
 

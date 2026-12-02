@@ -3,6 +3,7 @@
  */
 export const site = {
   name: "KAZAN Menswear",
+  legalName: "KAZAN Tekstil Sanayi ve Ticaret Limited Şirketi",
   legalTagline: "Made in Türkiye",
   email: "mhdabdellahi2018@gmail.com",
   phoneDisplay: "+90 505 207 01 99",

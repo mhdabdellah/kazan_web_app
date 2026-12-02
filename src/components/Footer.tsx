@@ -112,8 +112,9 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-14 border-t border-white/10 pt-6 text-center text-xs text-white/50 sm:text-start">
-          {dict.footer.rights}
+        <div className="mt-14 flex flex-col items-center justify-between gap-2 border-t border-white/10 pt-6 text-center text-xs text-white/50 sm:flex-row sm:text-start">
+          <span>{dict.footer.rights}</span>
+          <span className="text-white/60">{site.legalName}</span>
         </div>
       </div>
     </footer>

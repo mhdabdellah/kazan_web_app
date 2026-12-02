@@ -84,19 +84,22 @@ export default function AdminLoginPage() {
         <div className="rounded-3xl border border-white/15 bg-[#14243B]/95 p-7 shadow-2xl backdrop-blur-xl sm:p-9">
           {/* Crest + Title */}
           <div className="flex flex-col items-center text-center">
-            <div className="grid h-16 w-16 place-items-center overflow-hidden rounded-2xl border border-[#C8A45D]/70 bg-[#F7F6F2] p-1 shadow-md">
+            <div className="grid h-20 w-20 place-items-center overflow-hidden rounded-2xl border border-[#C8A45D]/60 bg-[#122338] p-2 shadow-md">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/kazan-crest.png"
-                alt="KAZAN Menswear Crest"
+                src="/images/kazan-shield-logo.svg"
+                alt="KAZAN Menswear Official Crest"
                 className="h-full w-full object-contain"
               />
             </div>
-            <p className="mt-4 font-display text-2xl font-semibold tracking-[0.22em] text-white">
+            <p className="mt-4 font-display text-2xl font-semibold tracking-[0.26em] text-white">
               KAZAN <span className="text-[#C8A45D]">ERP</span>
             </p>
-            <p className="mt-1 text-xs uppercase tracking-[0.2em] text-white/60">
-              Made in Türkiye • B2B Export Hub
+            <p className="mt-1 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#C8A45D]">
+              Menswear · Made in Türkiye
+            </p>
+            <p className="mt-1 text-[11px] text-white/55">
+              KAZAN Tekstil Sanayi ve Ticaret Limited Şirketi
             </p>
           </div>
 

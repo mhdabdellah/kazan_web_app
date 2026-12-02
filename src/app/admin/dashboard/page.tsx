@@ -30,7 +30,9 @@ import {
 import { useAdmin } from "@/components/admin/AdminProvider";
 import {
   MONTHLY_VOLUME_VS_DELIVERIES,
+  PROFORMA_TIERS,
   REVENUE_BY_COUNTRY,
+  ROADMAP_PHASES,
   SALES_BY_HS_CODE,
   TARGET_MARKET_PROFILES,
 } from "@/lib/erp-seed-data";
@@ -423,25 +425,25 @@ export default function AdminDashboardPage() {
         </div>
       </div>
 
-      {/* Data-Backed Target Countries Matrix (18 East Africa + 9 Central Africa, 4 Core Hubs) */}
+      {/* Data-Backed Target Countries Matrix (v2 Independent Scoring: Kenya 68 · Tanzania 63 · Gabon 47) */}
       <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="font-display text-lg font-semibold text-[#0F1E33]">
               {t(
-                "Target Market Intelligence — Top 4 Priority Countries & Primary Alternative",
-                "Hedef Pazar İstihbaratı — En Uygun 4 Ülke & Birincil Alternatif",
+                "Target Market Scoring Matrix (v2 Report — Kenya #1 · Tanzania #2 · Gabon #3)",
+                "Hedef Pazar Puanlama Matrisi (v2 Rapor — Kenya #1 · Tanzanya #2 · Gabon #3)",
               )}
             </h2>
             <p className="text-xs text-slate-500">
               {t(
-                "UN Sub-Regions: 18 East African + 9 Central African countries (27 total) • All priority hubs are AfCFTA members (EAC & CEMAC gateways)",
-                "BM Sınıflandırması: 18 Doğu Afrika + 9 Orta Afrika ülkesi (27 ülke) • Tüm öncelikli pazarlar AfCFTA üyesidir (EAC & CEMAC merkezleri)",
+                "Independent OEC / UN Comtrade / Trading Economics data • 10 verified prospective buyers (6 Kenya, 4 Tanzania) • EAC, CEMAC & AfCFTA",
+                "Bağımsız OEC / BM Comtrade / Trading Economics verileri • 10 doğrulanmış potansiyel alıcı (6 Kenya, 4 Tanzanya) • EAC, CEMAC & AfCFTA",
               )}
             </p>
           </div>
           <span className="rounded-lg bg-[#0F1E33] px-3 py-1 font-mono text-[11px] font-semibold text-[#C8A45D]">
-            EAC · CEMAC · AfCFTA
+            Kenya 68 · TZ 63 · GA 47
           </span>
         </div>
 
@@ -449,11 +451,11 @@ export default function AdminDashboardPage() {
           <table className="w-full min-w-[920px] text-left text-xs">
             <thead className="border-b border-slate-200 bg-slate-50 text-[11px] font-semibold uppercase tracking-wider text-slate-500">
               <tr>
-                <th className="px-3.5 py-3">{t("Country & Bloc", "Ülke & Birlik")}</th>
-                <th className="px-3.5 py-3">{t("HS 6203 Imports", "GTİP 6203 İthalat")}</th>
-                <th className="px-3.5 py-3">{t("Recommended Spec (Climate & GSM)", "Önerilen Ürün (İklim & GSM)")}</th>
-                <th className="px-3.5 py-3">{t("Fit & Segment", "Kalıp & Segment")}</th>
-                <th className="px-3.5 py-3">{t("Lang / Peak Season", "Dil / Zirve Sezon")}</th>
+                <th className="px-3.5 py-3">{t("Rank & Country", "Sıra & Ülke")}</th>
+                <th className="px-3.5 py-3">{t("Trade Volume & Footprint", "Ticaret Hacmi & Türkiye Konumu")}</th>
+                <th className="px-3.5 py-3">{t("Gateway & Product Spec", "Giriş Kapısı & Ürün Uyumu")}</th>
+                <th className="px-3.5 py-3">{t("Target Segment", "Hedef Segment")}</th>
+                <th className="px-3.5 py-3">{t("Tariff / Conformity", "Tarife / Uygunluk")}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-100">
@@ -461,20 +463,12 @@ export default function AdminDashboardPage() {
                 <tr key={m.country} className="hover:bg-slate-50/70">
                   <td className="px-3.5 py-3">
                     <div className="flex items-center gap-2">
-                      <span className="font-bold text-[#0F1E33]">{m.country}</span>
-                      <span
-                        className={`rounded-full px-2 py-0.5 text-[10px] font-semibold ${
-                          m.tier === "Primary Target"
-                            ? "bg-emerald-50 text-emerald-700"
-                            : "bg-amber-50 text-amber-800"
-                        }`}
-                      >
-                        {m.tier === "Primary Target"
-                          ? t("Top 4", "İlk 4")
-                          : t("Alternative", "Alternatif")}
+                      <span className="rounded-md bg-[#0F1E33] px-1.5 py-0.5 font-mono text-[10px] font-bold text-[#C8A45D]">
+                        {m.rank}
                       </span>
+                      <span className="font-bold text-[#0F1E33]">{m.country}</span>
                     </div>
-                    <p className="mt-0.5 font-mono text-[10px] text-slate-500">{m.bloc}</p>
+                    <p className="mt-1 font-mono text-[10px] text-slate-500">{m.bloc}</p>
                   </td>
                   <td className="px-3.5 py-3">
                     <p className="font-mono font-bold text-[#0F1E33]">{m.hs6203Imports}</p>
@@ -492,6 +486,75 @@ export default function AdminDashboardPage() {
               ))}
             </tbody>
           </table>
+        </div>
+      </div>
+
+      {/* Volume-Tiered Proforma Pricing & 5-Phase Strategic Roadmap */}
+      <div className="grid gap-6 lg:grid-cols-12">
+        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs lg:col-span-7">
+          <div className="mb-4 flex items-center justify-between">
+            <div>
+              <h2 className="font-display text-lg font-semibold text-[#0F1E33]">
+                {t("Official FOB İstanbul Proforma Tiers (Zimax / Kenya)", "Resmî FOB İstanbul Proforma Kademeleri")}
+              </h2>
+              <p className="text-xs text-slate-500">
+                {t("30% Advance T/T · 70% T/T vs B/L Copy or Confirmed L/C at Sight", "%30 Peşin T/T · %70 B/L Kopyasına Karşı veya Onaylı Akreditif")}
+              </p>
+            </div>
+            <span className="rounded-lg bg-amber-50 px-2.5 py-1 font-mono text-[11px] font-semibold text-[#8A6B2C]">
+              FOB İstanbul
+            </span>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[540px] text-left text-xs">
+              <thead className="border-b border-slate-200 bg-slate-50 text-[10px] font-semibold uppercase text-slate-500">
+                <tr>
+                  <th className="px-3 py-2.5">Proforma / Tier</th>
+                  <th className="px-3 py-2.5">6203.12</th>
+                  <th className="px-3 py-2.5">6203.19</th>
+                  <th className="px-3 py-2.5">6203.11 OEM</th>
+                  <th className="px-3 py-2.5">Avg / Total FOB</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100">
+                {PROFORMA_TIERS.map((p) => (
+                  <tr key={p.invoiceNo} className="hover:bg-slate-50/70">
+                    <td className="px-3 py-3">
+                      <p className="font-mono font-bold text-[#0F1E33]">{p.invoiceNo}</p>
+                      <p className="text-[11px] text-slate-500">{p.tier} • {p.leadDays}</p>
+                    </td>
+                    <td className="px-3 py-3 font-mono font-semibold text-slate-700">${p.tropicalUsd}</td>
+                    <td className="px-3 py-3 font-mono font-semibold text-slate-700">${p.ceremonyUsd}</td>
+                    <td className="px-3 py-3 font-mono font-semibold text-slate-700">${p.classicWoolUsd}</td>
+                    <td className="px-3 py-3">
+                      <p className="font-mono font-bold text-[#0F1E33]">{formatMoney(p.totalUsd)}</p>
+                      <p className="text-[10px] text-[#8A6B2C]">avg ${p.avgUsd.toFixed(2)} • {p.cartons} ctns</p>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div className="rounded-2xl border border-slate-200 bg-[#0F1E33] p-5 text-white shadow-xs lg:col-span-5">
+          <h2 className="font-display text-lg font-semibold text-[#C8A45D]">
+            {t("5-Phase Roadmap: Kenya to Regional Leader", "5 Fazlı Yol Haritası: Kenya'dan Bölge Liderliğine")}
+          </h2>
+          <p className="mt-0.5 text-xs text-white/65">
+            {t("Target: #1 imported mid-to-upper men's suit brand (0–60 months)", "Hedef: Orta-üst segmentte 1 numaralı ithal takım elbise markası")}
+          </p>
+          <div className="mt-4 space-y-2.5">
+            {ROADMAP_PHASES.map((r) => (
+              <div key={r.phase} className="rounded-xl border border-white/10 bg-[#14243B] px-3.5 py-2.5 text-xs">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="font-bold text-[#C8A45D]">{r.phase} · {r.focus}</span>
+                  <span className="rounded bg-white/10 px-1.5 py-0.5 font-mono text-[10px] text-white/80">{r.period}</span>
+                </div>
+                <p className="mt-1 text-[11px] text-white/70">{r.kpi}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </div>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 132" fill="none">
+  <!-- Outer Navy Shield -->
+  <path
+    d="M12 10H108V66C108 94 86 112 60 124C34 112 12 94 12 66V10Z"
+    fill="#122338"
+    stroke="#C8A45D"
+    stroke-width="4"
+    stroke-linejoin="miter"
+  />
+  <!-- Inner Dashed Stitch Border -->
+  <path
+    d="M19 17H101V65C101 89 82 105 60 116C38 105 19 89 19 65V17Z"
+    fill="none"
+    stroke="#C8A45D"
+    stroke-width="1.8"
+    stroke-dasharray="4 3.5"
+    stroke-opacity="0.9"
+  />
+  <!-- 4 Gold Tailor Buttons -->
+  <circle cx="37" cy="24" r="3.4" fill="#C8A45D" />
+  <circle cx="52.3" cy="24" r="3.4" fill="#C8A45D" />
+  <circle cx="67.7" cy="24" r="3.4" fill="#C8A45D" />
+  <circle cx="83" cy="24" r="3.4" fill="#C8A45D" />
+  <!-- Serif Gold K -->
+  <text
+    x="60"
+    y="82"
+    text-anchor="middle"
+    fill="#C8A45D"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-weight="700"
+    font-size="58"
+  >
+    K
+  </text>
+  <!-- Gold Thread Tail -->
+  <path
+    d="M35 96C29 90 24 85 21 89C19 92 25 99 34 99"
+    stroke="#C8A45D"
+    stroke-width="1.8"
+    stroke-linecap="round"
+    fill="none"
+  />
+  <!-- Diagonal Silver Tailoring Needle -->
+  <line
+    x1="34"
+    y1="97"
+    x2="83"
+    y2="34"
+    stroke="#F1F5F9"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+  <!-- Needle Eye -->
+  <ellipse
+    cx="85.5"
+    cy="30.5"
+    rx="3.2"
+    ry="5.2"
+    transform="rotate(38 85.5 30.5)"
+    fill="#122338"
+    stroke="#F1F5F9"
+    stroke-width="2.2"
+  />
+</svg>
