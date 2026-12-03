@@ -6,15 +6,15 @@ import {
   Check,
   Landmark,
   MapPin,
-  Plane,
   ShieldAlert,
   Ship,
-  Truck,
   Wallet,
 } from "lucide-react";
 import { useState } from "react";
 import { LOGISTICS, type GatewayId } from "@/lib/products";
+import { DeliveryMethodsVisualizer } from "./DeliveryMethodsVisualizer";
 import { useDict } from "./LocaleProvider";
+import { PaymentMethodsVisualizer } from "./PaymentMethodsVisualizer";
 import { Reveal } from "./ui/Reveal";
 import { SectionHeading } from "./ui/SectionHeading";
 
@@ -135,38 +135,13 @@ export function LogisticsSection() {
           </div>
         </Reveal>
 
-        {/* Transport Modes + Incoterms 2020 & Tariff Accuracy Strip */}
-        <Reveal className="mt-10 grid gap-4 md:grid-cols-3 text-start">
-          <div className="rounded-3xl border border-white/12 bg-white/[0.04] p-5">
-            <div className="flex items-center gap-2.5 text-gold">
-              <Ship aria-hidden className="h-5 w-5" />
-              <h3 className="font-display text-lg font-semibold text-white">Sea Freight (FCL / LCL)</h3>
-            </div>
-            <p className="mt-2 text-xs leading-relaxed text-white/75">
-              Lowest unit cost for volume runs into Mombasa, Dar es Salaam, Libreville &amp; Douala (CFR/CIF). Packed in moisture-resistant export cartons.
-            </p>
-          </div>
-          <div className="rounded-3xl border border-white/12 bg-white/[0.04] p-5">
-            <div className="flex items-center gap-2.5 text-gold">
-              <Plane aria-hidden className="h-5 w-5" />
-              <h3 className="font-display text-lg font-semibold text-white">Air Cargo (CIP / CPT)</h3>
-            </div>
-            <p className="mt-2 text-xs leading-relaxed text-white/75">
-              Fast transit for swatches, Nairobi Aug–Dec wedding peaks &amp; Libreville upper-segment boutique orders — minimizing wrinkling and lead time.
-            </p>
-          </div>
-          <div className="rounded-3xl border border-white/12 bg-white/[0.04] p-5">
-            <div className="flex items-center gap-2.5 text-gold">
-              <Truck aria-hidden className="h-5 w-5" />
-              <h3 className="font-display text-lg font-semibold text-white">Road &amp; Multimodal (DAP)</h3>
-            </div>
-            <p className="mt-2 text-xs leading-relaxed text-white/75">
-              Inland hub connections (Mombasa–Nairobi DAP, Douala–Yaoundé) and onward EAC / CEMAC / AfCFTA regional distribution.
-            </p>
-          </div>
-        </Reveal>
+        {/* Interactive Animated Delivery Methods & Dual-Hub Ports Banner */}
+        <DeliveryMethodsVisualizer />
 
-        {/* Incoterms 2020 & Payment Methods */}
+        {/* Interactive Animated Payment Methods & Risk Balance */}
+        <PaymentMethodsVisualizer />
+
+        {/* Incoterms 2020 & Payment Summary Cards */}
         <div className="mt-6 grid gap-6 lg:grid-cols-2">
           {/* FOB & CIF */}
           <Reveal className="rounded-3xl border border-white/12 bg-white/[0.04] p-6 text-start sm:p-7">
