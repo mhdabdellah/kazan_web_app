@@ -2,8 +2,10 @@
 
 import {
   BadgeCheck,
+  BookOpen,
   Clock,
   Code2,
+  FileCode2,
   FileUser,
   Mail,
   MapPin,
@@ -70,6 +72,24 @@ export function Footer() {
                   </a>
                 </li>
               ))}
+              <li className="pt-2 border-t border-white/10">
+                <Link
+                  href={`/${locale}/overview`}
+                  className="inline-flex items-center gap-1.5 text-gold/90 transition-colors hover:text-gold"
+                >
+                  <BookOpen aria-hidden className="h-3.5 w-3.5" />
+                  <span>Platform Overview</span>
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href={`/${locale}/technical-docs`}
+                  className="inline-flex items-center gap-1.5 text-gold/90 transition-colors hover:text-gold"
+                >
+                  <FileCode2 aria-hidden className="h-3.5 w-3.5" />
+                  <span>Technical Docs</span>
+                </Link>
+              </li>
             </ul>
           </div>
 

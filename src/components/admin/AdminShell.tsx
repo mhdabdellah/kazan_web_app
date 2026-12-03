@@ -570,7 +570,15 @@ export function AdminShell({ children }: { children: ReactNode }) {
               <Globe className="h-3.5 w-3.5 text-[#C8A45D]" />
               KAZAN Menswear B2B Enterprise ERP/CRM • Made in Türkiye • ITC Trade Map HS 2022
             </span>
-            <span className="flex items-center gap-2 font-mono text-[10px] text-slate-400">
+            <span className="flex flex-wrap items-center gap-2 font-mono text-[10px] text-slate-400">
+              <Link href="/en/overview" className="font-sans font-semibold text-slate-600 hover:text-[#0F1E33] hover:underline">
+                Platform Overview
+              </Link>
+              <span>•</span>
+              <Link href="/en/technical-docs" className="font-sans font-semibold text-slate-600 hover:text-[#0F1E33] hover:underline">
+                Technical Docs
+              </Link>
+              <span>•</span>
               <Link href="/en/cv" className="font-sans font-semibold text-[#8A6B2C] hover:underline">
                 Engineer CV (M. A. Blal)
               </Link>
